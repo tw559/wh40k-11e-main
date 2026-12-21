@@ -1,0 +1,1890 @@
+{
+  "catalogue": {
+    "catalogueLinks": [
+      {
+        "type": "catalogue",
+        "name": "Imperium - Agents of the Imperium",
+        "id": "1781-a2e9-cb3e-1f49",
+        "targetId": "b00-cd86-4b4c-97ba",
+        "importRootEntries": true
+      },
+      {
+        "type": "catalogue",
+        "name": "Imperium - Space Marines",
+        "id": "6ab-d4bf-f407-e939",
+        "targetId": "e0af-67df-9d63-8fb7",
+        "importRootEntries": true
+      },
+      {
+        "type": "catalogue",
+        "name": "Imperium - Deathwatch",
+        "id": "e985-8485-6f8e-afd0",
+        "targetId": "f89b-84e0-6e3b-f1e2",
+        "importRootEntries": false
+      }
+    ],
+    "sharedSelectionEntries": [
+      {
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 160
+          }
+        ],
+        "categoryLinks": [
+          {
+            "targetId": "4f3a-f0f7-6647-348d",
+            "id": "590-2db8-18c9-603f",
+            "primary": true,
+            "name": "Epic Hero"
+          },
+          {
+            "targetId": "9cfd-1c32-585f-7d5c",
+            "id": "362c-dbeb-ce12-cc6c",
+            "primary": false,
+            "name": "Character"
+          },
+          {
+            "targetId": "cf47-a0d7-7207-29dc",
+            "id": "872-4241-48c7-6aa1",
+            "primary": false,
+            "name": "Infantry"
+          },
+          {
+            "targetId": "2d7f-1892-2fd0-e29c",
+            "id": "47c8-6892-226f-c2e1",
+            "primary": false,
+            "name": "Captain"
+          },
+          {
+            "targetId": "aff3-d6a3-2a95-9dc",
+            "id": "6645-b5c0-7ca8-af7e",
+            "primary": false,
+            "name": "Imperium"
+          },
+          {
+            "targetId": "740a-892c-8958-defa",
+            "id": "e3d5-7dc7-e6b2-4bb5",
+            "primary": false,
+            "name": "Terminator"
+          },
+          {
+            "targetId": "6e7-40c-58d9-e402",
+            "id": "fc48-11e2-d56f-d62c",
+            "primary": false,
+            "name": "Faction: Adeptus Astartes"
+          },
+          {
+            "targetId": "97aa-d0e4-71c7-96c3",
+            "id": "85e-6a9f-3389-7391",
+            "primary": false,
+            "name": "Faction: Imperial Fists"
+          },
+          {
+            "targetId": "f797-f718-df7d-8545",
+            "id": "b0ae-251b-e86-d514",
+            "primary": false,
+            "name": "Darnath Lysander"
+          }
+        ],
+        "profiles": [
+          {
+            "characteristics": [
+              {
+                "$text": "5\"",
+                "name": "M",
+                "typeId": "e703-ecb6-5ce7-aec1"
+              },
+              {
+                "$text": "6",
+                "name": "T",
+                "typeId": "d29d-cf75-fc2d-34a4"
+              },
+              {
+                "$text": "2+",
+                "name": "Sv",
+                "typeId": "450-a17e-9d5e-29da"
+              },
+              {
+                "$text": "7",
+                "name": "W",
+                "typeId": "750a-a2ec-90d3-21fe"
+              },
+              {
+                "$text": "6+",
+                "name": "LD",
+                "typeId": "58d2-b879-49c7-43bc"
+              },
+              {
+                "$text": "1",
+                "name": "OC",
+                "typeId": "bef7-942a-1a23-59f8"
+              },
+              {
+                "name": "InSv",
+                "typeId": "55a7-5b54-c60d-11dc",
+                "$text": "4+"
+              }
+            ],
+            "name": "Darnath Lysander",
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "hidden": false,
+            "id": "6d34-cff2-ff30-d3cc"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "Attacks that target this unit have -1 to hit rolls.",
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ],
+            "name": "Icon of Obstinacy",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "fd8a-2e51-e8c6-b34d"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "At the start of any phase, you can use this ability. If you do, this model has 2+ InSv until the end of the phase.",
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ],
+            "name": "Rampart",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "d463-8c1e-f1ef-ce55"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "This model can be attached to the following units:\n\n■ Terminator Assault Squad\n■ Terminator Squad",
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ],
+            "name": "Leader",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "e9c8-e6ff-83d4-afee"
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Leader",
+            "hidden": false,
+            "type": "rule",
+            "id": "e33e-f051-a514-e459",
+            "targetId": "b4dd-3e1f-41cb-218f"
+          },
+          {
+            "name": "Deep Strike",
+            "hidden": false,
+            "type": "rule",
+            "id": "7c56-1f9c-88eb-d260",
+            "targetId": "7cb5-dd6b-dd87-ad3b"
+          },
+          {
+            "name": "Invulnerable Save",
+            "hidden": false,
+            "type": "profile",
+            "id": "c344-a3d-57c7-4ff",
+            "targetId": "db19-dee7-9530-ef0e"
+          },
+          {
+            "name": "Combat Doctrines",
+            "hidden": false,
+            "type": "rule",
+            "id": "6bff-e754-761d-a82d",
+            "targetId": "3b76-4053-ece9-6e7d"
+          },
+          {
+            "name": "Transhuman Strategist",
+            "hidden": false,
+            "type": "rule",
+            "id": "3e59-72fc-e19f-ed49",
+            "targetId": "3aa3-2b6b-e541-ed1c"
+          }
+        ],
+        "selectionEntries": [
+          {
+            "profiles": [
+              {
+                "characteristics": [
+                  {
+                    "$text": "Melee",
+                    "name": "Range",
+                    "typeId": "914c-b413-91e3-a132"
+                  },
+                  {
+                    "$text": "5",
+                    "name": "A",
+                    "typeId": "2337-daa1-6682-b110"
+                  },
+                  {
+                    "$text": "2+",
+                    "name": "WS",
+                    "typeId": "95d1-95f-45b4-11d6"
+                  },
+                  {
+                    "$text": "10",
+                    "name": "S",
+                    "typeId": "ab33-d393-96ce-ccba"
+                  },
+                  {
+                    "$text": "-3",
+                    "name": "AP",
+                    "typeId": "41a0-1301-112a-e2f2"
+                  },
+                  {
+                    "$text": "3",
+                    "name": "D",
+                    "typeId": "3254-9fe6-d824-513e"
+                  },
+                  {
+                    "$text": "Cleave 1, Devastating Wounds",
+                    "name": "Keywords",
+                    "typeId": "893f-9000-ccf7-648e"
+                  }
+                ],
+                "name": "Fist of Dorn",
+                "typeId": "8a40-4aaa-c780-9046",
+                "typeName": "Melee Weapons",
+                "hidden": false,
+                "id": "2ac6-e240-55c0-1e34"
+              }
+            ],
+            "constraints": [
+              {
+                "type": "min",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "ee9b-1362-475d-8ca5"
+              },
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "d764-d517-747d-7cc9"
+              }
+            ],
+            "infoLinks": [
+              {
+                "name": "Devastating Wounds",
+                "hidden": false,
+                "type": "rule",
+                "id": "7982-5eb4-cdbc-802e",
+                "targetId": "be1e-ac8e-1e2c-3528"
+              }
+            ],
+            "type": "upgrade",
+            "import": true,
+            "name": "Fist of Dorn",
+            "hidden": false,
+            "id": "7560-433a-b4aa-94ca"
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "1a45-5d36-a6c4-aa9a"
+          }
+        ],
+        "modifiers": [
+          {
+            "conditionGroups": [
+              {
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "7709-796b-3022-31fe",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "or"
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
+          }
+        ],
+        "entryLinks": [
+          {
+            "import": true,
+            "name": "Warlord",
+            "hidden": false,
+            "type": "selectionEntry",
+            "id": "5731-527b-3b65-d257",
+            "targetId": "caa-f869-3cbd-b48e"
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "c87b-2aaf-cc0a-0fc0",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "entryLinks": [
+              {
+                "import": true,
+                "name": "Mighty Champions",
+                "hidden": false,
+                "id": "2e84-24eb-d738-475b",
+                "type": "selectionEntryGroup",
+                "targetId": "f842-6e90-bc5a-80f1"
+              }
+            ],
+            "name": "Crusade",
+            "id": "053c-c279-e00d-2b81",
+            "hidden": false,
+            "sortIndex": 1
+          }
+        ],
+        "type": "model",
+        "import": true,
+        "name": "Darnath Lysander",
+        "hidden": false,
+        "id": "eecd-6976-6410-1e42",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "c82d-f748-264d-d492",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "ae9a-10e3-8091-20",
+                    "childName": "Terminator Assault Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4808-a80b-309a-7933",
+                    "childName": "Terminator Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "infoLinks": [
+          {
+            "name": "Leader",
+            "hidden": false,
+            "type": "rule",
+            "id": "8c7d-7155-9796-3a50",
+            "targetId": "b4dd-3e1f-41cb-218f"
+          },
+          {
+            "name": "Invulnerable Save",
+            "hidden": false,
+            "type": "profile",
+            "id": "cf05-d443-b96d-582d",
+            "targetId": "db19-dee7-9530-ef0e"
+          },
+          {
+            "name": "Combat Doctrines",
+            "hidden": false,
+            "type": "rule",
+            "id": "fb43-9d11-63a9-6e64",
+            "targetId": "3b76-4053-ece9-6e7d"
+          },
+          {
+            "name": "Transhuman Strategist",
+            "hidden": false,
+            "type": "rule",
+            "id": "31de-e44a-b70f-ac90",
+            "targetId": "3aa3-2b6b-e541-ed1c"
+          }
+        ],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 90
+          }
+        ],
+        "categoryLinks": [
+          {
+            "targetId": "4f3a-f0f7-6647-348d",
+            "id": "b01e-8ea7-e951-d692",
+            "primary": true,
+            "name": "Epic Hero"
+          },
+          {
+            "targetId": "9cfd-1c32-585f-7d5c",
+            "id": "54c-8499-c11c-4107",
+            "primary": false,
+            "name": "Character"
+          },
+          {
+            "targetId": "cf47-a0d7-7207-29dc",
+            "id": "9aa9-71da-7af-6ea8",
+            "primary": false,
+            "name": "Infantry"
+          },
+          {
+            "targetId": "2d7f-1892-2fd0-e29c",
+            "id": "a197-fe1c-f82-33ab",
+            "primary": false,
+            "name": "Captain"
+          },
+          {
+            "targetId": "81f0-f40e-c36c-5a30",
+            "id": "a877-5382-56a4-cc86",
+            "primary": false,
+            "name": "Gravis"
+          },
+          {
+            "targetId": "3d09-3368-9c3c-9009",
+            "id": "8703-e89c-7352-26d2",
+            "primary": false,
+            "name": "Tor Garadon"
+          },
+          {
+            "targetId": "6e7-40c-58d9-e402",
+            "id": "a669-4750-4427-94c9",
+            "primary": false,
+            "name": "Faction: Adeptus Astartes"
+          },
+          {
+            "targetId": "aff3-d6a3-2a95-9dc",
+            "id": "de4f-4821-a3be-2040",
+            "primary": false,
+            "name": "Imperium"
+          },
+          {
+            "targetId": "97aa-d0e4-71c7-96c3",
+            "id": "27e-dc36-f978-9521",
+            "primary": false,
+            "name": "Faction: Imperial Fists"
+          }
+        ],
+        "profiles": [
+          {
+            "characteristics": [
+              {
+                "$text": "5\"",
+                "name": "M",
+                "typeId": "e703-ecb6-5ce7-aec1"
+              },
+              {
+                "$text": "6",
+                "name": "T",
+                "typeId": "d29d-cf75-fc2d-34a4"
+              },
+              {
+                "$text": "3+",
+                "name": "Sv",
+                "typeId": "450-a17e-9d5e-29da"
+              },
+              {
+                "$text": "6",
+                "name": "W",
+                "typeId": "750a-a2ec-90d3-21fe"
+              },
+              {
+                "$text": "6+",
+                "name": "LD",
+                "typeId": "58d2-b879-49c7-43bc"
+              },
+              {
+                "$text": "1",
+                "name": "OC",
+                "typeId": "bef7-942a-1a23-59f8"
+              },
+              {
+                "name": "InSv",
+                "typeId": "55a7-5b54-c60d-11dc",
+                "$text": "4+"
+              }
+            ],
+            "name": "Tor Garadon",
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "hidden": false,
+            "id": "7c25-2fc1-6ba6-160d"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "In your Shooting phase, you can select one visible enemy unit within 18\" of this unit. That enemy unit cannot have the benefit of cover.",
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ],
+            "name": "Signum Array",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "dee6-67e8-9a8b-f5cd"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "This model's attacks that target a FORTIFICATION/MONSTER/VEHICLE unit have +2 S, AP and D.",
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ],
+            "name": "Siege Captain",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "653d-148d-7c06-2436"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "This model can be attached to the following units:\n■ Aggressor Squad\n■ Eradicator Squad with Heavy Bolters\n■ Eradicator Squad with Melta Rifles\n■ Heavy Intercessor Squad",
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ],
+            "name": "Leader",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "60a-b484-e0d7-43b7"
+          }
+        ],
+        "selectionEntries": [
+          {
+            "constraints": [
+              {
+                "type": "min",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "818c-2c2b-f3af-3548"
+              },
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "3d6c-c5ae-28ba-46c"
+              }
+            ],
+            "profiles": [
+              {
+                "characteristics": [
+                  {
+                    "$text": "18\"",
+                    "name": "Range",
+                    "typeId": "9896-9419-16a1-92fc"
+                  },
+                  {
+                    "$text": "3",
+                    "name": "A",
+                    "typeId": "3bb-c35f-f54-fb08"
+                  },
+                  {
+                    "$text": "2+",
+                    "name": "BS",
+                    "typeId": "94d-8a98-cf90-183e"
+                  },
+                  {
+                    "$text": "5",
+                    "name": "S",
+                    "typeId": "2229-f494-25db-c5d3"
+                  },
+                  {
+                    "$text": "-1",
+                    "name": "AP",
+                    "typeId": "9ead-8a10-520-de15"
+                  },
+                  {
+                    "$text": "2",
+                    "name": "D",
+                    "typeId": "a354-c1c8-a745-f9e3"
+                  },
+                  {
+                    "$text": "Anti-Vehicle 2+",
+                    "name": "Keywords",
+                    "typeId": "7f1b-8591-2fcf-d01c"
+                  }
+                ],
+                "name": "Artificer Grav-gun",
+                "typeId": "f77d-b953-8fa4-b762",
+                "typeName": "Ranged Weapons",
+                "hidden": false,
+                "id": "7dfb-44c4-1d55-3e2f"
+              }
+            ],
+            "infoLinks": [
+              {
+                "name": "Anti-",
+                "hidden": false,
+                "type": "rule",
+                "id": "ed21-2c2-10a2-cb2",
+                "targetId": "4111-82e3-9444-e942"
+              }
+            ],
+            "type": "upgrade",
+            "import": true,
+            "name": "Artificer Grav Gun",
+            "hidden": false,
+            "id": "660a-455b-8476-3f5d"
+          },
+          {
+            "constraints": [
+              {
+                "type": "min",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "e723-e6fb-8763-1478"
+              },
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "9ac-d4e2-3ab7-e7ad"
+              }
+            ],
+            "profiles": [
+              {
+                "characteristics": [
+                  {
+                    "$text": "Melee",
+                    "name": "Range",
+                    "typeId": "914c-b413-91e3-a132"
+                  },
+                  {
+                    "$text": "5",
+                    "name": "A",
+                    "typeId": "2337-daa1-6682-b110"
+                  },
+                  {
+                    "$text": "2+",
+                    "name": "WS",
+                    "typeId": "95d1-95f-45b4-11d6"
+                  },
+                  {
+                    "$text": "12",
+                    "name": "S",
+                    "typeId": "ab33-d393-96ce-ccba"
+                  },
+                  {
+                    "$text": "-2",
+                    "name": "AP",
+                    "typeId": "41a0-1301-112a-e2f2"
+                  },
+                  {
+                    "$text": "2",
+                    "name": "D",
+                    "typeId": "3254-9fe6-d824-513e"
+                  },
+                  {
+                    "$text": "-",
+                    "name": "Keywords",
+                    "typeId": "893f-9000-ccf7-648e"
+                  }
+                ],
+                "name": "Hand of Defiance",
+                "typeId": "8a40-4aaa-c780-9046",
+                "typeName": "Melee Weapons",
+                "hidden": false,
+                "id": "870d-a10c-b215-1395"
+              }
+            ],
+            "type": "upgrade",
+            "import": true,
+            "name": "Hand of Defiance",
+            "hidden": false,
+            "id": "a5c3-5888-85cf-8686"
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "db4-f942-30e6-6e3f"
+          }
+        ],
+        "modifiers": [
+          {
+            "conditionGroups": [
+              {
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "7709-796b-3022-31fe",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "or"
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
+          }
+        ],
+        "entryLinks": [
+          {
+            "import": true,
+            "name": "Warlord",
+            "hidden": false,
+            "type": "selectionEntry",
+            "id": "3a51-3c8f-f135-4372",
+            "targetId": "caa-f869-3cbd-b48e"
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "fbe7-519b-edb9-ecb9",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "entryLinks": [
+              {
+                "import": true,
+                "name": "Mighty Champions",
+                "hidden": false,
+                "id": "3103-afa4-1de4-0769",
+                "type": "selectionEntryGroup",
+                "targetId": "f842-6e90-bc5a-80f1"
+              }
+            ],
+            "name": "Crusade",
+            "id": "c27c-fd0e-f86a-787b",
+            "hidden": false,
+            "sortIndex": 1
+          }
+        ],
+        "type": "model",
+        "import": true,
+        "name": "Tor Garadon",
+        "hidden": false,
+        "id": "5936-83d6-4e30-915c",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "4f3b-3695-8361-95bd",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "129d-2da5-66f3-f4ec",
+                    "childName": "Aggressor Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "3bc7-8328-a080-3958",
+                    "childName": "Eradicator Squad with Heavy Bolters",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "c570-c6ba-c9dc-5a44",
+                    "childName": "Eradicator Squad with Melta Rifles",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "7324-e591-939b-b675",
+                    "childName": "Heavy Intercessor Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "categoryEntries": [
+      {
+        "name": "Darnath Lysander",
+        "hidden": false,
+        "id": "f797-f718-df7d-8545"
+      },
+      {
+        "name": "Tor Garadon",
+        "hidden": false,
+        "id": "3d09-3368-9c3c-9009"
+      },
+      {
+        "name": "Pedro Kantor",
+        "hidden": false,
+        "id": "7709-796b-3022-31fe"
+      }
+    ],
+    "entryLinks": [
+      {
+        "import": true,
+        "name": "Darnath Lysander",
+        "hidden": false,
+        "type": "selectionEntry",
+        "id": "1b9c-5fc3-d8c7-46fa",
+        "targetId": "eecd-6976-6410-1e42"
+      },
+      {
+        "import": true,
+        "name": "Tor Garadon",
+        "hidden": false,
+        "type": "selectionEntry",
+        "id": "109d-48c6-54ac-eb81",
+        "targetId": "5936-83d6-4e30-915c"
+      },
+      {
+        "import": true,
+        "name": "Deathwatch Terminator Squad",
+        "hidden": false,
+        "type": "selectionEntry",
+        "id": "5571-2de5-b9a4-eeef",
+        "targetId": "390e-706b-a059-378b",
+        "comment": "Deathwatch Support ally",
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "value": "887b-ab87-92a2-20f5",
+            "field": "category"
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "needs Deathwatch Support",
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "802f-57f2-1cd8-d09e",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "one kill team / one character",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "66ab-476a-134e-ec7b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "b169-ff89-b05e-3884",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "a077-e1c9-f8f0-d38",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "6cb-912c-c43-210b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "2544-5189-7806-30f3",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "c679-f252-32b1-ebcc",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "3dc8-1a38-c291-52ac",
+            "includeChildForces": true
+          }
+        ]
+      },
+      {
+        "import": true,
+        "name": "Deathwatch Veterans",
+        "hidden": false,
+        "type": "selectionEntry",
+        "id": "293d-6090-ce4a-65c5",
+        "targetId": "66ab-476a-134e-ec7b",
+        "comment": "Deathwatch Support ally",
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "value": "887b-ab87-92a2-20f5",
+            "field": "category"
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "needs Deathwatch Support",
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "802f-57f2-1cd8-d09e",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "one kill team / one character",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "390e-706b-a059-378b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "b169-ff89-b05e-3884",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "a077-e1c9-f8f0-d38",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "6cb-912c-c43-210b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "2544-5189-7806-30f3",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "c679-f252-32b1-ebcc",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "3bb7-c79f-a0f3-351b",
+            "includeChildForces": true
+          }
+        ]
+      },
+      {
+        "import": true,
+        "name": "Decimus Kill Team",
+        "hidden": false,
+        "type": "selectionEntry",
+        "id": "af3e-fbd2-21c9-9461",
+        "targetId": "b169-ff89-b05e-3884",
+        "comment": "Deathwatch Support ally",
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "value": "887b-ab87-92a2-20f5",
+            "field": "category"
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "needs Deathwatch Support",
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "802f-57f2-1cd8-d09e",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "one kill team / one character",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "390e-706b-a059-378b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "66ab-476a-134e-ec7b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "a077-e1c9-f8f0-d38",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "6cb-912c-c43-210b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "2544-5189-7806-30f3",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "c679-f252-32b1-ebcc",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "57b2-c74c-9636-41dd",
+            "includeChildForces": true
+          }
+        ]
+      },
+      {
+        "import": true,
+        "name": "Fortis Kill Team",
+        "hidden": false,
+        "type": "selectionEntry",
+        "id": "bec2-3d36-3e49-879d",
+        "targetId": "a077-e1c9-f8f0-d38",
+        "comment": "Deathwatch Support ally",
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "value": "887b-ab87-92a2-20f5",
+            "field": "category"
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "needs Deathwatch Support",
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "802f-57f2-1cd8-d09e",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "one kill team / one character",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "390e-706b-a059-378b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "66ab-476a-134e-ec7b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "b169-ff89-b05e-3884",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "6cb-912c-c43-210b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "2544-5189-7806-30f3",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "c679-f252-32b1-ebcc",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "c909-cdae-7416-34be",
+            "includeChildForces": true
+          }
+        ]
+      },
+      {
+        "import": true,
+        "name": "Indomitor Kill Team",
+        "hidden": false,
+        "type": "selectionEntry",
+        "id": "6331-b3f0-6f1c-f061",
+        "targetId": "6cb-912c-c43-210b",
+        "comment": "Deathwatch Support ally",
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "value": "887b-ab87-92a2-20f5",
+            "field": "category"
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "needs Deathwatch Support",
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "802f-57f2-1cd8-d09e",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "one kill team / one character",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "390e-706b-a059-378b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "66ab-476a-134e-ec7b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "b169-ff89-b05e-3884",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "a077-e1c9-f8f0-d38",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "2544-5189-7806-30f3",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "c679-f252-32b1-ebcc",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "2557-bc38-fa73-a52c",
+            "includeChildForces": true
+          }
+        ]
+      },
+      {
+        "import": true,
+        "name": "Spectrus Kill Team",
+        "hidden": false,
+        "type": "selectionEntry",
+        "id": "a5c5-7b4d-c13d-4a7c",
+        "targetId": "2544-5189-7806-30f3",
+        "comment": "Deathwatch Support ally",
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "value": "887b-ab87-92a2-20f5",
+            "field": "category"
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "needs Deathwatch Support",
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "802f-57f2-1cd8-d09e",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "one kill team / one character",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "390e-706b-a059-378b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "66ab-476a-134e-ec7b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "b169-ff89-b05e-3884",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "a077-e1c9-f8f0-d38",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "6cb-912c-c43-210b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "c679-f252-32b1-ebcc",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "e356-bb93-a32d-df46",
+            "includeChildForces": true
+          }
+        ]
+      },
+      {
+        "import": true,
+        "name": "Talonstrike Kill Team",
+        "hidden": false,
+        "type": "selectionEntry",
+        "id": "d335-b764-71de-79cb",
+        "targetId": "c679-f252-32b1-ebcc",
+        "comment": "Deathwatch Support ally",
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "value": "887b-ab87-92a2-20f5",
+            "field": "category"
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "needs Deathwatch Support",
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "802f-57f2-1cd8-d09e",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "one kill team / one character",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "390e-706b-a059-378b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "66ab-476a-134e-ec7b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "b169-ff89-b05e-3884",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "a077-e1c9-f8f0-d38",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "6cb-912c-c43-210b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "2544-5189-7806-30f3",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "a182-dcec-5437-ea76",
+            "includeChildForces": true
+          }
+        ]
+      },
+      {
+        "import": true,
+        "name": "Watch Master",
+        "hidden": false,
+        "type": "selectionEntry",
+        "id": "6575-95ee-bae5-c0d3",
+        "targetId": "f7c3-45d2-a7ac-d8bc",
+        "comment": "Deathwatch Support ally",
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "value": "887b-ab87-92a2-20f5",
+            "field": "category"
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "needs Deathwatch Support",
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "802f-57f2-1cd8-d09e",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "one kill team / one character",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "3d7c-2de-31ea-b028",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "c21f-a5c7-6006-c587",
+            "includeChildForces": true
+          }
+        ]
+      },
+      {
+        "import": true,
+        "name": "Watch Captain Artemis",
+        "hidden": false,
+        "type": "selectionEntry",
+        "id": "5b98-3e92-e425-8f5e",
+        "targetId": "3d7c-2de-31ea-b028",
+        "comment": "Deathwatch Support ally",
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "value": "887b-ab87-92a2-20f5",
+            "field": "category"
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "needs Deathwatch Support",
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "802f-57f2-1cd8-d09e",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "one kill team / one character",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "f7c3-45d2-a7ac-d8bc",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "5ce1-7456-5a7e-bfd6",
+            "includeChildForces": true
+          }
+        ]
+      }
+    ],
+    "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
+    "library": false,
+    "id": "5d6e-fd3-330a-11dd",
+    "name": "Imperium - Adeptus Astartes - Imperial Fists",
+    "gameSystemId": "sys-352e-adc2-7639-d610",
+    "gameSystemRevision": 1,
+    "revision": 12,
+    "battleScribeVersion": 2.03,
+    "type": "catalogue",
+    "selectionEntries": []
+  }
+}
