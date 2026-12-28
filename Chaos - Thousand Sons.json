@@ -4272,7 +4272,16 @@
             "hidden": false,
             "collective": false,
             "import": true,
-            "type": "upgrade"
+            "type": "upgrade",
+            "categoryLinks": [
+              {
+                "name": "Psychic Weapon",
+                "hidden": false,
+                "id": "93cb-1ca3-442f-fb48",
+                "targetId": "4546-4a0c-b3be-e84c",
+                "primary": false
+              }
+            ]
           },
           {
             "constraints": [
@@ -4366,7 +4375,16 @@
             "hidden": false,
             "collective": false,
             "import": true,
-            "type": "upgrade"
+            "type": "upgrade",
+            "categoryLinks": [
+              {
+                "name": "Psychic Weapon",
+                "hidden": false,
+                "id": "78b6-9ff1-25f3-208d",
+                "targetId": "4546-4a0c-b3be-e84c",
+                "primary": false
+              }
+            ]
           }
         ],
         "entryLinks": [
@@ -11130,6 +11148,13 @@
                     "id": "8b69-239f-8f95-eea0",
                     "targetId": "4986-bf86-beb4-13ac",
                     "primary": false
+                  },
+                  {
+                    "name": "Torrent Weapon",
+                    "hidden": false,
+                    "id": "5e81-4821-bb50-9e68",
+                    "targetId": "064a-0470-60eb-e3ef",
+                    "primary": false
                   }
                 ],
                 "selectionEntryGroups": [
@@ -12774,6 +12799,13 @@
             "hidden": false,
             "id": "4ec2-ac80-a3a1-06bf",
             "targetId": "e993-e086-6de1-12af",
+            "primary": false
+          },
+          {
+            "name": "Torrent Weapon",
+            "hidden": false,
+            "id": "0a43-6708-2635-6427",
+            "targetId": "064a-0470-60eb-e3ef",
             "primary": false
           }
         ],
@@ -14908,7 +14940,16 @@
                     "name": "Baleflamer",
                     "hidden": false,
                     "id": "7b86-6653-3e32-e675",
-                    "collective": false
+                    "collective": false,
+                    "categoryLinks": [
+                      {
+                        "name": "Torrent Weapon",
+                        "hidden": false,
+                        "id": "7fb4-43d3-b7fa-8153",
+                        "targetId": "064a-0470-60eb-e3ef",
+                        "primary": false
+                      }
+                    ]
                   }
                 ],
                 "entryLinks": [
@@ -15663,6 +15704,13 @@
                     "hidden": false,
                     "id": "f27f-9e4f-408f-61a2",
                     "targetId": "e993-e086-6de1-12af",
+                    "primary": false
+                  },
+                  {
+                    "name": "Torrent Weapon",
+                    "hidden": false,
+                    "id": "4318-4ce5-0253-a691",
+                    "targetId": "064a-0470-60eb-e3ef",
                     "primary": false
                   }
                 ],
@@ -16608,7 +16656,16 @@
             "hidden": false,
             "collective": false,
             "import": true,
-            "type": "upgrade"
+            "type": "upgrade",
+            "categoryLinks": [
+              {
+                "name": "Psychic Weapon",
+                "hidden": false,
+                "id": "ecb1-82e6-52b4-1c54",
+                "targetId": "4546-4a0c-b3be-e84c",
+                "primary": false
+              }
+            ]
           },
           {
             "constraints": [
@@ -16746,7 +16803,16 @@
             "hidden": false,
             "collective": false,
             "import": true,
-            "type": "upgrade"
+            "type": "upgrade",
+            "categoryLinks": [
+              {
+                "name": "Psychic Weapon",
+                "hidden": false,
+                "id": "edb6-f9bc-ccae-a884",
+                "targetId": "4546-4a0c-b3be-e84c",
+                "primary": false
+              }
+            ]
           },
           {
             "constraints": [
@@ -16847,7 +16913,16 @@
             "hidden": false,
             "collective": false,
             "import": true,
-            "type": "upgrade"
+            "type": "upgrade",
+            "categoryLinks": [
+              {
+                "name": "Psychic Weapon",
+                "hidden": false,
+                "id": "c4e6-bcb5-8492-2ff0",
+                "targetId": "4546-4a0c-b3be-e84c",
+                "primary": false
+              }
+            ]
           }
         ],
         "entryLinks": [
@@ -19076,6 +19151,13 @@
                         "id": "4c9c-3113-9e9a-c2fe",
                         "targetId": "e993-e086-6de1-12af",
                         "primary": false
+                      },
+                      {
+                        "name": "Torrent Weapon",
+                        "hidden": false,
+                        "id": "0e58-fa1d-d3de-8c96",
+                        "targetId": "064a-0470-60eb-e3ef",
+                        "primary": false
                       }
                     ],
                     "id": "2e4b-dfab-27ef-87d9",
@@ -20048,6 +20130,13 @@
                         "hidden": false,
                         "id": "d192-e82b-0c0c-aef5",
                         "targetId": "e993-e086-6de1-12af",
+                        "primary": false
+                      },
+                      {
+                        "name": "Torrent Weapon",
+                        "hidden": false,
+                        "id": "836d-bd34-c9e4-2d96",
+                        "targetId": "064a-0470-60eb-e3ef",
                         "primary": false
                       }
                     ],
@@ -28579,6 +28668,37 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Warpmeld Pact detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "5be7-3aa8-5d64-cbaf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Warpmeld Pact",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Unit",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "bef7-942a-1a23-59f8",
+                "affects": "self.entries.recursive.profiles.Unit"
+              }
+            ]
           }
         ],
         "entryLinks": [
@@ -33802,6 +33922,13 @@
                             "id": "57f4-8085-0e20-10c7",
                             "targetId": "e993-e086-6de1-12af",
                             "primary": false
+                          },
+                          {
+                            "name": "Torrent Weapon",
+                            "hidden": false,
+                            "id": "2c72-a208-6032-61ce",
+                            "targetId": "064a-0470-60eb-e3ef",
+                            "primary": false
                           }
                         ],
                         "type": "upgrade",
@@ -34516,6 +34643,13 @@
             "hidden": false,
             "id": "9fcf-b158-572e-79c7",
             "targetId": "eeda-8544-a2f3-3fab",
+            "primary": false
+          },
+          {
+            "name": "Torrent Weapon",
+            "hidden": false,
+            "id": "70b7-951c-b113-e0da",
+            "targetId": "064a-0470-60eb-e3ef",
             "primary": false
           }
         ],
@@ -35865,7 +35999,16 @@
             "import": true,
             "name": "Infernal Gateway",
             "hidden": false,
-            "id": "6daf-a88c-df9a-a683"
+            "id": "6daf-a88c-df9a-a683",
+            "categoryLinks": [
+              {
+                "name": "Psychic Weapon",
+                "hidden": false,
+                "id": "caa0-278a-0b7a-fdeb",
+                "targetId": "4546-4a0c-b3be-e84c",
+                "primary": false
+              }
+            ]
           },
           {
             "constraints": [
@@ -35947,7 +36090,16 @@
             "import": true,
             "name": "Staff of Tomorrow",
             "hidden": false,
-            "id": "0c50-0258-56ee-3c84"
+            "id": "0c50-0258-56ee-3c84",
+            "categoryLinks": [
+              {
+                "name": "Psychic Weapon",
+                "hidden": false,
+                "id": "4284-6744-42cc-483e",
+                "targetId": "4546-4a0c-b3be-e84c",
+                "primary": false
+              }
+            ]
           }
         ],
         "constraints": [
@@ -36372,7 +36524,16 @@
             "import": true,
             "name": "Bolt of Change",
             "hidden": false,
-            "id": "11f5-efee-2478-1d28"
+            "id": "11f5-efee-2478-1d28",
+            "categoryLinks": [
+              {
+                "name": "Psychic Weapon",
+                "hidden": false,
+                "id": "e1ab-5399-8d84-6f86",
+                "targetId": "4546-4a0c-b3be-e84c",
+                "primary": false
+              }
+            ]
           },
           {
             "constraints": [
@@ -36454,7 +36615,16 @@
             "import": true,
             "name": "Staff of Tzeentch",
             "hidden": false,
-            "id": "eca0-8c57-b684-d3d4"
+            "id": "eca0-8c57-b684-d3d4",
+            "categoryLinks": [
+              {
+                "name": "Psychic Weapon",
+                "hidden": false,
+                "id": "3617-9bbf-7ec9-7f4e",
+                "targetId": "4546-4a0c-b3be-e84c",
+                "primary": false
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -36531,7 +36701,16 @@
                 "import": true,
                 "name": "Rod of sorcery",
                 "hidden": false,
-                "id": "f698-1f0c-2933-ff77"
+                "id": "f698-1f0c-2933-ff77",
+                "categoryLinks": [
+                  {
+                    "name": "Psychic Weapon",
+                    "hidden": false,
+                    "id": "8060-c232-ef99-de12",
+                    "targetId": "4546-4a0c-b3be-e84c",
+                    "primary": false
+                  }
+                ]
               },
               {
                 "constraints": [
@@ -37039,7 +37218,23 @@
                 "import": true,
                 "name": "Flickering flames",
                 "hidden": false,
-                "id": "0d2d-0de5-745f-96b9"
+                "id": "0d2d-0de5-745f-96b9",
+                "categoryLinks": [
+                  {
+                    "name": "Psychic Weapon",
+                    "hidden": false,
+                    "id": "904a-6d13-32f8-2832",
+                    "targetId": "4546-4a0c-b3be-e84c",
+                    "primary": false
+                  },
+                  {
+                    "name": "Torrent Weapon",
+                    "hidden": false,
+                    "id": "a83e-08cd-a441-c674",
+                    "targetId": "064a-0470-60eb-e3ef",
+                    "primary": false
+                  }
+                ]
               }
             ],
             "type": "model",
@@ -37215,7 +37410,23 @@
                 "import": true,
                 "name": "Flickering flames",
                 "hidden": false,
-                "id": "5750-084d-7287-4588"
+                "id": "5750-084d-7287-4588",
+                "categoryLinks": [
+                  {
+                    "name": "Psychic Weapon",
+                    "hidden": false,
+                    "id": "47fb-16dc-5df7-a6fd",
+                    "targetId": "4546-4a0c-b3be-e84c",
+                    "primary": false
+                  },
+                  {
+                    "name": "Torrent Weapon",
+                    "hidden": false,
+                    "id": "f89e-517d-da64-5bea",
+                    "targetId": "064a-0470-60eb-e3ef",
+                    "primary": false
+                  }
+                ]
               }
             ],
             "type": "model",
@@ -42283,6 +42494,13 @@
                         "hidden": false,
                         "id": "4413-cc17-3952-4cb5",
                         "targetId": "6337-b83b-0d1e-5770",
+                        "primary": false
+                      },
+                      {
+                        "name": "Torrent Weapon",
+                        "hidden": false,
+                        "id": "d0f0-ee26-f1b2-e8b1",
+                        "targetId": "064a-0470-60eb-e3ef",
                         "primary": false
                       }
                     ],
@@ -47357,7 +47575,45 @@
                 "name": "Arcane Might",
                 "hidden": false,
                 "id": "9d89-dede-5aac-0bcb",
-                "sortIndex": 9
+                "sortIndex": 9,
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Arcane Might",
+                        "field": "annotation",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                        "join": ", "
+                      },
+                      {
+                        "type": "append",
+                        "value": "Arcane Might",
+                        "field": "annotation",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Melee Weapons",
+                        "join": ", "
+                      },
+                      {
+                        "type": "increment",
+                        "value": 1,
+                        "field": "2229-f494-25db-c5d3",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.4546-4a0c-b3be-e84c.profiles.Ranged Weapons"
+                      },
+                      {
+                        "type": "increment",
+                        "value": 1,
+                        "field": "ab33-d393-96ce-ccba",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.4546-4a0c-b3be-e84c.profiles.Melee Weapons"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "costs": [
@@ -54809,6 +55065,13 @@
                     "id": "a07b-3685-4e1f-1629",
                     "targetId": "4986-bf86-beb4-13ac",
                     "primary": false
+                  },
+                  {
+                    "name": "Torrent Weapon",
+                    "hidden": false,
+                    "id": "0951-4aab-b2a8-c783",
+                    "targetId": "064a-0470-60eb-e3ef",
+                    "primary": false
                   }
                 ],
                 "selectionEntryGroups": [
@@ -55434,6 +55697,13 @@
                     "id": "aaf0-89e6-5b2b-5bb9",
                     "targetId": "e993-e086-6de1-12af",
                     "primary": false
+                  },
+                  {
+                    "name": "Torrent Weapon",
+                    "hidden": false,
+                    "id": "cd6b-6dc2-8831-3f04",
+                    "targetId": "064a-0470-60eb-e3ef",
+                    "primary": false
                   }
                 ],
                 "selectionEntryGroups": [
@@ -55699,6 +55969,13 @@
                     "hidden": false,
                     "id": "f84b-c4e2-5062-f246",
                     "targetId": "eeda-8544-a2f3-3fab",
+                    "primary": false
+                  },
+                  {
+                    "name": "Torrent Weapon",
+                    "hidden": false,
+                    "id": "47d7-c2fb-aee8-9c45",
+                    "targetId": "064a-0470-60eb-e3ef",
                     "primary": false
                   }
                 ],
@@ -56368,6 +56645,13 @@
                     "id": "1841-7913-b6bd-1d53",
                     "targetId": "e993-e086-6de1-12af",
                     "primary": false
+                  },
+                  {
+                    "name": "Torrent Weapon",
+                    "hidden": false,
+                    "id": "166f-5359-212a-04ea",
+                    "targetId": "064a-0470-60eb-e3ef",
+                    "primary": false
                   }
                 ],
                 "profiles": [
@@ -56805,6 +57089,13 @@
                     "hidden": false,
                     "id": "9800-37a2-441e-c875",
                     "targetId": "e993-e086-6de1-12af",
+                    "primary": false
+                  },
+                  {
+                    "name": "Torrent Weapon",
+                    "hidden": false,
+                    "id": "623b-3266-53b8-8786",
+                    "targetId": "064a-0470-60eb-e3ef",
                     "primary": false
                   }
                 ],
@@ -57818,6 +58109,45 @@
                             "childName": "Thicket of Bladed Bone"
                           }
                         ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Thicket of Bladed Bone",
+                        "field": "annotation",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Melee Weapons",
+                        "join": ", "
+                      },
+                      {
+                        "type": "decrement",
+                        "value": 1,
+                        "field": "41a0-1301-112a-e2f2",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Melee Weapons"
+                      },
+                      {
+                        "type": "replace",
+                        "value": "",
+                        "field": "893f-9000-ccf7-648e",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Melee Weapons",
+                        "arg": "^-$",
+                        "position": 1
+                      },
+                      {
+                        "type": "append",
+                        "value": "Cleave 1",
+                        "field": "893f-9000-ccf7-648e",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Melee Weapons",
+                        "join": ", ",
+                        "skipIfPresent": "Cleave"
                       }
                     ]
                   }

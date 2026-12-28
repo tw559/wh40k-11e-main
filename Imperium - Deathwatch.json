@@ -2658,6 +2658,88 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Anvil Siege Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "b7d2-99c0-a2ed-3dce",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Anvil Siege Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Heavy",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Heavy"
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Firestorm Assault Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "abb4-dc89-4e0-9150",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Firestorm Assault Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -2786,15 +2868,6 @@
                                 "value": 1,
                                 "field": "selections",
                                 "scope": "model",
-                                "childId": "d4ed-181-c948-c9e6",
-                                "shared": true,
-                                "includeChildSelections": true
-                              },
-                              {
-                                "type": "atLeast",
-                                "value": 1,
-                                "field": "selections",
-                                "scope": "model",
                                 "childId": "71df-3585-6b7-7e38",
                                 "shared": true,
                                 "includeChildSelections": true
@@ -2805,15 +2878,6 @@
                                 "field": "selections",
                                 "scope": "model",
                                 "childId": "cffd-b178-2337-be21",
-                                "shared": true,
-                                "includeChildSelections": true
-                              },
-                              {
-                                "type": "atLeast",
-                                "value": 1,
-                                "field": "selections",
-                                "scope": "model",
-                                "childId": "90fe-a335-4f97-252e",
                                 "shared": true,
                                 "includeChildSelections": true
                               },
@@ -3320,7 +3384,16 @@
             "hidden": false,
             "id": "76ca-f0fb-310-285a",
             "publicationId": "4115-3627-e608-39f6",
-            "page": 9
+            "page": 9,
+            "categoryLinks": [
+              {
+                "name": "Torrent Weapon",
+                "hidden": false,
+                "id": "6668-4a9d-76bf-8ecc",
+                "targetId": "064a-0470-60eb-e3ef",
+                "primary": false
+              }
+            ]
           },
           {
             "constraints": [
@@ -3539,6 +3612,90 @@
             "skipIfPresent": "Sustained Hits",
             "comment": "leader-effect"
           }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Anvil Siege Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "b7d2-99c0-a2ed-3dce",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Anvil Siege Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Heavy",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Heavy"
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Firestorm Assault Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "abb4-dc89-4e0-9150",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Firestorm Assault Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
+          }
         ]
       },
       {
@@ -3676,7 +3833,16 @@
         "import": true,
         "name": "Heavy flamer",
         "hidden": false,
-        "id": "f705-bc58-183b-767"
+        "id": "f705-bc58-183b-767",
+        "categoryLinks": [
+          {
+            "name": "Torrent Weapon",
+            "hidden": false,
+            "id": "901c-afba-e683-e5d1",
+            "targetId": "064a-0470-60eb-e3ef",
+            "primary": false
+          }
+        ]
       },
       {
         "comment": "Armoury",
@@ -5222,6 +5388,88 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Anvil Siege Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "b7d2-99c0-a2ed-3dce",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Anvil Siege Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Heavy",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Heavy"
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Firestorm Assault Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "abb4-dc89-4e0-9150",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Firestorm Assault Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -6898,7 +7146,16 @@
                 "hidden": false,
                 "id": "c48b-daed-df-20b",
                 "publicationId": "4115-3627-e608-39f6",
-                "page": 11
+                "page": 11,
+                "categoryLinks": [
+                  {
+                    "name": "Psychic Weapon",
+                    "hidden": false,
+                    "id": "852f-9379-2ba1-82d8",
+                    "targetId": "4546-4a0c-b3be-e84c",
+                    "primary": false
+                  }
+                ]
               },
               {
                 "constraints": [
@@ -6982,7 +7239,16 @@
                 "hidden": false,
                 "id": "f536-dd2f-14d1-24c5",
                 "publicationId": "4115-3627-e608-39f6",
-                "page": 11
+                "page": 11,
+                "categoryLinks": [
+                  {
+                    "name": "Psychic Weapon",
+                    "hidden": false,
+                    "id": "40e0-b4c4-4ee7-b441",
+                    "targetId": "4546-4a0c-b3be-e84c",
+                    "primary": false
+                  }
+                ]
               },
               {
                 "profiles": [
@@ -7382,7 +7648,16 @@
                 "hidden": false,
                 "id": "ad82-8000-8d9d-8fa8",
                 "publicationId": "4115-3627-e608-39f6",
-                "page": 11
+                "page": 11,
+                "categoryLinks": [
+                  {
+                    "name": "Torrent Weapon",
+                    "hidden": false,
+                    "id": "9da9-d310-6196-2bce",
+                    "targetId": "064a-0470-60eb-e3ef",
+                    "primary": false
+                  }
+                ]
               },
               {
                 "constraints": [
@@ -10259,6 +10534,88 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Anvil Siege Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "b7d2-99c0-a2ed-3dce",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Anvil Siege Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Heavy",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Heavy"
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Firestorm Assault Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "abb4-dc89-4e0-9150",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Firestorm Assault Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -12495,6 +12852,88 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Anvil Siege Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "b7d2-99c0-a2ed-3dce",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Anvil Siege Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Heavy",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Heavy"
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Firestorm Assault Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "abb4-dc89-4e0-9150",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Firestorm Assault Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -13525,7 +13964,16 @@
                         "hidden": false,
                         "id": "5633-82d7-6f6a-317a",
                         "publicationId": "4115-3627-e608-39f6",
-                        "page": 25
+                        "page": 25,
+                        "categoryLinks": [
+                          {
+                            "name": "Torrent Weapon",
+                            "hidden": false,
+                            "id": "a2fd-6ccb-0097-bcff",
+                            "targetId": "064a-0470-60eb-e3ef",
+                            "primary": false
+                          }
+                        ]
                       },
                       {
                         "profiles": [
@@ -14510,6 +14958,88 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Anvil Siege Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "b7d2-99c0-a2ed-3dce",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Anvil Siege Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Heavy",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Heavy"
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Firestorm Assault Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "abb4-dc89-4e0-9150",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Firestorm Assault Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -17160,6 +17690,88 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Anvil Siege Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "b7d2-99c0-a2ed-3dce",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Anvil Siege Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Heavy",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Heavy"
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Firestorm Assault Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "abb4-dc89-4e0-9150",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Firestorm Assault Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -19869,6 +20481,88 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Anvil Siege Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "b7d2-99c0-a2ed-3dce",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Anvil Siege Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Heavy",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Heavy"
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Firestorm Assault Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "abb4-dc89-4e0-9150",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Firestorm Assault Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -21617,6 +22311,88 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Anvil Siege Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "b7d2-99c0-a2ed-3dce",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Anvil Siege Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Heavy",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Heavy"
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Firestorm Assault Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "abb4-dc89-4e0-9150",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Firestorm Assault Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -22696,6 +23472,88 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Anvil Siege Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "b7d2-99c0-a2ed-3dce",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Anvil Siege Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Heavy",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Heavy"
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Firestorm Assault Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "abb4-dc89-4e0-9150",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Firestorm Assault Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "type": "unit",

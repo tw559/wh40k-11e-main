@@ -30705,7 +30705,41 @@
             "hidden": false,
             "id": "b3fd-908e-84c1-ae06",
             "collective": false,
-            "sortIndex": 16
+            "sortIndex": 16,
+            "modifierGroups": [
+              {
+                "type": "and",
+                "comment": "enhancement-effect",
+                "modifiers": [
+                  {
+                    "type": "append",
+                    "value": "Mantle of Elders",
+                    "field": "annotation",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                    "join": ", "
+                  },
+                  {
+                    "type": "replace",
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                    "arg": "^-$",
+                    "position": 1
+                  },
+                  {
+                    "type": "append",
+                    "value": "Ignores Cover",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                    "join": ", ",
+                    "skipIfPresent": "Ignores Cover"
+                  }
+                ]
+              }
+            ]
           },
           {
             "constraints": [
@@ -30849,7 +30883,30 @@
             "hidden": false,
             "id": "2e1b-db01-0680-e689",
             "collective": false,
-            "sortIndex": 13
+            "sortIndex": 13,
+            "modifierGroups": [
+              {
+                "type": "and",
+                "comment": "enhancement-effect",
+                "modifiers": [
+                  {
+                    "type": "append",
+                    "value": "Calculated Tenacity",
+                    "field": "annotation",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.profiles.Unit",
+                    "join": ", "
+                  },
+                  {
+                    "type": "increment",
+                    "value": 1,
+                    "field": "bef7-942a-1a23-59f8",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.profiles.Unit"
+                  }
+                ]
+              }
+            ]
           },
           {
             "constraints": [
@@ -32061,7 +32118,30 @@
                 "name": "Ironskein",
                 "hidden": false,
                 "id": "ef91-2506-ac67-5a93",
-                "sortIndex": 11
+                "sortIndex": 11,
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Ironskein",
+                        "field": "annotation",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Unit",
+                        "join": ", "
+                      },
+                      {
+                        "type": "increment",
+                        "value": 2,
+                        "field": "750a-a2ec-90d3-21fe",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Unit"
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "modifiers": [
@@ -32420,6 +32500,29 @@
                     "name": "Enhancements",
                     "typeId": "f759-1bc4-cb3a-f0d2",
                     "value": 1
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Ironskein",
+                        "field": "annotation",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Unit",
+                        "join": ", "
+                      },
+                      {
+                        "type": "increment",
+                        "value": 2,
+                        "field": "750a-a2ec-90d3-21fe",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Unit"
+                      }
+                    ]
                   }
                 ]
               },

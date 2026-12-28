@@ -57450,14 +57450,6 @@
                         "position": -1
                       },
                       {
-                        "type": "decrement",
-                        "value": 1,
-                        "field": "2337-daa1-6682-b110",
-                        "scope": "model",
-                        "affects": "self.entries.recursive.84c4-6d1e-e724-bd6e.profiles.Melee Weapons",
-                        "position": -1
-                      },
-                      {
                         "type": "replace",
                         "field": "2337-daa1-6682-b110",
                         "scope": "model",
@@ -59451,14 +59443,6 @@
                         "field": "2337-daa1-6682-b110",
                         "scope": "model",
                         "affects": "self.entries.recursive.profiles.Melee Weapons",
-                        "position": -1
-                      },
-                      {
-                        "type": "decrement",
-                        "value": 1,
-                        "field": "2337-daa1-6682-b110",
-                        "scope": "model",
-                        "affects": "self.entries.recursive.84c4-6d1e-e724-bd6e.profiles.Melee Weapons",
                         "position": -1
                       },
                       {
@@ -67181,6 +67165,27 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Apocalyptic Steeds",
+                        "field": "annotation",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Unit",
+                        "join": ", "
+                      },
+                      {
+                        "type": "increment",
+                        "value": 1,
+                        "field": "e703-ecb6-5ce7-aec1",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Unit"
+                      }
+                    ]
                   }
                 ]
               },
@@ -67576,6 +67581,27 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Swollen with Power",
+                        "field": "annotation",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Unit",
+                        "join": ", "
+                      },
+                      {
+                        "type": "increment",
+                        "value": 2,
+                        "field": "750a-a2ec-90d3-21fe",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Unit"
+                      }
+                    ]
                   }
                 ]
               }
@@ -67787,6 +67813,42 @@
                             "includeChildForces": true
                           }
                         ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Bane-forged weapons",
+                        "field": "annotation",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                        "join": ", "
+                      },
+                      {
+                        "type": "append",
+                        "value": "Bane-forged weapons",
+                        "field": "annotation",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Melee Weapons",
+                        "join": ", "
+                      },
+                      {
+                        "type": "increment",
+                        "value": 1,
+                        "field": "2229-f494-25db-c5d3",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Ranged Weapons"
+                      },
+                      {
+                        "type": "increment",
+                        "value": 1,
+                        "field": "ab33-d393-96ce-ccba",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Melee Weapons"
                       }
                     ]
                   }

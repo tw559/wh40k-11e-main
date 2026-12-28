@@ -3764,6 +3764,13 @@
                         "id": "7b65-f092-ff51-bd21",
                         "targetId": "e993-e086-6de1-12af",
                         "primary": false
+                      },
+                      {
+                        "name": "Torrent Weapon",
+                        "hidden": false,
+                        "id": "abb5-4371-ae51-4edf",
+                        "targetId": "064a-0470-60eb-e3ef",
+                        "primary": false
                       }
                     ],
                     "entryLinks": [
@@ -5373,6 +5380,13 @@
                         "hidden": false,
                         "id": "8964-a298-22f0-7b3f",
                         "targetId": "e993-e086-6de1-12af",
+                        "primary": false
+                      },
+                      {
+                        "name": "Torrent Weapon",
+                        "hidden": false,
+                        "id": "9262-dd0b-8119-1fa5",
+                        "targetId": "064a-0470-60eb-e3ef",
                         "primary": false
                       }
                     ],
@@ -8385,6 +8399,13 @@
                             "hidden": false,
                             "id": "fd5f-904b-c111-5927",
                             "targetId": "e993-e086-6de1-12af",
+                            "primary": false
+                          },
+                          {
+                            "name": "Torrent Weapon",
+                            "hidden": false,
+                            "id": "8c58-bbb5-3184-ba84",
+                            "targetId": "064a-0470-60eb-e3ef",
                             "primary": false
                           }
                         ],
@@ -11502,6 +11523,13 @@
                                 "id": "7193-e5ec-fec5-e82d",
                                 "targetId": "e993-e086-6de1-12af",
                                 "primary": false
+                              },
+                              {
+                                "name": "Torrent Weapon",
+                                "hidden": false,
+                                "id": "0469-05c5-317e-fd94",
+                                "targetId": "064a-0470-60eb-e3ef",
+                                "primary": false
                               }
                             ],
                             "type": "upgrade",
@@ -13308,6 +13336,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Armoured Warhost detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "a27b-ac32-f0fd-8111",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Armoured Warhost",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "id": "90c9-aaac-5ef8-f043",
@@ -17538,7 +17607,16 @@
             "import": true,
             "name": "Staff of Ulthamar and witchblade",
             "hidden": false,
-            "id": "bfdd-2002-7f3c-cd0c"
+            "id": "bfdd-2002-7f3c-cd0c",
+            "categoryLinks": [
+              {
+                "name": "Psychic Weapon",
+                "hidden": false,
+                "id": "bfc4-0ce9-ae8e-fe0a",
+                "targetId": "4546-4a0c-b3be-e84c",
+                "primary": false
+              }
+            ]
           },
           {
             "profiles": [
@@ -17611,7 +17689,16 @@
             "import": true,
             "name": "Mind War",
             "hidden": false,
-            "id": "2508-731f-33dc-aa18"
+            "id": "2508-731f-33dc-aa18",
+            "categoryLinks": [
+              {
+                "name": "Psychic Weapon",
+                "hidden": false,
+                "id": "1a68-0bf7-7824-a664",
+                "targetId": "4546-4a0c-b3be-e84c",
+                "primary": false
+              }
+            ]
           }
         ],
         "entryLinks": [
@@ -18814,6 +18901,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Armoured Warhost detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "a27b-ac32-f0fd-8111",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Armoured Warhost",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "id": "1d83-167-486c-bac4",
@@ -19329,7 +19457,27 @@
                     "typeId": "f77d-b953-8fa4-b762",
                     "typeName": "Ranged Weapons",
                     "hidden": false,
-                    "id": "bbcb-fbad-23ee-79e9"
+                    "id": "bbcb-fbad-23ee-79e9",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Devastating Wounds",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "join": ", ",
+                        "skipIfPresent": "Devastating Wounds",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "root-entry",
+                            "childId": "15a4-4dee-37f6-8d4b",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
                   }
                 ],
                 "infoLinks": [
@@ -20257,7 +20405,27 @@
                     "typeId": "f77d-b953-8fa4-b762",
                     "typeName": "Ranged Weapons",
                     "hidden": false,
-                    "id": "b718-46ea-b550-2352"
+                    "id": "b718-46ea-b550-2352",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Devastating Wounds",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "join": ", ",
+                        "skipIfPresent": "Devastating Wounds",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "root-entry",
+                            "childId": "15a4-4dee-37f6-8d4b",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
                   }
                 ],
                 "infoLinks": [
@@ -23523,6 +23691,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Armoured Warhost detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "a27b-ac32-f0fd-8111",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Armoured Warhost",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "id": "9940-a69b-682e-ccf4",
@@ -25483,6 +25692,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Armoured Warhost detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "a27b-ac32-f0fd-8111",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Armoured Warhost",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "id": "551b-900c-3681-8f11",
@@ -30747,6 +30997,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Armoured Warhost detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "a27b-ac32-f0fd-8111",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Armoured Warhost",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "id": "908a-fc2b-5a53-599f",
@@ -35702,6 +35993,70 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Serpent's Brood detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "5ad5-9b0d-a70e-b9ec",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Serpent's Brood",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "append",
+                "value": "Serpent's Brood",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Sustained Hits 1",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits"
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Sustained Hits 1",
+                "field": "893f-9000-ccf7-648e",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits"
+              }
+            ]
           }
         ],
         "id": "9270-4b93-ca59-f3ed",
@@ -37861,6 +38216,111 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Armoured Warhost detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "a27b-ac32-f0fd-8111",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Armoured Warhost",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Serpent's Brood detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "5ad5-9b0d-a70e-b9ec",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Serpent's Brood",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "append",
+                "value": "Serpent's Brood",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Sustained Hits 1",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits"
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Sustained Hits 1",
+                "field": "893f-9000-ccf7-648e",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits"
+              }
+            ]
           }
         ],
         "id": "854b-f8e-28fa-8c24",
@@ -43515,7 +43975,23 @@
             "import": true,
             "name": "Swirling soul energy",
             "hidden": false,
-            "id": "bb4b-fdd7-ade-3990"
+            "id": "bb4b-fdd7-ade-3990",
+            "categoryLinks": [
+              {
+                "name": "Psychic Weapon",
+                "hidden": false,
+                "id": "25b0-f4f9-b8f2-2a86",
+                "targetId": "4546-4a0c-b3be-e84c",
+                "primary": false
+              },
+              {
+                "name": "Torrent Weapon",
+                "hidden": false,
+                "id": "9681-5255-276c-4290",
+                "targetId": "064a-0470-60eb-e3ef",
+                "primary": false
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -47982,6 +48458,111 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Armoured Warhost detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "a27b-ac32-f0fd-8111",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Armoured Warhost",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Serpent's Brood detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "5ad5-9b0d-a70e-b9ec",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Serpent's Brood",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "append",
+                "value": "Serpent's Brood",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Sustained Hits 1",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits"
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Sustained Hits 1",
+                "field": "893f-9000-ccf7-648e",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits"
+              }
+            ]
           }
         ],
         "id": "e011-d99d-f0de-5289",
@@ -52574,6 +53155,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Armoured Warhost detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "a27b-ac32-f0fd-8111",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Armoured Warhost",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "id": "ad88-f706-318c-e70e",
@@ -55434,6 +56056,13 @@
                         "id": "cf31-5233-086f-085e",
                         "targetId": "e993-e086-6de1-12af",
                         "primary": false
+                      },
+                      {
+                        "name": "Torrent Weapon",
+                        "hidden": false,
+                        "id": "c720-123f-877f-e992",
+                        "targetId": "064a-0470-60eb-e3ef",
+                        "primary": false
                       }
                     ],
                     "type": "upgrade",
@@ -56620,6 +57249,13 @@
                         "id": "7911-b9e2-93d5-0f2d",
                         "targetId": "e993-e086-6de1-12af",
                         "primary": false
+                      },
+                      {
+                        "name": "Torrent Weapon",
+                        "hidden": false,
+                        "id": "1708-3aa7-ac65-f2d4",
+                        "targetId": "064a-0470-60eb-e3ef",
+                        "primary": false
                       }
                     ],
                     "id": "24e3-c4ab-cf59-5c4c",
@@ -57762,7 +58398,16 @@
             "import": true,
             "name": "Storm of Whispers",
             "hidden": false,
-            "id": "b549-8d5f-4c9d-ee23"
+            "id": "b549-8d5f-4c9d-ee23",
+            "categoryLinks": [
+              {
+                "name": "Psychic Weapon",
+                "hidden": false,
+                "id": "321a-2596-c136-cff5",
+                "targetId": "4546-4a0c-b3be-e84c",
+                "primary": false
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -59720,6 +60365,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Kabalite Agonysts detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "c649-7147-7e69-5db6",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Kabalite Agonysts",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Sustained Hits 1: non-Monster/Vehicle",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits"
+              }
+            ]
           }
         ],
         "id": "5c1c-fa4a-3234-c711",
@@ -61713,7 +62399,16 @@
                 "import": true,
                 "name": "Eyeburst",
                 "hidden": false,
-                "id": "4d52-d37e-f619-3fb4"
+                "id": "4d52-d37e-f619-3fb4",
+                "categoryLinks": [
+                  {
+                    "name": "Torrent Weapon",
+                    "hidden": false,
+                    "id": "6550-e265-c631-03e1",
+                    "targetId": "064a-0470-60eb-e3ef",
+                    "primary": false
+                  }
+                ]
               },
               {
                 "constraints": [
@@ -62250,6 +62945,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Kabalite Agonysts detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "c649-7147-7e69-5db6",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Kabalite Agonysts",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Sustained Hits 1: non-Monster/Vehicle",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits"
+              }
+            ]
           }
         ],
         "modifiers": [
@@ -62572,7 +63308,16 @@
                     "import": true,
                     "name": "Spirit Syphon",
                     "hidden": false,
-                    "id": "4330-cab7-f48-9db8"
+                    "id": "4330-cab7-f48-9db8",
+                    "categoryLinks": [
+                      {
+                        "name": "Torrent Weapon",
+                        "hidden": false,
+                        "id": "84fc-703f-7e3d-589e",
+                        "targetId": "064a-0470-60eb-e3ef",
+                        "primary": false
+                      }
+                    ]
                   },
                   {
                     "constraints": [
@@ -63118,6 +63863,37 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Tools of Torment detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "1653-ad59-40e0-a08f",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Tools of Torment",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Unit",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 2,
+                "field": "d29d-cf75-fc2d-34a4",
+                "affects": "self.entries.recursive.profiles.Unit"
+              }
+            ]
           }
         ],
         "id": "a5d3-e21b-bf13-a952",
@@ -63530,6 +64306,49 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Kabalite Agonysts detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "c649-7147-7e69-5db6",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Kabalite Agonysts",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Sustained Hits 1: non-Monster/Vehicle",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits"
               }
             ]
           }
@@ -64158,6 +64977,13 @@
                         "hidden": false,
                         "id": "06f8-8118-a62f-2dd7",
                         "targetId": "e993-e086-6de1-12af",
+                        "primary": false
+                      },
+                      {
+                        "name": "Torrent Weapon",
+                        "hidden": false,
+                        "id": "093b-28aa-3069-3b88",
+                        "targetId": "064a-0470-60eb-e3ef",
                         "primary": false
                       }
                     ],
@@ -66732,6 +67558,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Exhibition of Slaughter detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "7d47-b713-955c-1bf0",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Exhibition of Slaughter",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Lethal Hits: non-Monster/Vehicle",
+                "field": "893f-9000-ccf7-648e",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", ",
+                "skipIfPresent": "Lethal Hits: non-Monster/Vehicle"
+              }
+            ]
           }
         ],
         "id": "2311-9feb-9d0a-8154",
@@ -67603,6 +68470,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Kabalite Agonysts detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "c649-7147-7e69-5db6",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Kabalite Agonysts",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Sustained Hits 1: non-Monster/Vehicle",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits"
+              }
+            ]
           }
         ],
         "selectionEntries": [
@@ -67875,6 +68783,13 @@
                         "hidden": false,
                         "id": "6a05-36ce-4736-a3e8",
                         "targetId": "e106-0758-7137-2432",
+                        "primary": false
+                      },
+                      {
+                        "name": "Torrent Weapon",
+                        "hidden": false,
+                        "id": "59e0-0c73-41fc-f889",
+                        "targetId": "064a-0470-60eb-e3ef",
                         "primary": false
                       }
                     ],
@@ -69663,6 +70578,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Kabalite Agonysts detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "c649-7147-7e69-5db6",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Kabalite Agonysts",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Sustained Hits 1: non-Monster/Vehicle",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits"
+              }
+            ]
           }
         ],
         "id": "d20b-783-ccf6-b29d",
@@ -70075,6 +71031,49 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Exhibition of Slaughter detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "7d47-b713-955c-1bf0",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Exhibition of Slaughter",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Lethal Hits: non-Monster/Vehicle",
+                "field": "893f-9000-ccf7-648e",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", ",
+                "skipIfPresent": "Lethal Hits: non-Monster/Vehicle"
               }
             ]
           }
@@ -71009,6 +72008,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Kabalite Agonysts detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "c649-7147-7e69-5db6",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Kabalite Agonysts",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Sustained Hits 1: non-Monster/Vehicle",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits"
+              }
+            ]
           }
         ],
         "id": "6a3a-7973-b509-532e",
@@ -71842,6 +72882,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Armoured Warhost detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "a27b-ac32-f0fd-8111",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Armoured Warhost",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "id": "635b-21f4-f801-453",
@@ -72609,6 +73690,88 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Armoured Warhost detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "a27b-ac32-f0fd-8111",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Armoured Warhost",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Kabalite Agonysts detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "c649-7147-7e69-5db6",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Kabalite Agonysts",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Sustained Hits 1: non-Monster/Vehicle",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits"
+              }
+            ]
           }
         ],
         "id": "3376-d337-6a33-4bca",
@@ -73757,6 +74920,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Armoured Warhost detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "a27b-ac32-f0fd-8111",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Armoured Warhost",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "id": "fbc4-c7d0-db5b-91c",
@@ -76030,6 +77234,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Exhibition of Slaughter detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "7d47-b713-955c-1bf0",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Exhibition of Slaughter",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Lethal Hits: non-Monster/Vehicle",
+                "field": "893f-9000-ccf7-648e",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", ",
+                "skipIfPresent": "Lethal Hits: non-Monster/Vehicle"
+              }
+            ]
           }
         ],
         "id": "2c3a-9752-2516-69ab",
@@ -76503,6 +77748,13 @@
                             "hidden": false,
                             "id": "ceb5-c62f-a0d5-8e2b",
                             "targetId": "e993-e086-6de1-12af",
+                            "primary": false
+                          },
+                          {
+                            "name": "Torrent Weapon",
+                            "hidden": false,
+                            "id": "058d-ee8d-549e-959f",
+                            "targetId": "064a-0470-60eb-e3ef",
                             "primary": false
                           }
                         ],
@@ -77816,6 +79068,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Kabalite Agonysts detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "c649-7147-7e69-5db6",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Kabalite Agonysts",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Sustained Hits 1: non-Monster/Vehicle",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits"
+              }
+            ]
           }
         ],
         "id": "7c93-baac-e65f-58bd",
@@ -78281,6 +79574,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Exhibition of Slaughter detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "7d47-b713-955c-1bf0",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Exhibition of Slaughter",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Lethal Hits: non-Monster/Vehicle",
+                "field": "893f-9000-ccf7-648e",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", ",
+                "skipIfPresent": "Lethal Hits: non-Monster/Vehicle"
+              }
+            ]
           }
         ],
         "selectionEntries": [
@@ -78869,6 +80203,13 @@
                             "hidden": false,
                             "id": "9644-4410-bd19-05d5",
                             "targetId": "e993-e086-6de1-12af",
+                            "primary": false
+                          },
+                          {
+                            "name": "Torrent Weapon",
+                            "hidden": false,
+                            "id": "e249-ca96-1b74-c78b",
+                            "targetId": "064a-0470-60eb-e3ef",
                             "primary": false
                           }
                         ],
@@ -79956,6 +81297,37 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Tools of Torment detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "1653-ad59-40e0-a08f",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Tools of Torment",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Unit",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 2,
+                "field": "d29d-cf75-fc2d-34a4",
+                "affects": "self.entries.recursive.profiles.Unit"
+              }
+            ]
           }
         ],
         "id": "5c5f-b70b-f6ee-a81e",
@@ -80374,7 +81746,16 @@
             "import": true,
             "name": "Casket of Flensing",
             "hidden": false,
-            "id": "f395-2453-2e15-c9af"
+            "id": "f395-2453-2e15-c9af",
+            "categoryLinks": [
+              {
+                "name": "Torrent Weapon",
+                "hidden": false,
+                "id": "8d32-56e5-afb4-f7a5",
+                "targetId": "064a-0470-60eb-e3ef",
+                "primary": false
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -81382,6 +82763,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Armoured Warhost detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "a27b-ac32-f0fd-8111",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Armoured Warhost",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "id": "ee2c-6ca0-5e29-37a6",
@@ -82353,6 +83775,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Armoured Warhost detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "a27b-ac32-f0fd-8111",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Armoured Warhost",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "id": "71e1-7d54-4856-4ce1",
@@ -84881,6 +86344,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Exhibition of Slaughter detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "7d47-b713-955c-1bf0",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Exhibition of Slaughter",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Lethal Hits: non-Monster/Vehicle",
+                "field": "893f-9000-ccf7-648e",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", ",
+                "skipIfPresent": "Lethal Hits: non-Monster/Vehicle"
+              }
+            ]
           }
         ],
         "id": "edca-1a1b-902d-421a",
@@ -85659,6 +87163,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Armoured Warhost detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "a27b-ac32-f0fd-8111",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Armoured Warhost",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -86295,6 +87840,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Armoured Warhost detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "a27b-ac32-f0fd-8111",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Armoured Warhost",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -87302,6 +88888,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Armoured Warhost detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "a27b-ac32-f0fd-8111",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Armoured Warhost",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -88399,6 +90026,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Armoured Warhost detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "a27b-ac32-f0fd-8111",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Armoured Warhost",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -89106,6 +90774,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Armoured Warhost detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "a27b-ac32-f0fd-8111",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Armoured Warhost",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -93549,7 +95258,16 @@
                     "import": true,
                     "name": "Sonic Lance",
                     "hidden": false,
-                    "id": "ceea-26f5-93c5-c967"
+                    "id": "ceea-26f5-93c5-c967",
+                    "categoryLinks": [
+                      {
+                        "name": "Torrent Weapon",
+                        "hidden": false,
+                        "id": "2bb9-b3cf-eb5c-c292",
+                        "targetId": "064a-0470-60eb-e3ef",
+                        "primary": false
+                      }
+                    ]
                   },
                   {
                     "profiles": [
@@ -93733,7 +95451,16 @@
                     "import": true,
                     "name": "Sonic Lance",
                     "hidden": false,
-                    "id": "17c6-9d9d-9454-5228"
+                    "id": "17c6-9d9d-9454-5228",
+                    "categoryLinks": [
+                      {
+                        "name": "Torrent Weapon",
+                        "hidden": false,
+                        "id": "01df-e736-eb3f-34cd",
+                        "targetId": "064a-0470-60eb-e3ef",
+                        "primary": false
+                      }
+                    ]
                   },
                   {
                     "profiles": [
@@ -94973,6 +96700,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Armoured Warhost detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "a27b-ac32-f0fd-8111",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Armoured Warhost",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -95133,6 +96901,13 @@
                     "hidden": false,
                     "id": "74b9-e44a-ebf4-8c9e",
                     "targetId": "4546-4a0c-b3be-e84c",
+                    "primary": false
+                  },
+                  {
+                    "name": "Torrent Weapon",
+                    "hidden": false,
+                    "id": "77d6-be96-52ff-e941",
+                    "targetId": "064a-0470-60eb-e3ef",
                     "primary": false
                   }
                 ],
@@ -96887,6 +98662,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Armoured Warhost detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "a27b-ac32-f0fd-8111",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Armoured Warhost",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -103584,6 +105400,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Armoured Warhost detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "a27b-ac32-f0fd-8111",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Armoured Warhost",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -104391,6 +106248,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Armoured Warhost detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "a27b-ac32-f0fd-8111",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Armoured Warhost",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -105187,6 +107085,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Armoured Warhost detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "a27b-ac32-f0fd-8111",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Armoured Warhost",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -105912,6 +107851,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Armoured Warhost detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "a27b-ac32-f0fd-8111",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Armoured Warhost",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -106914,6 +108894,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Armoured Warhost detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "a27b-ac32-f0fd-8111",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Armoured Warhost",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -107817,6 +109838,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Armoured Warhost detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "a27b-ac32-f0fd-8111",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Armoured Warhost",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -108632,6 +110694,88 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Armoured Warhost detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "a27b-ac32-f0fd-8111",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Armoured Warhost",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Kabalite Agonysts detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "c649-7147-7e69-5db6",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Kabalite Agonysts",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Sustained Hits 1: non-Monster/Vehicle",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -109897,6 +112041,13 @@
                         "hidden": false,
                         "id": "a0c4-cd09-4caf-f990",
                         "targetId": "4546-4a0c-b3be-e84c",
+                        "primary": false
+                      },
+                      {
+                        "name": "Torrent Weapon",
+                        "hidden": false,
+                        "id": "7fa4-d906-1ea6-d309",
+                        "targetId": "064a-0470-60eb-e3ef",
                         "primary": false
                       }
                     ],
@@ -111598,7 +113749,16 @@
             "import": true,
             "name": "Brood Twain",
             "hidden": false,
-            "id": "d683-8299-92ce-9f84"
+            "id": "d683-8299-92ce-9f84",
+            "categoryLinks": [
+              {
+                "name": "Torrent Weapon",
+                "hidden": false,
+                "id": "b3aa-eda6-0da1-5bcb",
+                "targetId": "064a-0470-60eb-e3ef",
+                "primary": false
+              }
+            ]
           },
           {
             "constraints": [
@@ -112642,6 +114802,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Armoured Warhost detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "a27b-ac32-f0fd-8111",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Armoured Warhost",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -115056,6 +117257,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Armoured Warhost detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "a27b-ac32-f0fd-8111",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Armoured Warhost",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -117196,6 +119438,13 @@
                         "hidden": false,
                         "id": "0862-2f20-e596-e137",
                         "targetId": "e993-e086-6de1-12af",
+                        "primary": false
+                      },
+                      {
+                        "name": "Torrent Weapon",
+                        "hidden": false,
+                        "id": "34df-fc9e-a4b1-3249",
+                        "targetId": "064a-0470-60eb-e3ef",
                         "primary": false
                       }
                     ],
@@ -123441,6 +125690,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Armoured Warhost detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "a27b-ac32-f0fd-8111",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Armoured Warhost",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -124386,6 +126676,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Armoured Warhost detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "a27b-ac32-f0fd-8111",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Armoured Warhost",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -124489,6 +126820,13 @@
             "hidden": false,
             "id": "67be-68e5-fcc8-26e2",
             "targetId": "e993-e086-6de1-12af",
+            "primary": false
+          },
+          {
+            "name": "Torrent Weapon",
+            "hidden": false,
+            "id": "e188-fd91-a55b-ca34",
+            "targetId": "064a-0470-60eb-e3ef",
             "primary": false
           }
         ],
@@ -124760,6 +127098,13 @@
             "hidden": false,
             "id": "6976-d093-7539-189a",
             "targetId": "e993-e086-6de1-12af",
+            "primary": false
+          },
+          {
+            "name": "Torrent Weapon",
+            "hidden": false,
+            "id": "2846-5068-ae7a-540a",
+            "targetId": "064a-0470-60eb-e3ef",
             "primary": false
           }
         ],
@@ -125384,6 +127729,13 @@
             "id": "d5ec-c9a3-a96a-e5c2",
             "targetId": "e993-e086-6de1-12af",
             "primary": false
+          },
+          {
+            "name": "Torrent Weapon",
+            "hidden": false,
+            "id": "360e-7c80-9c27-3d90",
+            "targetId": "064a-0470-60eb-e3ef",
+            "primary": false
           }
         ],
         "type": "upgrade",
@@ -125987,6 +128339,49 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Kabalite Agonysts detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "c649-7147-7e69-5db6",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Kabalite Agonysts",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Sustained Hits 1: non-Monster/Vehicle",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits"
               }
             ]
           }
@@ -127126,6 +129521,13 @@
                             "id": "4350-9128-3ed1-92cc",
                             "targetId": "e106-0758-7137-2432",
                             "primary": false
+                          },
+                          {
+                            "name": "Torrent Weapon",
+                            "hidden": false,
+                            "id": "7e0a-e3c2-7c82-4a37",
+                            "targetId": "064a-0470-60eb-e3ef",
+                            "primary": false
                           }
                         ],
                         "type": "upgrade",
@@ -128233,6 +130635,49 @@
             "id": "b34d-0f48-ba9f-ddff",
             "includeChildSelections": true
           }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Kabalite Agonysts detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "c649-7147-7e69-5db6",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Kabalite Agonysts",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Sustained Hits 1: non-Monster/Vehicle",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits"
+              }
+            ]
+          }
         ]
       },
       {
@@ -128602,6 +131047,13 @@
                             "hidden": false,
                             "id": "8372-b62e-2a21-f41b",
                             "targetId": "e993-e086-6de1-12af",
+                            "primary": false
+                          },
+                          {
+                            "name": "Torrent Weapon",
+                            "hidden": false,
+                            "id": "6b1c-cc6d-6a98-8425",
+                            "targetId": "064a-0470-60eb-e3ef",
                             "primary": false
                           }
                         ],
@@ -129991,6 +132443,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Kabalite Agonysts detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "c649-7147-7e69-5db6",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Kabalite Agonysts",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Sustained Hits 1: non-Monster/Vehicle",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits"
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -130206,6 +132699,13 @@
             "hidden": false,
             "id": "23e0-59aa-5c7f-7ebe",
             "targetId": "e993-e086-6de1-12af",
+            "primary": false
+          },
+          {
+            "name": "Torrent Weapon",
+            "hidden": false,
+            "id": "947c-fe15-3242-b034",
+            "targetId": "064a-0470-60eb-e3ef",
             "primary": false
           }
         ],
@@ -131798,7 +134298,16 @@
             "import": true,
             "name": "Dread of the Deep Void",
             "hidden": false,
-            "id": "e12c-1d45-c124-96bd"
+            "id": "e12c-1d45-c124-96bd",
+            "categoryLinks": [
+              {
+                "name": "Psychic Weapon",
+                "hidden": false,
+                "id": "7574-cb8b-e7e7-6045",
+                "targetId": "4546-4a0c-b3be-e84c",
+                "primary": false
+              }
+            ]
           },
           {
             "constraints": [
@@ -131887,7 +134396,16 @@
             "import": true,
             "name": "Waystave",
             "hidden": false,
-            "id": "c122-3f15-1358-eea6"
+            "id": "c122-3f15-1358-eea6",
+            "categoryLinks": [
+              {
+                "name": "Psychic Weapon",
+                "hidden": false,
+                "id": "4b9b-e1eb-3253-e280",
+                "targetId": "4546-4a0c-b3be-e84c",
+                "primary": false
+              }
+            ]
           }
         ],
         "modifiers": [
@@ -132889,6 +135407,47 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Armoured Warhost detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "a27b-ac32-f0fd-8111",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Armoured Warhost",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -133924,7 +136483,16 @@
                         "name": "Flamer",
                         "hidden": false,
                         "id": "09e3-405a-d3b6-20ee",
-                        "collective": false
+                        "collective": false,
+                        "categoryLinks": [
+                          {
+                            "name": "Torrent Weapon",
+                            "hidden": false,
+                            "id": "6b29-00b8-b76d-d6f1",
+                            "targetId": "064a-0470-60eb-e3ef",
+                            "primary": false
+                          }
+                        ]
                       }
                     ],
                     "costs": [
@@ -134270,7 +136838,16 @@
                         "name": "Shredder",
                         "hidden": false,
                         "id": "c374-dad9-9d35-8b8d",
-                        "collective": false
+                        "collective": false,
+                        "categoryLinks": [
+                          {
+                            "name": "Torrent Weapon",
+                            "hidden": false,
+                            "id": "876e-70fc-66da-bd68",
+                            "targetId": "064a-0470-60eb-e3ef",
+                            "primary": false
+                          }
+                        ]
                       }
                     ],
                     "costs": [
@@ -135331,6 +137908,47 @@
               }
             ],
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Exhibition of Slaughter detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "7d47-b713-955c-1bf0",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Exhibition of Slaughter",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Lethal Hits: non-Monster/Vehicle",
+                "field": "893f-9000-ccf7-648e",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", ",
+                "skipIfPresent": "Lethal Hits: non-Monster/Vehicle"
+              }
+            ]
           }
         ],
         "constraints": [
@@ -150387,7 +153005,30 @@
                 "import": true,
                 "name": "Strategic Savant",
                 "hidden": false,
-                "id": "f980-e125-e534-dd4e"
+                "id": "f980-e125-e534-dd4e",
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Strategic Savant",
+                        "field": "annotation",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Unit",
+                        "join": ", "
+                      },
+                      {
+                        "type": "increment",
+                        "value": 1,
+                        "field": "bef7-942a-1a23-59f8",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Unit"
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "name": "Aspect Host Enhancements",
@@ -150702,14 +153343,6 @@
                         "field": "2337-daa1-6682-b110",
                         "scope": "model",
                         "affects": "self.entries.recursive.profiles.Melee Weapons",
-                        "position": -1
-                      },
-                      {
-                        "type": "decrement",
-                        "value": 2,
-                        "field": "2337-daa1-6682-b110",
-                        "scope": "model",
-                        "affects": "self.entries.recursive.84c4-6d1e-e724-bd6e.profiles.Melee Weapons",
                         "position": -1
                       },
                       {
@@ -151527,7 +154160,30 @@
                 "import": true,
                 "name": "Craftworld's Champion",
                 "hidden": false,
-                "id": "4d59-81d8-0a78-adf3"
+                "id": "4d59-81d8-0a78-adf3",
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Craftworld's Champion",
+                        "field": "annotation",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Unit",
+                        "join": ", "
+                      },
+                      {
+                        "type": "set",
+                        "value": "5",
+                        "field": "bef7-942a-1a23-59f8",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Unit"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "constraints": [
@@ -152066,14 +154722,6 @@
                         "position": -1
                       },
                       {
-                        "type": "decrement",
-                        "value": 1,
-                        "field": "2337-daa1-6682-b110",
-                        "scope": "model",
-                        "affects": "self.entries.recursive.84c4-6d1e-e724-bd6e.profiles.Melee Weapons",
-                        "position": -1
-                      },
-                      {
                         "type": "replace",
                         "field": "2337-daa1-6682-b110",
                         "scope": "model",
@@ -152199,7 +154847,41 @@
                 "name": "Labyrinthine Cunning",
                 "hidden": false,
                 "id": "3779-7a56-8add-3c27",
-                "collective": false
+                "collective": false,
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Labyrinthine Cunning",
+                        "field": "annotation",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                        "join": ", "
+                      },
+                      {
+                        "type": "replace",
+                        "value": "",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                        "arg": "^-$",
+                        "position": 1
+                      },
+                      {
+                        "type": "append",
+                        "value": "Assault",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                        "join": ", ",
+                        "skipIfPresent": "Assault"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "costs": [
@@ -153323,7 +156005,30 @@
                 "import": true,
                 "name": "Stone of Eldritch Fury",
                 "hidden": false,
-                "id": "ee05-f0eb-bbaa-5960"
+                "id": "ee05-f0eb-bbaa-5960",
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Stone of Eldritch Fury",
+                        "field": "annotation",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                        "join": ", "
+                      },
+                      {
+                        "type": "increment",
+                        "value": 12,
+                        "field": "9896-9419-16a1-92fc",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.4546-4a0c-b3be-e84c.profiles.Ranged Weapons"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "constraints": [
@@ -155158,7 +157863,121 @@
                 "import": true,
                 "name": "Seersight Strike",
                 "hidden": false,
-                "id": "116d-f3dd-042d-4c4f"
+                "id": "116d-f3dd-042d-4c4f",
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Seersight Strike",
+                        "field": "annotation",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                        "join": ", "
+                      },
+                      {
+                        "type": "append",
+                        "value": "Seersight Strike",
+                        "field": "annotation",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Melee Weapons",
+                        "join": ", "
+                      },
+                      {
+                        "type": "replace",
+                        "value": "Anti-Monster 2+, Anti-Vehicle 2+",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.4546-4a0c-b3be-e84c.profiles.Ranged Weapons",
+                        "arg": "Anti-Monster/Vehicle 3[+]",
+                        "position": 1
+                      },
+                      {
+                        "type": "replace",
+                        "value": "",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.4546-4a0c-b3be-e84c.profiles.Ranged Weapons",
+                        "arg": "^-$",
+                        "position": 1
+                      },
+                      {
+                        "type": "append",
+                        "value": "Anti-Monster 2+",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.4546-4a0c-b3be-e84c.profiles.Ranged Weapons",
+                        "join": ", ",
+                        "skipIfPresent": "Anti-Monster"
+                      },
+                      {
+                        "type": "replace",
+                        "value": "Anti-Monster 2+, Anti-Vehicle 2+",
+                        "field": "893f-9000-ccf7-648e",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.4546-4a0c-b3be-e84c.profiles.Melee Weapons",
+                        "arg": "Anti-Monster/Vehicle 3[+]",
+                        "position": 1
+                      },
+                      {
+                        "type": "replace",
+                        "value": "",
+                        "field": "893f-9000-ccf7-648e",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.4546-4a0c-b3be-e84c.profiles.Melee Weapons",
+                        "arg": "^-$",
+                        "position": 1
+                      },
+                      {
+                        "type": "append",
+                        "value": "Anti-Monster 2+",
+                        "field": "893f-9000-ccf7-648e",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.4546-4a0c-b3be-e84c.profiles.Melee Weapons",
+                        "join": ", ",
+                        "skipIfPresent": "Anti-Monster"
+                      },
+                      {
+                        "type": "replace",
+                        "value": "",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.4546-4a0c-b3be-e84c.profiles.Ranged Weapons",
+                        "arg": "^-$",
+                        "position": 1
+                      },
+                      {
+                        "type": "append",
+                        "value": "Anti-Vehicle 2+",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.4546-4a0c-b3be-e84c.profiles.Ranged Weapons",
+                        "join": ", ",
+                        "skipIfPresent": "Anti-Vehicle"
+                      },
+                      {
+                        "type": "replace",
+                        "value": "",
+                        "field": "893f-9000-ccf7-648e",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.4546-4a0c-b3be-e84c.profiles.Melee Weapons",
+                        "arg": "^-$",
+                        "position": 1
+                      },
+                      {
+                        "type": "append",
+                        "value": "Anti-Vehicle 2+",
+                        "field": "893f-9000-ccf7-648e",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.4546-4a0c-b3be-e84c.profiles.Melee Weapons",
+                        "join": ", ",
+                        "skipIfPresent": "Anti-Vehicle"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "constraints": [
@@ -155607,7 +158426,103 @@
                 "import": true,
                 "name": "Master Nemesine",
                 "hidden": false,
-                "id": "7d78-1fd9-b1ab-f8bc"
+                "id": "7d78-1fd9-b1ab-f8bc",
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Master Nemesine",
+                        "field": "annotation",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                        "join": ", "
+                      },
+                      {
+                        "type": "append",
+                        "value": "Master Nemesine",
+                        "field": "annotation",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Melee Weapons",
+                        "join": ", "
+                      },
+                      {
+                        "type": "replace",
+                        "value": "",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                        "arg": "^-$",
+                        "position": 1
+                      },
+                      {
+                        "type": "append",
+                        "value": "Anti-Beast 2+",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                        "join": ", ",
+                        "skipIfPresent": "Anti-Beast"
+                      },
+                      {
+                        "type": "replace",
+                        "value": "",
+                        "field": "893f-9000-ccf7-648e",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Melee Weapons",
+                        "arg": "^-$",
+                        "position": 1
+                      },
+                      {
+                        "type": "append",
+                        "value": "Anti-Beast 2+",
+                        "field": "893f-9000-ccf7-648e",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Melee Weapons",
+                        "join": ", ",
+                        "skipIfPresent": "Anti-Beast"
+                      },
+                      {
+                        "type": "replace",
+                        "value": "",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                        "arg": "^-$",
+                        "position": 1
+                      },
+                      {
+                        "type": "append",
+                        "value": "Anti-Monster 4+",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                        "join": ", ",
+                        "skipIfPresent": "Anti-Monster"
+                      },
+                      {
+                        "type": "replace",
+                        "value": "",
+                        "field": "893f-9000-ccf7-648e",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Melee Weapons",
+                        "arg": "^-$",
+                        "position": 1
+                      },
+                      {
+                        "type": "append",
+                        "value": "Anti-Monster 4+",
+                        "field": "893f-9000-ccf7-648e",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Melee Weapons",
+                        "join": ", ",
+                        "skipIfPresent": "Anti-Monster"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "profiles": [
@@ -155708,7 +158623,45 @@
                 "import": true,
                 "name": "Master Artisan",
                 "hidden": false,
-                "id": "8650-1a6c-82ee-1243"
+                "id": "8650-1a6c-82ee-1243",
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Master Artisan",
+                        "field": "annotation",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Unit",
+                        "join": ", "
+                      },
+                      {
+                        "type": "increment",
+                        "value": 1,
+                        "field": "750a-a2ec-90d3-21fe",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Unit"
+                      },
+                      {
+                        "type": "append",
+                        "value": "Master Artisan",
+                        "field": "annotation",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Unit",
+                        "join": ", "
+                      },
+                      {
+                        "type": "increment",
+                        "value": 1,
+                        "field": "d29d-cf75-fc2d-34a4",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Unit"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "profiles": [
@@ -155997,7 +158950,30 @@
                 "import": true,
                 "name": "Leechbite Plate",
                 "hidden": false,
-                "id": "7166-b2d0-75ef-5fe7"
+                "id": "7166-b2d0-75ef-5fe7",
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Leechbite Plate",
+                        "field": "annotation",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Unit",
+                        "join": ", "
+                      },
+                      {
+                        "type": "set",
+                        "value": "3+",
+                        "field": "450-a17e-9d5e-29da",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Unit"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "profiles": [
@@ -156303,7 +159279,37 @@
                 "import": true,
                 "name": "Towering Arrogance",
                 "hidden": false,
-                "id": "f775-311c-a54a-308a"
+                "id": "f775-311c-a54a-308a",
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Towering Arrogance",
+                        "field": "annotation",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Unit",
+                        "join": ", "
+                      },
+                      {
+                        "type": "decrement",
+                        "value": 1,
+                        "field": "58d2-b879-49c7-43bc",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Unit"
+                      },
+                      {
+                        "type": "increment",
+                        "value": 1,
+                        "field": "bef7-942a-1a23-59f8",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Unit"
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "name": "Kabalite Cartel Enhancements",
@@ -157547,6 +160553,40 @@
                       }
                     ]
                   }
+                ],
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Alacritous Assault",
+                        "field": "annotation",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Melee Weapons",
+                        "join": ", "
+                      },
+                      {
+                        "type": "replace",
+                        "value": "",
+                        "field": "893f-9000-ccf7-648e",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Melee Weapons",
+                        "arg": "^-$",
+                        "position": 1
+                      },
+                      {
+                        "type": "append",
+                        "value": "Lance",
+                        "field": "893f-9000-ccf7-648e",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Melee Weapons",
+                        "join": ", ",
+                        "skipIfPresent": "Lance"
+                      }
+                    ]
+                  }
                 ]
               },
               {
@@ -157645,6 +160685,58 @@
                             "includeChildForces": true
                           }
                         ]
+                      }
+                    ]
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Exotic Munitions",
+                        "field": "annotation",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                        "join": ", "
+                      },
+                      {
+                        "type": "replace",
+                        "value": "",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                        "arg": "^-$",
+                        "position": 1
+                      },
+                      {
+                        "type": "append",
+                        "value": "Anti-Monster 5+",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                        "join": ", ",
+                        "skipIfPresent": "Anti-Monster"
+                      },
+                      {
+                        "type": "replace",
+                        "value": "",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                        "arg": "^-$",
+                        "position": 1
+                      },
+                      {
+                        "type": "append",
+                        "value": "Anti-Vehicle 5+",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                        "join": ", ",
+                        "skipIfPresent": "Anti-Vehicle"
                       }
                     ]
                   }
@@ -158269,7 +161361,59 @@
                 "import": true,
                 "name": "Voidstone",
                 "hidden": false,
-                "id": "9b12-2696-ec8c-7730"
+                "id": "9b12-2696-ec8c-7730",
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Voidstone",
+                        "field": "annotation",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Unit",
+                        "join": ", "
+                      },
+                      {
+                        "type": "append",
+                        "value": "5+",
+                        "field": "55a7-5b54-c60d-11dc",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Unit",
+                        "join": "",
+                        "skipIfPresent": "4"
+                      },
+                      {
+                        "type": "replace",
+                        "value": "5+",
+                        "field": "55a7-5b54-c60d-11dc",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Unit",
+                        "arg": "^[-56][+]?[*]?5[+]$",
+                        "position": 1
+                      },
+                      {
+                        "type": "replace",
+                        "value": "3+",
+                        "field": "55a7-5b54-c60d-11dc",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Unit",
+                        "arg": "^3[+]5[+]$",
+                        "position": 1
+                      },
+                      {
+                        "type": "replace",
+                        "value": "2+",
+                        "field": "55a7-5b54-c60d-11dc",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Unit",
+                        "arg": "^2[+]5[+]$",
+                        "position": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "name": "Corsair Coterie Enhancements",
@@ -158955,21 +162099,22 @@
                 "modifierGroups": [
                   {
                     "type": "and",
+                    "comment": "enhancement-effect",
                     "modifiers": [
                       {
                         "type": "append",
                         "value": "Hyperstimm Trafficker",
                         "field": "annotation",
                         "scope": "root-entry",
-                        "affects": "self.entries.recursive.profiles.Unit",
-                        "join": ", "
+                        "affects": "group.entries.recursive.profiles.Unit",
+                        "join": ", "
                       },
                       {
-                        "type": "append",
-                        "value": "1",
+                        "type": "increment",
+                        "value": 1,
                         "field": "d29d-cf75-fc2d-34a4",
                         "scope": "root-entry",
-                        "affects": "self.entries.recursive.profiles.Unit"
+                        "affects": "group.entries.recursive.profiles.Unit"
                       }
                     ]
                   }
@@ -159273,28 +162418,29 @@
                 "modifierGroups": [
                   {
                     "type": "and",
+                    "comment": "enhancement-effect",
                     "modifiers": [
                       {
                         "type": "append",
                         "value": "Towering Arrogance",
                         "field": "annotation",
                         "scope": "root-entry",
-                        "affects": "self.entries.recursive.profiles.Unit",
-                        "join": ", "
+                        "affects": "group.entries.recursive.profiles.Unit",
+                        "join": ", "
                       },
                       {
-                        "type": "append",
-                        "value": "1",
+                        "type": "increment",
+                        "value": 1,
                         "field": "bef7-942a-1a23-59f8",
                         "scope": "root-entry",
-                        "affects": "self.entries.recursive.profiles.Unit"
+                        "affects": "group.entries.recursive.profiles.Unit"
                       },
                       {
-                        "type": "append",
-                        "value": "1",
+                        "type": "decrement",
+                        "value": 1,
                         "field": "58d2-b879-49c7-43bc",
                         "scope": "root-entry",
-                        "affects": "self.entries.recursive.profiles.Unit"
+                        "affects": "group.entries.recursive.profiles.Unit"
                       }
                     ]
                   }
@@ -159412,38 +162558,59 @@
                 "modifierGroups": [
                   {
                     "type": "and",
+                    "comment": "enhancement-effect",
                     "modifiers": [
                       {
                         "type": "append",
                         "value": "Contempt For Rivals",
                         "field": "annotation",
-                        "scope": "model",
-                        "affects": "self.entries.recursive.profiles.Ranged Weapons",
-                        "join": ", "
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                        "join": ", "
                       },
                       {
                         "type": "append",
                         "value": "Contempt For Rivals",
                         "field": "annotation",
-                        "scope": "model",
-                        "affects": "self.entries.recursive.profiles.Melee Weapons",
-                        "join": ", "
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Melee Weapons",
+                        "join": ", "
+                      },
+                      {
+                        "type": "replace",
+                        "value": "",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                        "arg": "^-$",
+                        "position": 1
                       },
                       {
                         "type": "append",
                         "value": "Precision",
                         "field": "7f1b-8591-2fcf-d01c",
-                        "scope": "model",
-                        "affects": "self.entries.recursive.profiles.Ranged Weapons",
-                        "join": ", "
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                        "join": ", ",
+                        "skipIfPresent": "Precision"
+                      },
+                      {
+                        "type": "replace",
+                        "value": "",
+                        "field": "893f-9000-ccf7-648e",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Melee Weapons",
+                        "arg": "^-$",
+                        "position": 1
                       },
                       {
                         "type": "append",
                         "value": "Precision",
                         "field": "893f-9000-ccf7-648e",
-                        "scope": "model",
-                        "affects": "self.entries.recursive.profiles.Melee Weapons",
-                        "join": ", "
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Melee Weapons",
+                        "join": ", ",
+                        "skipIfPresent": "Precision"
                       }
                     ]
                   }
@@ -160797,7 +163964,7 @@
                       {
                         "type": "append",
                         "value": "Anti-Monster 3+, Anti-Vehicle 3+",
-                        "field": "7f1b-8591-2fcf-d01c",
+                        "field": "893f-9000-ccf7-648e",
                         "scope": "root-entry",
                         "affects": "self.entries.recursive.4546-4a0c-b3be-e84c.profiles.Melee Weapons",
                         "join": ", "
@@ -170688,6 +173855,20 @@
                 "id": "e0fc-9cfe-039c-0edd",
                 "primary": false,
                 "name": "Ranged Weapon"
+              },
+              {
+                "name": "Psychic Weapon",
+                "hidden": false,
+                "id": "1c03-c140-db02-0be5",
+                "targetId": "4546-4a0c-b3be-e84c",
+                "primary": false
+              },
+              {
+                "name": "Torrent Weapon",
+                "hidden": false,
+                "id": "b20a-8634-05f4-448f",
+                "targetId": "064a-0470-60eb-e3ef",
+                "primary": false
               }
             ],
             "type": "upgrade",
@@ -170786,6 +173967,13 @@
                 "id": "82c3-0e55-6585-1a3f",
                 "primary": false,
                 "name": "Ranged Weapon"
+              },
+              {
+                "name": "Torrent Weapon",
+                "hidden": false,
+                "id": "46f8-ee5f-fab3-3ef1",
+                "targetId": "064a-0470-60eb-e3ef",
+                "primary": false
               }
             ],
             "type": "upgrade",
@@ -170999,6 +174187,13 @@
                 "id": "73c9-5410-f4bd-b0df",
                 "primary": false,
                 "name": "Ranged Weapon"
+              },
+              {
+                "name": "Psychic Weapon",
+                "hidden": false,
+                "id": "9d09-a8b2-eaea-cc0c",
+                "targetId": "4546-4a0c-b3be-e84c",
+                "primary": false
               }
             ],
             "type": "upgrade",
@@ -171714,6 +174909,13 @@
                 "id": "37ba-8dc1-0d56-bf03",
                 "primary": false,
                 "name": "Ranged Weapon"
+              },
+              {
+                "name": "Psychic Weapon",
+                "hidden": false,
+                "id": "39c4-0ed7-2dd5-4d74",
+                "targetId": "4546-4a0c-b3be-e84c",
+                "primary": false
               }
             ],
             "type": "upgrade",
@@ -172931,6 +176133,13 @@
                 "id": "adab-37ee-577d-0c81",
                 "primary": false,
                 "name": "Melee Weapon"
+              },
+              {
+                "name": "Psychic Weapon",
+                "hidden": false,
+                "id": "bb27-17d6-56e9-1a4b",
+                "targetId": "4546-4a0c-b3be-e84c",
+                "primary": false
               }
             ],
             "entryLinks": [
@@ -173243,6 +176452,13 @@
                 "id": "01ce-f3b3-0b11-2318",
                 "primary": false,
                 "name": "Melee Weapon"
+              },
+              {
+                "name": "Psychic Weapon",
+                "hidden": false,
+                "id": "e9e6-a59e-93aa-3dc1",
+                "targetId": "4546-4a0c-b3be-e84c",
+                "primary": false
               }
             ],
             "entryLinks": [
@@ -173341,6 +176557,13 @@
                 "id": "5f7e-fac8-37df-d788",
                 "primary": false,
                 "name": "Melee Weapon"
+              },
+              {
+                "name": "Psychic Weapon",
+                "hidden": false,
+                "id": "29ca-c787-f2e3-1ac9",
+                "targetId": "4546-4a0c-b3be-e84c",
+                "primary": false
               }
             ],
             "modifiers": [
@@ -173578,6 +176801,13 @@
                 "id": "538f-aafd-9ee8-f3a4",
                 "primary": false,
                 "name": "Ranged Weapon"
+              },
+              {
+                "name": "Torrent Weapon",
+                "hidden": false,
+                "id": "b2fd-930e-142f-6d83",
+                "targetId": "064a-0470-60eb-e3ef",
+                "primary": false
               }
             ],
             "type": "upgrade",

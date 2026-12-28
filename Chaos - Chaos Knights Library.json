@@ -33177,6 +33177,29 @@
                       }
                     ]
                   }
+                ],
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Soul-Spoor Auspicator",
+                        "field": "annotation",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                        "join": ", "
+                      },
+                      {
+                        "type": "increment",
+                        "value": 6,
+                        "field": "9896-9419-16a1-92fc",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Ranged Weapons"
+                      }
+                    ]
+                  }
                 ]
               },
               {

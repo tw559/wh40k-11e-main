@@ -26130,7 +26130,59 @@
                 "import": true,
                 "name": "Sanctuary",
                 "hidden": false,
-                "id": "cb31-e496-08de-77d4"
+                "id": "cb31-e496-08de-77d4",
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Sanctuary",
+                        "field": "annotation",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Unit",
+                        "join": ", "
+                      },
+                      {
+                        "type": "append",
+                        "value": "5+",
+                        "field": "55a7-5b54-c60d-11dc",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Unit",
+                        "join": "",
+                        "skipIfPresent": "4"
+                      },
+                      {
+                        "type": "replace",
+                        "value": "5+",
+                        "field": "55a7-5b54-c60d-11dc",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Unit",
+                        "arg": "^[-56][+]?[*]?5[+]$",
+                        "position": 1
+                      },
+                      {
+                        "type": "replace",
+                        "value": "3+",
+                        "field": "55a7-5b54-c60d-11dc",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Unit",
+                        "arg": "^3[+]5[+]$",
+                        "position": 1
+                      },
+                      {
+                        "type": "replace",
+                        "value": "2+",
+                        "field": "55a7-5b54-c60d-11dc",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Unit",
+                        "arg": "^2[+]5[+]$",
+                        "position": 1
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "profiles": [

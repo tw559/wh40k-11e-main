@@ -4364,7 +4364,41 @@
         "hidden": false,
         "collective": false,
         "import": true,
-        "type": "model"
+        "type": "model",
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Berzerker Warband detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "3490-ec82-70b3-c5cf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Berzerker Warband",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "2337-daa1-6682-b110",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "position": -1
+              }
+            ]
+          }
+        ]
       },
       {
         "constraints": [
@@ -4820,6 +4854,40 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Berzerker Warband detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "3490-ec82-70b3-c5cf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Berzerker Warband",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "2337-daa1-6682-b110",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "position": -1
               }
             ]
           }
@@ -5437,6 +5505,40 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Berzerker Warband detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "3490-ec82-70b3-c5cf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Berzerker Warband",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "2337-daa1-6682-b110",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "position": -1
               }
             ]
           }
@@ -6216,6 +6318,38 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Berzerker Warband detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "3490-ec82-70b3-c5cf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Berzerker Warband",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "2337-daa1-6682-b110",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "position": -1
+              }
+            ]
           }
         ],
         "id": "40c5-9ebd-6d42-2855",
@@ -7032,6 +7166,38 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Berzerker Warband detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "3490-ec82-70b3-c5cf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Berzerker Warband",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "2337-daa1-6682-b110",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "position": -1
+              }
+            ]
           }
         ],
         "id": "0294-61a4-c6ed-b2e8",
@@ -7841,6 +8007,38 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Berzerker Warband detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "3490-ec82-70b3-c5cf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Berzerker Warband",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "2337-daa1-6682-b110",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "position": -1
+              }
+            ]
           }
         ],
         "id": "ec72-f024-4283-0558",
@@ -8631,6 +8829,38 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Berzerker Warband detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "3490-ec82-70b3-c5cf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Berzerker Warband",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "2337-daa1-6682-b110",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "position": -1
+              }
+            ]
           }
         ],
         "id": "1b56-682c-ac33-bc5f",
@@ -9861,6 +10091,38 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Berzerker Warband detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "3490-ec82-70b3-c5cf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Berzerker Warband",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "2337-daa1-6682-b110",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "position": -1
+              }
+            ]
           }
         ],
         "id": "f909-00c7-8ba4-018a",
@@ -12929,6 +13191,38 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Berzerker Warband detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "3490-ec82-70b3-c5cf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Berzerker Warband",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "2337-daa1-6682-b110",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "position": -1
+              }
+            ]
           }
         ],
         "id": "45f6-8429-a1d9-2a51",
@@ -14393,6 +14687,38 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Berzerker Warband detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "3490-ec82-70b3-c5cf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Berzerker Warband",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "2337-daa1-6682-b110",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "position": -1
+              }
+            ]
           }
         ],
         "id": "6f81-4538-a414-251e",
@@ -15593,6 +15919,38 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Berzerker Warband detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "3490-ec82-70b3-c5cf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Berzerker Warband",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "2337-daa1-6682-b110",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "position": -1
+              }
+            ]
           }
         ],
         "id": "9435-1f44-7e5b-d510",
@@ -16299,6 +16657,38 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Berzerker Warband detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "3490-ec82-70b3-c5cf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Berzerker Warband",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "2337-daa1-6682-b110",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "position": -1
+              }
+            ]
           }
         ],
         "id": "9932-3d2b-1e47-d53b",
@@ -17100,6 +17490,38 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Berzerker Warband detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "3490-ec82-70b3-c5cf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Berzerker Warband",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "2337-daa1-6682-b110",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "position": -1
+              }
+            ]
           }
         ],
         "id": "4251-bd4f-f7ac-9487",
@@ -18310,6 +18732,38 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Berzerker Warband detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "3490-ec82-70b3-c5cf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Berzerker Warband",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "2337-daa1-6682-b110",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "position": -1
+              }
+            ]
           }
         ],
         "id": "497c-f787-5a7e-1020",
@@ -19405,6 +19859,38 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Berzerker Warband detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "3490-ec82-70b3-c5cf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Berzerker Warband",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "2337-daa1-6682-b110",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "position": -1
+              }
+            ]
           }
         ],
         "id": "04a0-269e-3bab-2c61",
@@ -20901,6 +21387,38 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Berzerker Warband detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "3490-ec82-70b3-c5cf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Berzerker Warband",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "2337-daa1-6682-b110",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "position": -1
+              }
+            ]
           }
         ],
         "id": "ea51-5575-9e74-9346",
@@ -21847,6 +22365,38 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Berzerker Warband detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "3490-ec82-70b3-c5cf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Berzerker Warband",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "2337-daa1-6682-b110",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "position": -1
+              }
+            ]
           }
         ],
         "id": "81e1-b212-69c1-308f",
@@ -23815,6 +24365,38 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Berzerker Warband detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "3490-ec82-70b3-c5cf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Berzerker Warband",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "2337-daa1-6682-b110",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "position": -1
+              }
+            ]
           }
         ],
         "id": "273a-db24-3f7c-b977",
@@ -24696,6 +25278,38 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Berzerker Warband detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "3490-ec82-70b3-c5cf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Berzerker Warband",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "2337-daa1-6682-b110",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "position": -1
+              }
+            ]
           }
         ],
         "id": "de2e-8fae-9d22-24a4",
@@ -25540,6 +26154,38 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Berzerker Warband detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "3490-ec82-70b3-c5cf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Berzerker Warband",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "2337-daa1-6682-b110",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "position": -1
+              }
+            ]
           }
         ],
         "id": "a619-8a52-be03-3bd5",
@@ -26218,6 +26864,38 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Berzerker Warband detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "3490-ec82-70b3-c5cf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Berzerker Warband",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "2337-daa1-6682-b110",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "position": -1
+              }
+            ]
           }
         ],
         "id": "e849-ce40-ee43-7623",
@@ -26856,6 +27534,38 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Berzerker Warband detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "3490-ec82-70b3-c5cf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Berzerker Warband",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "2337-daa1-6682-b110",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "position": -1
+              }
+            ]
           }
         ],
         "id": "edde-57bf-bccc-d8b2",
@@ -28029,6 +28739,38 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Berzerker Warband detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "3490-ec82-70b3-c5cf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Berzerker Warband",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "2337-daa1-6682-b110",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "position": -1
+              }
+            ]
           }
         ],
         "id": "836c-f65b-6bcb-9663",
@@ -29975,6 +30717,38 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Berzerker Warband detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "3490-ec82-70b3-c5cf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Berzerker Warband",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "2337-daa1-6682-b110",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "position": -1
+              }
+            ]
           }
         ],
         "type": "model",
@@ -30730,6 +31504,38 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Berzerker Warband detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "3490-ec82-70b3-c5cf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Berzerker Warband",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "2337-daa1-6682-b110",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "position": -1
+              }
+            ]
           }
         ],
         "type": "model",
@@ -31631,6 +32437,38 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Berzerker Warband detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "3490-ec82-70b3-c5cf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Berzerker Warband",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "2337-daa1-6682-b110",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "position": -1
+              }
+            ]
           }
         ],
         "entryLinks": [
@@ -32417,6 +33255,38 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Berzerker Warband detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "3490-ec82-70b3-c5cf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Berzerker Warband",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "2337-daa1-6682-b110",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "position": -1
+              }
+            ]
           }
         ],
         "type": "model",
@@ -36497,6 +37367,38 @@
               }
             ],
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Berzerker Warband detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "3490-ec82-70b3-c5cf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Berzerker Warband",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "2337-daa1-6682-b110",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "position": -1
+              }
+            ]
           }
         ],
         "profiles": [
@@ -37079,6 +37981,38 @@
               }
             ],
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Berzerker Warband detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "3490-ec82-70b3-c5cf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Berzerker Warband",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "2337-daa1-6682-b110",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "position": -1
+              }
+            ]
           }
         ],
         "profiles": [
@@ -37762,6 +38696,38 @@
               }
             ],
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Berzerker Warband detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "3490-ec82-70b3-c5cf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Berzerker Warband",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "2337-daa1-6682-b110",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "position": -1
+              }
+            ]
           }
         ],
         "profiles": [
@@ -40038,14 +41004,6 @@
                     "field": "2337-daa1-6682-b110",
                     "scope": "model",
                     "affects": "self.entries.recursive.profiles.Melee Weapons",
-                    "position": -1
-                  },
-                  {
-                    "type": "decrement",
-                    "value": 1,
-                    "field": "2337-daa1-6682-b110",
-                    "scope": "model",
-                    "affects": "self.entries.recursive.84c4-6d1e-e724-bd6e.profiles.Melee Weapons",
                     "position": -1
                   },
                   {
@@ -48953,6 +49911,27 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Sanctified in Slaughter",
+                        "field": "annotation",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Unit",
+                        "join": ", "
+                      },
+                      {
+                        "type": "increment",
+                        "value": 1,
+                        "field": "bef7-942a-1a23-59f8",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Unit"
+                      }
+                    ]
                   }
                 ],
                 "costs": [
@@ -49103,6 +50082,34 @@
                             "includeChildForces": false
                           }
                         ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Gore-stained Veterans",
+                        "field": "annotation",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Melee Weapons",
+                        "join": ", "
+                      },
+                      {
+                        "type": "decrement",
+                        "value": 1,
+                        "field": "95d1-95f-45b4-11d6",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Melee Weapons"
+                      },
+                      {
+                        "type": "floor",
+                        "value": 2,
+                        "field": "95d1-95f-45b4-11d6",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Melee Weapons"
                       }
                     ]
                   }

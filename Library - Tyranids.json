@@ -15224,7 +15224,30 @@
                 "hidden": false,
                 "collective": false,
                 "import": true,
-                "type": "upgrade"
+                "type": "upgrade",
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Parasitic Biomorphology",
+                        "field": "annotation",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Melee Weapons",
+                        "join": ", "
+                      },
+                      {
+                        "type": "increment",
+                        "value": 1,
+                        "field": "ab33-d393-96ce-ccba",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Melee Weapons"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "modifiers": [
@@ -15741,7 +15764,30 @@
                 "hidden": false,
                 "collective": false,
                 "import": true,
-                "type": "upgrade"
+                "type": "upgrade",
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Ominous Presence",
+                        "field": "annotation",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Unit",
+                        "join": ", "
+                      },
+                      {
+                        "type": "increment",
+                        "value": 3,
+                        "field": "bef7-942a-1a23-59f8",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Unit"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "modifiers": [
@@ -16847,7 +16893,30 @@
                 "hidden": false,
                 "collective": false,
                 "import": true,
-                "type": "upgrade"
+                "type": "upgrade",
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Relentless Hunger",
+                        "field": "annotation",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Unit",
+                        "join": ", "
+                      },
+                      {
+                        "type": "increment",
+                        "value": 2,
+                        "field": "e703-ecb6-5ce7-aec1",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Unit"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "modifiers": [
@@ -17721,7 +17790,30 @@
                 "hidden": false,
                 "collective": false,
                 "import": true,
-                "type": "upgrade"
+                "type": "upgrade",
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Elevated Might",
+                        "field": "annotation",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Melee Weapons",
+                        "join": ", "
+                      },
+                      {
+                        "type": "decrement",
+                        "value": 1,
+                        "field": "41a0-1301-112a-e2f2",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Melee Weapons"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "modifiers": [
@@ -19373,7 +19465,37 @@
                 "import": true,
                 "name": "The Hero Returned",
                 "hidden": false,
-                "id": "42ae-8e75-ce9d-af5b"
+                "id": "42ae-8e75-ce9d-af5b",
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "The Hero Returned",
+                        "field": "annotation",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Unit",
+                        "join": ", "
+                      },
+                      {
+                        "type": "decrement",
+                        "value": 1,
+                        "field": "58d2-b879-49c7-43bc",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Unit"
+                      },
+                      {
+                        "type": "increment",
+                        "value": 1,
+                        "field": "bef7-942a-1a23-59f8",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Unit"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "modifiers": [
@@ -33966,27 +34088,6 @@
                         ]
                       }
                     ]
-                  },
-                  {
-                    "type": "and",
-                    "modifiers": [
-                      {
-                        "type": "append",
-                        "value": "Destabilising Predation",
-                        "field": "annotation",
-                        "scope": "root-entry",
-                        "affects": "self.entries.recursive.profiles.Ranged Weapons",
-                        "join": ", "
-                      },
-                      {
-                        "type": "append",
-                        "value": "Anti-Character 2+",
-                        "field": "7f1b-8591-2fcf-d01c",
-                        "scope": "root-entry",
-                        "affects": "self.entries.recursive.profiles.Ranged Weapons",
-                        "join": ", "
-                      }
-                    ]
                   }
                 ],
                 "modifiers": [
@@ -34335,6 +34436,51 @@
                             "includeChildForces": true
                           }
                         ]
+                      }
+                    ]
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Mark of the Star Children",
+                        "field": "annotation",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Unit",
+                        "join": ", "
+                      },
+                      {
+                        "type": "append",
+                        "value": "Mark of the Star Children",
+                        "field": "annotation",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Melee Weapons",
+                        "join": ", "
+                      },
+                      {
+                        "type": "increment",
+                        "value": 1,
+                        "field": "d29d-cf75-fc2d-34a4",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Unit"
+                      },
+                      {
+                        "type": "set",
+                        "value": "4+",
+                        "field": "450-a17e-9d5e-29da",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Unit"
+                      },
+                      {
+                        "type": "increment",
+                        "value": 1,
+                        "field": "ab33-d393-96ce-ccba",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Melee Weapons"
                       }
                     ]
                   }
@@ -35078,7 +35224,37 @@
                 "hidden": false,
                 "collective": false,
                 "import": true,
-                "type": "upgrade"
+                "type": "upgrade",
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Enhanced Senses",
+                        "field": "annotation",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                        "join": ", "
+                      },
+                      {
+                        "type": "decrement",
+                        "value": 1,
+                        "field": "94d-8a98-cf90-183e",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Ranged Weapons"
+                      },
+                      {
+                        "type": "floor",
+                        "value": 2,
+                        "field": "94d-8a98-cf90-183e",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Ranged Weapons"
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "modifiers": [

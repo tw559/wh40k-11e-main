@@ -2168,6 +2168,49 @@
               }
             ]
           }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
+          }
         ]
       },
       {
@@ -3290,6 +3333,47 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "modifiers": [
@@ -3860,6 +3944,47 @@
                     "value": 50
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
               }
             ]
           }
@@ -4824,6 +4949,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "e993-e086-6de1-12af"
+          },
+          {
+            "name": "Torrent Weapon",
+            "hidden": false,
+            "id": "8269-0a9e-6bca-1815",
+            "targetId": "064a-0470-60eb-e3ef",
+            "primary": false
           }
         ],
         "infoLinks": [
@@ -5160,6 +5292,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "e993-e086-6de1-12af"
+          },
+          {
+            "name": "Torrent Weapon",
+            "hidden": false,
+            "id": "7b32-3edd-5f5e-eaba",
+            "targetId": "064a-0470-60eb-e3ef",
+            "primary": false
           }
         ],
         "infoLinks": [
@@ -5238,6 +5377,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "e993-e086-6de1-12af"
+          },
+          {
+            "name": "Torrent Weapon",
+            "hidden": false,
+            "id": "6f23-3ace-0b42-d88a",
+            "targetId": "064a-0470-60eb-e3ef",
+            "primary": false
           }
         ],
         "infoLinks": [
@@ -5867,6 +6013,47 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "modifiers": [
@@ -6065,6 +6252,13 @@
                         "hidden": false,
                         "primary": false,
                         "targetId": "e993-e086-6de1-12af"
+                      },
+                      {
+                        "name": "Torrent Weapon",
+                        "hidden": false,
+                        "id": "b995-82a1-0f9f-c046",
+                        "targetId": "064a-0470-60eb-e3ef",
+                        "primary": false
                       }
                     ],
                     "constraints": [
@@ -7652,6 +7846,47 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "modifiers": [
@@ -8760,6 +8995,78 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Champions of Faith detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "5c81-a47b-d3a0-31e8",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Champions of Faith",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Unit",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "bef7-942a-1a23-59f8",
+                "affects": "self.entries.recursive.profiles.Unit"
+              }
+            ]
           }
         ],
         "modifiers": [
@@ -9760,6 +10067,49 @@
               }
             ]
           }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
+          }
         ]
       },
       {
@@ -10202,6 +10552,47 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
               }
             ]
           }
@@ -10910,6 +11301,47 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "modifiers": [
@@ -11548,6 +11980,47 @@
                     "value": 50
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
               }
             ]
           }
@@ -12363,6 +12836,13 @@
                             "hidden": false,
                             "primary": false,
                             "targetId": "e993-e086-6de1-12af"
+                          },
+                          {
+                            "name": "Torrent Weapon",
+                            "hidden": false,
+                            "id": "2f4c-0d68-588f-0c38",
+                            "targetId": "064a-0470-60eb-e3ef",
+                            "primary": false
                           }
                         ],
                         "constraints": [
@@ -12828,6 +13308,47 @@
                     "value": 50
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
               }
             ]
           }
@@ -13820,6 +14341,47 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "modifiers": [
@@ -14567,6 +15129,47 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "modifiers": [
@@ -15271,6 +15874,47 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "modifiers": [
@@ -15590,6 +16234,13 @@
                         "hidden": false,
                         "primary": false,
                         "targetId": "e993-e086-6de1-12af"
+                      },
+                      {
+                        "name": "Torrent Weapon",
+                        "hidden": false,
+                        "id": "8b0d-edbf-aa8d-0868",
+                        "targetId": "064a-0470-60eb-e3ef",
+                        "primary": false
                       }
                     ],
                     "constraints": [
@@ -16274,6 +16925,13 @@
                 "hidden": false,
                 "primary": false,
                 "targetId": "e993-e086-6de1-12af"
+              },
+              {
+                "name": "Torrent Weapon",
+                "hidden": false,
+                "id": "9d6a-7eb2-2809-bdbe",
+                "targetId": "064a-0470-60eb-e3ef",
+                "primary": false
               }
             ],
             "constraints": [
@@ -16450,6 +17108,49 @@
                 "import": true,
                 "targetId": "f842-6e90-bc5a-80f1",
                 "type": "selectionEntryGroup"
+              }
+            ]
+          }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
               }
             ]
           }
@@ -16784,6 +17485,47 @@
                     "value": 50
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
               }
             ]
           }
@@ -17556,6 +18298,13 @@
                                     "hidden": false,
                                     "primary": false,
                                     "targetId": "e993-e086-6de1-12af"
+                                  },
+                                  {
+                                    "name": "Torrent Weapon",
+                                    "hidden": false,
+                                    "id": "08cd-08bd-d014-041f",
+                                    "targetId": "064a-0470-60eb-e3ef",
+                                    "primary": false
                                   }
                                 ],
                                 "constraints": [
@@ -17746,6 +18495,13 @@
                                     "hidden": false,
                                     "primary": false,
                                     "targetId": "e993-e086-6de1-12af"
+                                  },
+                                  {
+                                    "name": "Torrent Weapon",
+                                    "hidden": false,
+                                    "id": "0bd6-55cd-b9d1-2409",
+                                    "targetId": "064a-0470-60eb-e3ef",
+                                    "primary": false
                                   }
                                 ],
                                 "constraints": [
@@ -18486,6 +19242,49 @@
               }
             ]
           }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
+          }
         ]
       },
       {
@@ -18939,6 +19738,47 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
               }
             ]
           }
@@ -19770,6 +20610,47 @@
                     "value": 50
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
               }
             ]
           }
@@ -21677,6 +22558,47 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "modifiers": [
@@ -21839,6 +22761,13 @@
                             "hidden": false,
                             "primary": false,
                             "targetId": "e993-e086-6de1-12af"
+                          },
+                          {
+                            "name": "Torrent Weapon",
+                            "hidden": false,
+                            "id": "cd27-81bb-45ab-e700",
+                            "targetId": "064a-0470-60eb-e3ef",
+                            "primary": false
                           }
                         ],
                         "constraints": [
@@ -22791,6 +23720,47 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "profiles": [
@@ -23267,6 +24237,41 @@
                             ]
                           }
                         ]
+                      },
+                      {
+                        "type": "replace",
+                        "value": "D6+0",
+                        "field": "3bb-c35f-f54-fb08",
+                        "arg": "^D6$",
+                        "position": 1,
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "root-entry",
+                            "childId": "32e8-f267-c03d-c48e",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      },
+                      {
+                        "type": "increment",
+                        "value": 1,
+                        "field": "3bb-c35f-f54-fb08",
+                        "position": -1,
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "root-entry",
+                            "childId": "32e8-f267-c03d-c48e",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
                       }
                     ]
                   },
@@ -23682,6 +24687,47 @@
                     "value": 50
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
               }
             ]
           }
@@ -24412,6 +25458,47 @@
                     "value": 50
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
               }
             ]
           }
@@ -25394,6 +26481,43 @@
                         "$text": "Ignores Cover, Torrent",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
+                    ],
+                    "modifiers": [
+                      {
+                        "type": "replace",
+                        "value": "D6+0",
+                        "field": "3bb-c35f-f54-fb08",
+                        "arg": "^D6$",
+                        "position": 1,
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "root-entry",
+                            "childId": "32e8-f267-c03d-c48e",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      },
+                      {
+                        "type": "increment",
+                        "value": 1,
+                        "field": "3bb-c35f-f54-fb08",
+                        "position": -1,
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "root-entry",
+                            "childId": "32e8-f267-c03d-c48e",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
                     ]
                   },
                   {
@@ -25459,6 +26583,49 @@
                 "import": true,
                 "targetId": "f842-6e90-bc5a-80f1",
                 "type": "selectionEntryGroup"
+              }
+            ]
+          }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
               }
             ]
           }
@@ -25814,6 +26981,47 @@
                     "value": 50
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
               }
             ]
           }
@@ -27442,6 +28650,47 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "modifiers": [
@@ -28533,6 +29782,47 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "modifiers": [
@@ -29238,6 +30528,49 @@
               }
             ]
           }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
+          }
         ]
       },
       {
@@ -29575,6 +30908,47 @@
                     "value": 50
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
               }
             ]
           }
@@ -30971,6 +32345,47 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "modifiers": [
@@ -31260,6 +32675,13 @@
                     "hidden": false,
                     "primary": false,
                     "targetId": "e993-e086-6de1-12af"
+                  },
+                  {
+                    "name": "Torrent Weapon",
+                    "hidden": false,
+                    "id": "e71c-4fb3-f3ae-50c9",
+                    "targetId": "064a-0470-60eb-e3ef",
+                    "primary": false
                   }
                 ],
                 "constraints": [
@@ -31410,6 +32832,13 @@
                         "hidden": false,
                         "primary": false,
                         "targetId": "e993-e086-6de1-12af"
+                      },
+                      {
+                        "name": "Torrent Weapon",
+                        "hidden": false,
+                        "id": "27b3-b95c-3804-472c",
+                        "targetId": "064a-0470-60eb-e3ef",
+                        "primary": false
                       }
                     ],
                     "constraints": [
@@ -32007,6 +33436,47 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
               }
             ]
           }
@@ -32842,6 +34312,47 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "modifiers": [
@@ -33342,6 +34853,47 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "modifiers": [
@@ -33792,6 +35344,49 @@
               }
             ]
           }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
+          }
         ]
       },
       {
@@ -34164,6 +35759,49 @@
               }
             ]
           }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
+          }
         ]
       },
       {
@@ -34495,6 +36133,47 @@
                     "value": 50
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
               }
             ]
           }
@@ -35013,6 +36692,13 @@
                         "hidden": false,
                         "primary": false,
                         "targetId": "e993-e086-6de1-12af"
+                      },
+                      {
+                        "name": "Torrent Weapon",
+                        "hidden": false,
+                        "id": "a507-b247-caf6-88f4",
+                        "targetId": "064a-0470-60eb-e3ef",
+                        "primary": false
                       }
                     ],
                     "constraints": [
@@ -35552,6 +37238,13 @@
                         "hidden": false,
                         "primary": false,
                         "targetId": "e993-e086-6de1-12af"
+                      },
+                      {
+                        "name": "Torrent Weapon",
+                        "hidden": false,
+                        "id": "e689-2bc4-6065-9ee2",
+                        "targetId": "064a-0470-60eb-e3ef",
+                        "primary": false
                       }
                     ],
                     "constraints": [
@@ -36481,6 +38174,47 @@
                     "value": 50
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
               }
             ]
           }
@@ -38093,6 +39827,47 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              }
+            ]
           }
         ],
         "modifiers": [
@@ -38689,6 +40464,47 @@
                     "value": 5
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
               }
             ]
           }
@@ -39317,6 +41133,47 @@
                     "value": 6
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
               }
             ]
           }
@@ -40102,6 +41959,49 @@
                     ]
                   }
                 ]
+              }
+            ]
+          }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Bringers of Flame detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "575d-76f6-2edb-22c1",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Bringers of Flame",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
               }
             ]
           }
@@ -41822,6 +43722,75 @@
                   }
                 ]
               }
+            ],
+            "modifierGroups": [
+              {
+                "type": "and",
+                "comment": "enhancement-effect",
+                "modifiers": [
+                  {
+                    "type": "append",
+                    "value": "Fire and Fury",
+                    "field": "annotation",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                    "join": ", "
+                  },
+                  {
+                    "type": "replace",
+                    "value": "2D6+0",
+                    "field": "3bb-c35f-f54-fb08",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.064a-0470-60eb-e3ef.profiles.Ranged Weapons",
+                    "arg": "^2D6$",
+                    "position": 1
+                  },
+                  {
+                    "type": "replace",
+                    "value": "3D6+0",
+                    "field": "3bb-c35f-f54-fb08",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.064a-0470-60eb-e3ef.profiles.Ranged Weapons",
+                    "arg": "^3D6$",
+                    "position": 1
+                  },
+                  {
+                    "type": "replace",
+                    "value": "D6+0",
+                    "field": "3bb-c35f-f54-fb08",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.064a-0470-60eb-e3ef.profiles.Ranged Weapons",
+                    "arg": "^D6$",
+                    "position": 1
+                  },
+                  {
+                    "type": "increment",
+                    "value": 1,
+                    "field": "3bb-c35f-f54-fb08",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.064a-0470-60eb-e3ef.profiles.Ranged Weapons",
+                    "position": -1
+                  },
+                  {
+                    "type": "replace",
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                    "arg": "^-$",
+                    "position": 1
+                  },
+                  {
+                    "type": "append",
+                    "value": "Sustained Hits 1",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                    "join": ", ",
+                    "skipIfPresent": "Torrent"
+                  }
+                ]
+              }
             ]
           },
           {
@@ -41972,6 +43941,29 @@
                     "name": "Description",
                     "$text": "CANONESS or PALATINE model only. The bearer has a Save characteristic of 2+ and the Feel No Pain 5+ ability.",
                     "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              }
+            ],
+            "modifierGroups": [
+              {
+                "type": "and",
+                "comment": "enhancement-effect",
+                "modifiers": [
+                  {
+                    "type": "append",
+                    "value": "Iron Surplice of Saint Istalela",
+                    "field": "annotation",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Unit",
+                    "join": ", "
+                  },
+                  {
+                    "type": "set",
+                    "value": "2+",
+                    "field": "450-a17e-9d5e-29da",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Unit"
                   }
                 ]
               }
@@ -42727,14 +44719,6 @@
                     "value": 1
                   },
                   {
-                    "affects": "self.entries.recursive.84c4-6d1e-e724-bd6e.profiles.Melee Weapons",
-                    "field": "2337-daa1-6682-b110",
-                    "position": -1,
-                    "scope": "model",
-                    "type": "decrement",
-                    "value": 1
-                  },
-                  {
                     "affects": "self.entries.recursive.profiles.Melee Weapons",
                     "arg": "+0",
                     "field": "2337-daa1-6682-b110",
@@ -43270,6 +45254,58 @@
                   }
                 ]
               }
+            ],
+            "modifierGroups": [
+              {
+                "type": "and",
+                "comment": "enhancement-effect",
+                "modifiers": [
+                  {
+                    "type": "append",
+                    "value": "Refrain of Enduring Faith",
+                    "field": "annotation",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.profiles.Unit",
+                    "join": ", "
+                  },
+                  {
+                    "type": "append",
+                    "value": "5+",
+                    "field": "55a7-5b54-c60d-11dc",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.profiles.Unit",
+                    "join": "",
+                    "skipIfPresent": "4"
+                  },
+                  {
+                    "type": "replace",
+                    "value": "5+",
+                    "field": "55a7-5b54-c60d-11dc",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.profiles.Unit",
+                    "arg": "^[-56][+]?[*]?5[+]$",
+                    "position": 1
+                  },
+                  {
+                    "type": "replace",
+                    "value": "3+",
+                    "field": "55a7-5b54-c60d-11dc",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.profiles.Unit",
+                    "arg": "^3[+]5[+]$",
+                    "position": 1
+                  },
+                  {
+                    "type": "replace",
+                    "value": "2+",
+                    "field": "55a7-5b54-c60d-11dc",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.profiles.Unit",
+                    "arg": "^2[+]5[+]$",
+                    "position": 1
+                  }
+                ]
+              }
             ]
           },
           {
@@ -43716,6 +45752,29 @@
                       }
                     ]
                   }
+                ],
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Perfervid Haste",
+                        "field": "annotation",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Unit",
+                        "join": ", "
+                      },
+                      {
+                        "type": "increment",
+                        "value": 1,
+                        "field": "e703-ecb6-5ce7-aec1",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Unit"
+                      }
+                    ]
+                  }
                 ]
               }
             ]
@@ -43973,14 +46032,6 @@
                         "value": 1
                       },
                       {
-                        "affects": "self.entries.recursive.84c4-6d1e-e724-bd6e.profiles.Melee Weapons",
-                        "field": "2337-daa1-6682-b110",
-                        "position": -1,
-                        "scope": "model",
-                        "type": "decrement",
-                        "value": 1
-                      },
-                      {
                         "affects": "self.entries.recursive.profiles.Melee Weapons",
                         "arg": "+0",
                         "field": "2337-daa1-6682-b110",
@@ -44140,6 +46191,66 @@
                         "name": "Description",
                         "$text": "Having torn them from the sockets of a heretical witch, this warrior of faith keeps these shrivelled orbs sealed in a miniature reliquary about their neck. They believe that - tormented by holy imprisonment - the traitorous eyes guide their aim towards other infernal champions.\n\nAdepta Sororitas model only. The bearer's weapons have the [PRECISION] ability. Each time the bearer's unit destroys an enemy Character model, you gain 1CP.",
                         "typeId": "9b8f-694b-e5e-b573"
+                      }
+                    ]
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Eyes of the Oracle",
+                        "field": "annotation",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                        "join": ", "
+                      },
+                      {
+                        "type": "append",
+                        "value": "Eyes of the Oracle",
+                        "field": "annotation",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Melee Weapons",
+                        "join": ", "
+                      },
+                      {
+                        "type": "replace",
+                        "value": "",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                        "arg": "^-$",
+                        "position": 1
+                      },
+                      {
+                        "type": "append",
+                        "value": "Precision",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                        "join": ", ",
+                        "skipIfPresent": "Precision"
+                      },
+                      {
+                        "type": "replace",
+                        "value": "",
+                        "field": "893f-9000-ccf7-648e",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Melee Weapons",
+                        "arg": "^-$",
+                        "position": 1
+                      },
+                      {
+                        "type": "append",
+                        "value": "Precision",
+                        "field": "893f-9000-ccf7-648e",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Melee Weapons",
+                        "join": ", ",
+                        "skipIfPresent": "Precision"
                       }
                     ]
                   }
@@ -51195,6 +53306,13 @@
                     "hidden": false,
                     "primary": false,
                     "targetId": "e993-e086-6de1-12af"
+                  },
+                  {
+                    "name": "Torrent Weapon",
+                    "hidden": false,
+                    "id": "e284-5e6c-f69b-c97f",
+                    "targetId": "064a-0470-60eb-e3ef",
+                    "primary": false
                   }
                 ],
                 "constraints": [
@@ -51856,6 +53974,15 @@
                       }
                     ]
                   }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Torrent Weapon",
+                    "hidden": false,
+                    "id": "3913-e8af-07be-0918",
+                    "targetId": "064a-0470-60eb-e3ef",
+                    "primary": false
+                  }
                 ]
               },
               {
@@ -52179,6 +54306,13 @@
                     "hidden": false,
                     "primary": false,
                     "targetId": "e993-e086-6de1-12af"
+                  },
+                  {
+                    "name": "Torrent Weapon",
+                    "hidden": false,
+                    "id": "f6f8-d0a0-a4ae-2378",
+                    "targetId": "064a-0470-60eb-e3ef",
+                    "primary": false
                   }
                 ],
                 "infoLinks": [
@@ -53322,6 +55456,13 @@
                     "hidden": false,
                     "primary": false,
                     "targetId": "e993-e086-6de1-12af"
+                  },
+                  {
+                    "name": "Torrent Weapon",
+                    "hidden": false,
+                    "id": "64a5-4769-5afa-3690",
+                    "targetId": "064a-0470-60eb-e3ef",
+                    "primary": false
                   }
                 ],
                 "constraints": [
@@ -54298,6 +56439,27 @@
                             "value": 2
                           }
                         ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Writ of Compunction",
+                        "field": "annotation",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Unit",
+                        "join": ", "
+                      },
+                      {
+                        "type": "increment",
+                        "value": 1,
+                        "field": "bef7-942a-1a23-59f8",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Unit"
                       }
                     ]
                   }

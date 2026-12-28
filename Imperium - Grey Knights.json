@@ -33635,7 +33635,30 @@
                 "import": true,
                 "name": "Mandulian Reliquary",
                 "hidden": false,
-                "id": "15d6-0fd2-69cf-6c36"
+                "id": "15d6-0fd2-69cf-6c36",
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Mandulian Reliquary",
+                        "field": "annotation",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Unit",
+                        "join": ", "
+                      },
+                      {
+                        "type": "increment",
+                        "value": 3,
+                        "field": "bef7-942a-1a23-59f8",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Unit"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "profiles": [
@@ -33734,7 +33757,41 @@
                 "import": true,
                 "name": "Radiant Champion",
                 "hidden": false,
-                "id": "706a-2af3-d7ec-bd6f"
+                "id": "706a-2af3-d7ec-bd6f",
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Radiant Champion",
+                        "field": "annotation",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Melee Weapons",
+                        "join": ", "
+                      },
+                      {
+                        "type": "replace",
+                        "value": "",
+                        "field": "893f-9000-ccf7-648e",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Melee Weapons",
+                        "arg": "^-$",
+                        "position": 1
+                      },
+                      {
+                        "type": "append",
+                        "value": "Precision",
+                        "field": "893f-9000-ccf7-648e",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Melee Weapons",
+                        "join": ", ",
+                        "skipIfPresent": "Precision"
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "constraints": [
@@ -33985,14 +34042,6 @@
                         "field": "2337-daa1-6682-b110",
                         "scope": "model",
                         "affects": "self.entries.recursive.profiles.Melee Weapons",
-                        "position": -1
-                      },
-                      {
-                        "type": "decrement",
-                        "value": 3,
-                        "field": "2337-daa1-6682-b110",
-                        "scope": "model",
-                        "affects": "self.entries.recursive.84c4-6d1e-e724-bd6e.profiles.Melee Weapons",
                         "position": -1
                       },
                       {
@@ -35327,7 +35376,30 @@
                 "import": true,
                 "name": "The Sixty-sixth Seal",
                 "hidden": false,
-                "id": "54af-e64e-34b5-d9bd"
+                "id": "54af-e64e-34b5-d9bd",
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "The Sixty-sixth Seal",
+                        "field": "annotation",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                        "join": ", "
+                      },
+                      {
+                        "type": "decrement",
+                        "value": 1,
+                        "field": "9ead-8a10-520-de15",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Ranged Weapons"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "profiles": [

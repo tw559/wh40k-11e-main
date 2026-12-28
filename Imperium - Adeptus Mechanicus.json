@@ -6849,6 +6849,37 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Cohort Cybernetica detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "f67d-6f59-21b8-e1f9",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Cohort Cybernetica",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Unit",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "bef7-942a-1a23-59f8",
+                "affects": "self.entries.recursive.profiles.Unit"
+              }
+            ]
           }
         ],
         "id": "bd6c-8683-8bc4-962d",
@@ -27335,6 +27366,37 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Cohort Cybernetica detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "f67d-6f59-21b8-e1f9",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Cohort Cybernetica",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Unit",
+                "join": ", "
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "bef7-942a-1a23-59f8",
+                "affects": "self.entries.recursive.profiles.Unit"
+              }
+            ]
           }
         ],
         "id": "d59d-ef1-9ef8-4f44",
@@ -39456,18 +39518,20 @@
         ],
         "modifiers": [
           {
-            "type": "append",
-            "value": "Ignores Cover",
-            "field": "893f-9000-ccf7-648e",
-            "join": ", ",
-            "affects": "self.entries.profiles.Ranged Weapons"
+            "type": "replace",
+            "value": "",
+            "field": "7f1b-8591-2fcf-d01c",
+            "affects": "self.entries.recursive.profiles.Ranged Weapons",
+            "arg": "^-$",
+            "position": 1
           },
           {
-            "type": "replace",
-            "field": "893f-9000-ccf7-648e",
-            "join": ", ",
-            "affects": "self.entries.profiles.Ranged Weapons",
-            "arg": ", Ignores Cover"
+            "type": "append",
+            "value": "Ignores Cover",
+            "field": "7f1b-8591-2fcf-d01c",
+            "join": ", ",
+            "affects": "self.entries.recursive.profiles.Ranged Weapons",
+            "skipIfPresent": "Ignores Cover"
           },
           {
             "conditions": [
@@ -43320,7 +43384,41 @@
             "hidden": false,
             "id": "c7c3-118c-ad37-b8a8",
             "comment": "Rad-zone Corps",
-            "sortIndex": 22
+            "sortIndex": 22,
+            "modifierGroups": [
+              {
+                "type": "and",
+                "comment": "enhancement-effect",
+                "modifiers": [
+                  {
+                    "type": "append",
+                    "value": "Peerless Eradicator",
+                    "field": "annotation",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                    "join": ", "
+                  },
+                  {
+                    "type": "replace",
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                    "arg": "^-$",
+                    "position": 1
+                  },
+                  {
+                    "type": "append",
+                    "value": "Sustained Hits 1",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                    "join": ", ",
+                    "skipIfPresent": "Sustained Hits"
+                  }
+                ]
+              }
+            ]
           },
           {
             "modifiers": [
@@ -43448,7 +43546,68 @@
             "hidden": false,
             "id": "dd74-c8b2-bc67-489c",
             "comment": "Rad-zone Corps",
-            "sortIndex": 20
+            "sortIndex": 20,
+            "modifierGroups": [
+              {
+                "type": "and",
+                "comment": "enhancement-effect",
+                "modifiers": [
+                  {
+                    "type": "append",
+                    "value": "Autoclavic Denunciation",
+                    "field": "annotation",
+                    "scope": "model-or-unit",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                    "join": ", "
+                  },
+                  {
+                    "type": "replace",
+                    "value": "Anti-Infantry 2+",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "model-or-unit",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                    "arg": "Anti-Infantry [34][+]",
+                    "position": 1
+                  },
+                  {
+                    "type": "replace",
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "model-or-unit",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                    "arg": "^-$",
+                    "position": 1
+                  },
+                  {
+                    "type": "append",
+                    "value": "Anti-Infantry 2+",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "model-or-unit",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                    "join": ", ",
+                    "skipIfPresent": "Anti-Infantry"
+                  },
+                  {
+                    "type": "replace",
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "model-or-unit",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                    "arg": "^-$",
+                    "position": 1
+                  },
+                  {
+                    "type": "append",
+                    "value": "Anti-Monster 4+",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "model-or-unit",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                    "join": ", ",
+                    "skipIfPresent": "Anti-Monster"
+                  }
+                ]
+              }
+            ]
           },
           {
             "modifiers": [
@@ -45006,7 +45165,41 @@
             "hidden": false,
             "id": "d5ab-b1f8-7963-ed08",
             "comment": "Cohort Cybernetica",
-            "sortIndex": 2
+            "sortIndex": 2,
+            "modifierGroups": [
+              {
+                "type": "and",
+                "comment": "enhancement-effect",
+                "modifiers": [
+                  {
+                    "type": "append",
+                    "value": "Arch Negator",
+                    "field": "annotation",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                    "join": ", "
+                  },
+                  {
+                    "type": "replace",
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                    "arg": "^-$",
+                    "position": 1
+                  },
+                  {
+                    "type": "append",
+                    "value": "Anti-Vehicle 4+",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                    "join": ", ",
+                    "skipIfPresent": "Anti-Vehicle"
+                  }
+                ]
+              }
+            ]
           },
           {
             "type": "upgrade",
@@ -45590,42 +45783,41 @@
                     "includeChildSelections": true
                   }
                 ],
+                "type": "upgrade",
+                "import": true,
+                "name": "Belicosa-class Capacitor Vanes",
+                "hidden": false,
+                "id": "27ed-5685-42e3-0844",
                 "modifierGroups": [
                   {
+                    "type": "and",
+                    "comment": "enhancement-effect",
                     "modifiers": [
                       {
                         "type": "append",
                         "value": "Belicosa-class Capacitor Vanes",
                         "field": "annotation",
-                        "join": ", ",
                         "scope": "root-entry",
-                        "affects": "self.entries.recursive.profiles.Ranged Weapons"
+                        "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                        "join": ", "
                       },
                       {
                         "type": "increment",
                         "value": 6,
                         "field": "9896-9419-16a1-92fc",
                         "scope": "root-entry",
-                        "affects": "self.entries.recursive.profiles.Ranged Weapons",
-                        "join": ", "
+                        "affects": "group.entries.recursive.profiles.Ranged Weapons"
                       },
                       {
                         "type": "increment",
                         "value": 1,
                         "field": "2229-f494-25db-c5d3",
                         "scope": "root-entry",
-                        "affects": "self.entries.recursive.profiles.Ranged Weapons",
-                        "join": ", "
+                        "affects": "group.entries.recursive.profiles.Ranged Weapons"
                       }
-                    ],
-                    "type": "and"
+                    ]
                   }
-                ],
-                "type": "upgrade",
-                "import": true,
-                "name": "Belicosa-class Capacitor Vanes",
-                "hidden": false,
-                "id": "27ed-5685-42e3-0844"
+                ]
               },
               {
                 "profiles": [
@@ -46661,7 +46853,30 @@
                 "hidden": false,
                 "id": "f4be-4aee-8549-c961",
                 "comment": "Haloscreed Battleclade",
-                "sortIndex": 16
+                "sortIndex": 16,
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Sanctified Ordnance",
+                        "field": "annotation",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                        "join": ", "
+                      },
+                      {
+                        "type": "increment",
+                        "value": 6,
+                        "field": "9896-9419-16a1-92fc",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Ranged Weapons"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "modifiers": [
@@ -46811,14 +47026,6 @@
                         "field": "2337-daa1-6682-b110",
                         "scope": "model",
                         "affects": "self.entries.recursive.profiles.Melee Weapons",
-                        "position": -1
-                      },
-                      {
-                        "type": "decrement",
-                        "value": 3,
-                        "field": "2337-daa1-6682-b110",
-                        "scope": "model",
-                        "affects": "self.entries.recursive.84c4-6d1e-e724-bd6e.profiles.Melee Weapons",
                         "position": -1
                       },
                       {

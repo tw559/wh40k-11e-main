@@ -36970,28 +36970,6 @@
                 "value": 1
               }
             ],
-            "modifierGroups": [
-              {
-                "modifiers": [
-                  {
-                    "type": "append",
-                    "value": "Inspirational Exemplar",
-                    "field": "annotation",
-                    "join": ", ",
-                    "scope": "model-or-unit",
-                    "affects": "self.entries.profiles.Unit"
-                  },
-                  {
-                    "type": "set",
-                    "value": "5+",
-                    "field": "58d2-b879-49c7-43bc",
-                    "scope": "model-or-unit",
-                    "affects": "self.entries.recursive.9cfd-1c32-585f-7d5c.profiles.Unit"
-                  }
-                ],
-                "type": "and"
-              }
-            ],
             "type": "upgrade",
             "import": true,
             "name": "Inspirational Exemplar",
@@ -38064,7 +38042,30 @@
             "hidden": false,
             "collective": false,
             "import": true,
-            "type": "upgrade"
+            "type": "upgrade",
+            "modifierGroups": [
+              {
+                "type": "and",
+                "comment": "enhancement-effect",
+                "modifiers": [
+                  {
+                    "type": "append",
+                    "value": "Eagle's Eye",
+                    "field": "annotation",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Unit",
+                    "join": ", "
+                  },
+                  {
+                    "type": "increment",
+                    "value": 1,
+                    "field": "750a-a2ec-90d3-21fe",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Unit"
+                  }
+                ]
+              }
+            ]
           },
           {
             "profiles": [
@@ -38480,7 +38481,41 @@
             "hidden": false,
             "collective": false,
             "import": true,
-            "type": "upgrade"
+            "type": "upgrade",
+            "modifierGroups": [
+              {
+                "type": "and",
+                "comment": "enhancement-effect",
+                "modifiers": [
+                  {
+                    "type": "append",
+                    "value": "From the Hall of Armouries",
+                    "field": "annotation",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "join": ", "
+                  },
+                  {
+                    "type": "replace",
+                    "value": "",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "arg": "^-$",
+                    "position": 1
+                  },
+                  {
+                    "type": "append",
+                    "value": "Devastating Wounds",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "join": ", ",
+                    "skipIfPresent": "Devastating Wounds"
+                  }
+                ]
+              }
+            ]
           },
           {
             "profiles": [
@@ -39094,7 +39129,40 @@
             "hidden": false,
             "collective": false,
             "import": true,
-            "type": "upgrade"
+            "type": "upgrade",
+            "modifierGroups": [
+              {
+                "type": "and",
+                "comment": "enhancement-effect",
+                "modifiers": [
+                  {
+                    "type": "append",
+                    "value": "Not a Shell Wasted",
+                    "field": "annotation",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                    "join": ", "
+                  },
+                  {
+                    "type": "replace",
+                    "value": "D6+0",
+                    "field": "3bb-c35f-f54-fb08",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                    "arg": "^D6$",
+                    "position": 1
+                  },
+                  {
+                    "type": "increment",
+                    "value": 1,
+                    "field": "3bb-c35f-f54-fb08",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                    "position": -1
+                  }
+                ]
+              }
+            ]
           },
           {
             "profiles": [
@@ -39354,7 +39422,50 @@
             "hidden": false,
             "collective": false,
             "import": true,
-            "type": "upgrade"
+            "type": "upgrade",
+            "modifierGroups": [
+              {
+                "type": "and",
+                "comment": "enhancement-effect",
+                "modifiers": [
+                  {
+                    "type": "append",
+                    "value": "Flawless Bladework",
+                    "field": "annotation",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "join": ", "
+                  },
+                  {
+                    "type": "replace",
+                    "value": "Sustained Hits 1",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "arg": "Sustained Hits 1: Non-monster/vehicle",
+                    "position": 1
+                  },
+                  {
+                    "type": "replace",
+                    "value": "",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "arg": "^-$",
+                    "position": 1
+                  },
+                  {
+                    "type": "append",
+                    "value": "Sustained Hits 1",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "join": ", ",
+                    "skipIfPresent": "Sustained Hits"
+                  }
+                ]
+              }
+            ]
           },
           {
             "profiles": [
@@ -39484,7 +39595,41 @@
             "hidden": false,
             "collective": false,
             "import": true,
-            "type": "upgrade"
+            "type": "upgrade",
+            "modifierGroups": [
+              {
+                "type": "and",
+                "comment": "enhancement-effect",
+                "modifiers": [
+                  {
+                    "type": "append",
+                    "value": "Auric Exemplar",
+                    "field": "annotation",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "join": ", "
+                  },
+                  {
+                    "type": "replace",
+                    "value": "",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "arg": "^-$",
+                    "position": 1
+                  },
+                  {
+                    "type": "append",
+                    "value": "Cleave 1",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "join": ", ",
+                    "skipIfPresent": "Cleave"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "id": "a43b-fe98-3d93-435d",
@@ -47240,6 +47385,45 @@
                             ]
                           }
                         ]
+                      }
+                    ]
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Memento Moritoi",
+                        "field": "annotation",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Melee Weapons",
+                        "join": ", "
+                      },
+                      {
+                        "type": "increment",
+                        "value": 1,
+                        "field": "2337-daa1-6682-b110",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Melee Weapons",
+                        "position": -1
+                      },
+                      {
+                        "type": "increment",
+                        "value": 1,
+                        "field": "ab33-d393-96ce-ccba",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Melee Weapons"
+                      },
+                      {
+                        "type": "increment",
+                        "value": 1,
+                        "field": "3254-9fe6-d824-513e",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Melee Weapons",
+                        "position": -1
                       }
                     ]
                   }

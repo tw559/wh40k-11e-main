@@ -5582,6 +5582,13 @@
             "id": "4c58-ac40-58bb-08f8",
             "targetId": "e993-e086-6de1-12af",
             "primary": false
+          },
+          {
+            "name": "Torrent Weapon",
+            "hidden": false,
+            "id": "b968-2211-171b-669e",
+            "targetId": "064a-0470-60eb-e3ef",
+            "primary": false
           }
         ],
         "type": "upgrade",
@@ -8885,6 +8892,13 @@
                     "id": "f676-c2e0-bb4f-0a8f",
                     "targetId": "e993-e086-6de1-12af",
                     "primary": false
+                  },
+                  {
+                    "name": "Torrent Weapon",
+                    "hidden": false,
+                    "id": "ab6d-e5a3-b2cd-c682",
+                    "targetId": "064a-0470-60eb-e3ef",
+                    "primary": false
                   }
                 ],
                 "type": "upgrade",
@@ -11847,6 +11861,13 @@
                     "id": "35ca-fa40-59bf-82d8",
                     "targetId": "4986-bf86-beb4-13ac",
                     "primary": false
+                  },
+                  {
+                    "name": "Torrent Weapon",
+                    "hidden": false,
+                    "id": "d921-249e-1f4f-3d3f",
+                    "targetId": "064a-0470-60eb-e3ef",
+                    "primary": false
                   }
                 ],
                 "selectionEntryGroups": [
@@ -13663,6 +13684,13 @@
                             "id": "7d80-25c6-65b6-3838",
                             "targetId": "e993-e086-6de1-12af",
                             "primary": false
+                          },
+                          {
+                            "name": "Torrent Weapon",
+                            "hidden": false,
+                            "id": "d8bd-765b-2d32-c016",
+                            "targetId": "064a-0470-60eb-e3ef",
+                            "primary": false
                           }
                         ],
                         "type": "upgrade",
@@ -14942,7 +14970,16 @@
                     "name": "Flamer",
                     "hidden": false,
                     "id": "c53e-1ef7-71e0-1475",
-                    "collective": true
+                    "collective": true,
+                    "categoryLinks": [
+                      {
+                        "name": "Torrent Weapon",
+                        "hidden": false,
+                        "id": "99be-2667-b5e5-a365",
+                        "targetId": "064a-0470-60eb-e3ef",
+                        "primary": false
+                      }
+                    ]
                   }
                 ],
                 "type": "model",
@@ -17629,6 +17666,13 @@
                     "hidden": false,
                     "id": "d018-e663-d45a-17fd",
                     "targetId": "e993-e086-6de1-12af",
+                    "primary": false
+                  },
+                  {
+                    "name": "Torrent Weapon",
+                    "hidden": false,
+                    "id": "4de2-87f1-fb1b-8da7",
+                    "targetId": "064a-0470-60eb-e3ef",
                     "primary": false
                   }
                 ],
@@ -20988,6 +21032,13 @@
             "id": "3614-d38a-a89e-0ef3",
             "targetId": "e993-e086-6de1-12af",
             "primary": false
+          },
+          {
+            "name": "Torrent Weapon",
+            "hidden": false,
+            "id": "536d-63c0-e44e-e1a5",
+            "targetId": "064a-0470-60eb-e3ef",
+            "primary": false
           }
         ],
         "type": "upgrade",
@@ -23095,6 +23146,13 @@
             "hidden": false,
             "id": "ca54-62e4-ac88-c2a9",
             "targetId": "e993-e086-6de1-12af",
+            "primary": false
+          },
+          {
+            "name": "Torrent Weapon",
+            "hidden": false,
+            "id": "bde3-2471-f210-5ad8",
+            "targetId": "064a-0470-60eb-e3ef",
             "primary": false
           }
         ],
@@ -26901,6 +26959,13 @@
                             "id": "6d51-063e-1247-047f",
                             "targetId": "e993-e086-6de1-12af",
                             "primary": false
+                          },
+                          {
+                            "name": "Torrent Weapon",
+                            "hidden": false,
+                            "id": "fcd2-4a1d-ba8c-d696",
+                            "targetId": "064a-0470-60eb-e3ef",
+                            "primary": false
                           }
                         ],
                         "type": "upgrade",
@@ -28217,6 +28282,13 @@
                             "hidden": false,
                             "id": "f3b7-8ef4-e297-bc8a",
                             "targetId": "e993-e086-6de1-12af",
+                            "primary": false
+                          },
+                          {
+                            "name": "Torrent Weapon",
+                            "hidden": false,
+                            "id": "4fa5-da48-71e6-1620",
+                            "targetId": "064a-0470-60eb-e3ef",
                             "primary": false
                           }
                         ],
@@ -32455,7 +32527,16 @@
             "import": true,
             "name": "Rotwind",
             "hidden": false,
-            "id": "d128-8e94-6080-6e01"
+            "id": "d128-8e94-6080-6e01",
+            "categoryLinks": [
+              {
+                "name": "Psychic Weapon",
+                "hidden": false,
+                "id": "6b20-7bf7-88f3-76c0",
+                "targetId": "4546-4a0c-b3be-e84c",
+                "primary": false
+              }
+            ]
           },
           {
             "constraints": [
@@ -33644,6 +33725,13 @@
                 "hidden": false,
                 "id": "5f90-ce48-a81f-dd00",
                 "targetId": "e993-e086-6de1-12af",
+                "primary": false
+              },
+              {
+                "name": "Torrent Weapon",
+                "hidden": false,
+                "id": "007b-5ebd-1533-96c3",
+                "targetId": "064a-0470-60eb-e3ef",
                 "primary": false
               }
             ],
@@ -36179,7 +36267,16 @@
                 "import": true,
                 "name": "Belly flamer",
                 "hidden": false,
-                "id": "b7de-1af3-5dda-be06"
+                "id": "b7de-1af3-5dda-be06",
+                "categoryLinks": [
+                  {
+                    "name": "Torrent Weapon",
+                    "hidden": false,
+                    "id": "ee6d-5eaa-91ec-a3a8",
+                    "targetId": "064a-0470-60eb-e3ef",
+                    "primary": false
+                  }
+                ]
               }
             ],
             "type": "model",
@@ -42348,7 +42445,16 @@
             "hidden": false,
             "id": "adb2-8238-0e12-1279",
             "collective": false,
-            "sortIndex": 4
+            "sortIndex": 4,
+            "categoryLinks": [
+              {
+                "name": "Torrent Weapon",
+                "hidden": false,
+                "id": "fda0-1776-d201-9fec",
+                "targetId": "064a-0470-60eb-e3ef",
+                "primary": false
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -43247,7 +43353,16 @@
             "name": "Streams of brackish filth",
             "hidden": false,
             "id": "639d-f2f4-55e0-0721",
-            "collective": false
+            "collective": false,
+            "categoryLinks": [
+              {
+                "name": "Torrent Weapon",
+                "hidden": false,
+                "id": "a841-828b-fff7-bdf6",
+                "targetId": "064a-0470-60eb-e3ef",
+                "primary": false
+              }
+            ]
           },
           {
             "constraints": [
@@ -43392,7 +43507,16 @@
             "name": "Gnarlrod",
             "hidden": false,
             "id": "fe5d-bd82-2377-3542",
-            "collective": false
+            "collective": false,
+            "categoryLinks": [
+              {
+                "name": "Psychic Weapon",
+                "hidden": false,
+                "id": "8875-5d1e-5a2b-958e",
+                "targetId": "4546-4a0c-b3be-e84c",
+                "primary": false
+              }
+            ]
           }
         ],
         "costs": [
@@ -49336,6 +49460,13 @@
                         "id": "dd80-7494-dce9-c706",
                         "targetId": "6337-b83b-0d1e-5770",
                         "primary": false
+                      },
+                      {
+                        "name": "Torrent Weapon",
+                        "hidden": false,
+                        "id": "d2ae-44d5-ea23-ae17",
+                        "targetId": "064a-0470-60eb-e3ef",
+                        "primary": false
                       }
                     ],
                     "entryLinks": [
@@ -50742,14 +50873,6 @@
                     "position": -1
                   },
                   {
-                    "type": "decrement",
-                    "value": 1,
-                    "field": "2337-daa1-6682-b110",
-                    "scope": "model",
-                    "affects": "self.entries.recursive.84c4-6d1e-e724-bd6e.profiles.Melee Weapons",
-                    "position": -1
-                  },
-                  {
                     "type": "replace",
                     "field": "2337-daa1-6682-b110",
                     "scope": "model",
@@ -51368,7 +51491,22 @@
             "name": "Talisman of Burgeoning",
             "hidden": false,
             "id": "2a86-fc8d-0b82-f33d",
-            "sortIndex": 19
+            "sortIndex": 19,
+            "modifierGroups": [
+              {
+                "type": "and",
+                "comment": "enhancement-effect",
+                "modifiers": [
+                  {
+                    "type": "increment",
+                    "value": 1,
+                    "field": "d29d-cf75-fc2d-34a4",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.2373-df61-e37e-7376.profiles.Unit"
+                  }
+                ]
+              }
+            ]
           },
           {
             "comment": "Shamblerot Vectorium",
@@ -51497,7 +51635,30 @@
             "name": "Witherbone Pipes",
             "hidden": false,
             "id": "e45e-833b-8c0e-2d83",
-            "sortIndex": 20
+            "sortIndex": 20,
+            "modifierGroups": [
+              {
+                "type": "and",
+                "comment": "enhancement-effect",
+                "modifiers": [
+                  {
+                    "type": "append",
+                    "value": "Witherbone Pipes",
+                    "field": "annotation",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.profiles.Unit",
+                    "join": ", "
+                  },
+                  {
+                    "type": "increment",
+                    "value": 1,
+                    "field": "bef7-942a-1a23-59f8",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.profiles.Unit"
+                  }
+                ]
+              }
+            ]
           },
           {
             "comment": "Shamblerot Vectorium",
@@ -51626,7 +51787,74 @@
             "name": "Sorrowsyphon",
             "hidden": false,
             "id": "3aa3-3439-ca1f-dcff",
-            "sortIndex": 18
+            "sortIndex": 18,
+            "modifierGroups": [
+              {
+                "type": "and",
+                "comment": "enhancement-effect",
+                "modifiers": [
+                  {
+                    "type": "append",
+                    "value": "Sorrowsyphon",
+                    "field": "annotation",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                    "join": ", "
+                  },
+                  {
+                    "type": "append",
+                    "value": "Sorrowsyphon",
+                    "field": "annotation",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "join": ", "
+                  },
+                  {
+                    "type": "replace",
+                    "value": "D3+0",
+                    "field": "a354-c1c8-a745-f9e3",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.4546-4a0c-b3be-e84c.profiles.Ranged Weapons",
+                    "arg": "^D3$",
+                    "position": 1
+                  },
+                  {
+                    "type": "replace",
+                    "value": "D6+0",
+                    "field": "a354-c1c8-a745-f9e3",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.4546-4a0c-b3be-e84c.profiles.Ranged Weapons",
+                    "arg": "^D6$",
+                    "position": 1
+                  },
+                  {
+                    "type": "increment",
+                    "value": 1,
+                    "field": "a354-c1c8-a745-f9e3",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.4546-4a0c-b3be-e84c.profiles.Ranged Weapons",
+                    "position": -1
+                  },
+                  {
+                    "type": "replace",
+                    "value": "D3+0",
+                    "field": "3254-9fe6-d824-513e",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.4546-4a0c-b3be-e84c.profiles.Melee Weapons",
+                    "arg": "^D3$",
+                    "position": 1
+                  },
+                  {
+                    "type": "increment",
+                    "value": 1,
+                    "field": "3254-9fe6-d824-513e",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.4546-4a0c-b3be-e84c.profiles.Melee Weapons",
+                    "position": -1
+                  }
+                ]
+              }
+            ]
           },
           {
             "comment": "Death Lord's Chosen",
@@ -51882,7 +52110,30 @@
             "name": "Vile Vigour",
             "hidden": false,
             "id": "54d1-47d8-6892-8cc8",
-            "sortIndex": 7
+            "sortIndex": 7,
+            "modifierGroups": [
+              {
+                "type": "and",
+                "comment": "enhancement-effect",
+                "modifiers": [
+                  {
+                    "type": "append",
+                    "value": "Vile Vigour",
+                    "field": "annotation",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.profiles.Unit",
+                    "join": ", "
+                  },
+                  {
+                    "type": "increment",
+                    "value": 1,
+                    "field": "e703-ecb6-5ce7-aec1",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.profiles.Unit"
+                  }
+                ]
+              }
+            ]
           },
           {
             "comment": "Death Lord's Chosen",
@@ -52396,7 +52647,30 @@
             "name": "Bilemaw Blight",
             "hidden": false,
             "id": "c013-427c-9dcf-4672",
-            "sortIndex": 13
+            "sortIndex": 13,
+            "modifierGroups": [
+              {
+                "type": "and",
+                "comment": "enhancement-effect",
+                "modifiers": [
+                  {
+                    "type": "append",
+                    "value": "Bilemaw Blight",
+                    "field": "annotation",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                    "join": ", "
+                  },
+                  {
+                    "type": "increment",
+                    "value": 12,
+                    "field": "9896-9419-16a1-92fc",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.4546-4a0c-b3be-e84c.profiles.Ranged Weapons"
+                  }
+                ]
+              }
+            ]
           },
           {
             "comment": "Mortarion's Hammer",
@@ -53455,14 +53729,6 @@
                     "field": "2337-daa1-6682-b110",
                     "scope": "model",
                     "affects": "self.entries.recursive.profiles.Melee Weapons",
-                    "position": -1
-                  },
-                  {
-                    "type": "decrement",
-                    "value": 2,
-                    "field": "2337-daa1-6682-b110",
-                    "scope": "model",
-                    "affects": "self.entries.recursive.84c4-6d1e-e724-bd6e.profiles.Melee Weapons",
                     "position": -1
                   },
                   {
@@ -59298,6 +59564,13 @@
                     "id": "13ed-9d56-207a-8f01",
                     "targetId": "e993-e086-6de1-12af",
                     "primary": false
+                  },
+                  {
+                    "name": "Torrent Weapon",
+                    "hidden": false,
+                    "id": "47d0-c74c-6de1-6c0b",
+                    "targetId": "064a-0470-60eb-e3ef",
+                    "primary": false
                   }
                 ],
                 "selectionEntryGroups": [
@@ -59409,6 +59682,13 @@
                     "id": "dcaf-8049-457f-c127",
                     "targetId": "e993-e086-6de1-12af",
                     "primary": false
+                  },
+                  {
+                    "name": "Torrent Weapon",
+                    "hidden": false,
+                    "id": "3912-2a67-b83b-605c",
+                    "targetId": "064a-0470-60eb-e3ef",
+                    "primary": false
                   }
                 ],
                 "selectionEntryGroups": [
@@ -59519,6 +59799,13 @@
                     "hidden": false,
                     "id": "bf5c-2ea3-f620-3080",
                     "targetId": "e993-e086-6de1-12af",
+                    "primary": false
+                  },
+                  {
+                    "name": "Torrent Weapon",
+                    "hidden": false,
+                    "id": "5ad0-574d-4861-8f9d",
+                    "targetId": "064a-0470-60eb-e3ef",
                     "primary": false
                   }
                 ],
@@ -59732,6 +60019,13 @@
                     "hidden": false,
                     "id": "2100-6297-9dc5-3571",
                     "targetId": "982b-de77-dd2d-d9bd",
+                    "primary": false
+                  },
+                  {
+                    "name": "Torrent Weapon",
+                    "hidden": false,
+                    "id": "fc83-e78d-4684-afd9",
+                    "targetId": "064a-0470-60eb-e3ef",
                     "primary": false
                   }
                 ],
@@ -60120,6 +60414,13 @@
                     "hidden": false,
                     "id": "163a-9d40-493f-dbb6",
                     "targetId": "e993-e086-6de1-12af",
+                    "primary": false
+                  },
+                  {
+                    "name": "Torrent Weapon",
+                    "hidden": false,
+                    "id": "67a6-05e2-f360-edb9",
+                    "targetId": "064a-0470-60eb-e3ef",
                     "primary": false
                   }
                 ],
@@ -60644,6 +60945,13 @@
                     "hidden": false,
                     "id": "9ec7-5478-7d46-dd7e",
                     "targetId": "e993-e086-6de1-12af",
+                    "primary": false
+                  },
+                  {
+                    "name": "Torrent Weapon",
+                    "hidden": false,
+                    "id": "96ab-d41a-369b-f79e",
+                    "targetId": "064a-0470-60eb-e3ef",
                     "primary": false
                   }
                 ],

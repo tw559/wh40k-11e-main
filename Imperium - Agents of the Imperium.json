@@ -125,6 +125,39 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "efb7-807f-0482-078b"
+          },
+          {
+            "name": "Micromelta Rounds",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": true,
+            "id": "padf-ca00-bfe1-f14f",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "These projectiles are tipped with miniaturised melta charges that detonate on impact.\n\nVindicare Assassin models only. This model's exitus rifle has the [ANTI-MONSTER 4+] and [ANTI-VEHICLE 4+] abilities."
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "set",
+                "value": false,
+                "field": "hidden",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "e203-73dc-18d9-f390",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ]
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -328,13 +361,14 @@
                   {
                     "conditions": [
                       {
-                        "type": "greaterThan",
-                        "value": 0,
+                        "type": "atLeast",
+                        "value": 1,
                         "field": "selections",
-                        "scope": "efa3-2cf5-dcfb-b976",
-                        "childId": "pa53-9bc9-d0e2-30ff",
+                        "scope": "roster",
+                        "childId": "e203-73dc-18d9-f390",
                         "shared": true,
-                        "includeChildSelections": true
+                        "includeChildSelections": true,
+                        "includeChildForces": true
                       }
                     ],
                     "type": "set",
@@ -386,10 +420,11 @@
                         "type": "lessThan",
                         "value": 1,
                         "field": "selections",
-                        "scope": "efa3-2cf5-dcfb-b976",
-                        "childId": "pa53-9bc9-d0e2-30ff",
+                        "scope": "roster",
+                        "childId": "e203-73dc-18d9-f390",
                         "shared": true,
-                        "includeChildSelections": true
+                        "includeChildSelections": true,
+                        "includeChildForces": true
                       }
                     ],
                     "type": "set",
@@ -507,6 +542,24 @@
             ]
           },
           {
+            "type": "increment",
+            "value": 20,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "e203-73dc-18d9-f390",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "comment": "Extremis ability (Veiled Blade Elimination Force)"
+          },
+          {
             "conditionGroups": [
               {
                 "conditions": [
@@ -559,18 +612,7 @@
         "import": true,
         "name": "Vindicare Assassin",
         "hidden": false,
-        "id": "efa3-2cf5-dcfb-b976",
-        "entryLinks": [
-          {
-            "import": true,
-            "name": "Upgrades",
-            "hidden": false,
-            "id": "pa89-1ea8-ef95-4fc7",
-            "type": "selectionEntryGroup",
-            "targetId": "62f4-e6ca-0dac-298c",
-            "sortIndex": 4
-          }
-        ]
+        "id": "efa3-2cf5-dcfb-b976"
       },
       {
         "constraints": [
@@ -799,6 +841,39 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "8dfe-385f-1253-ad19"
+          },
+          {
+            "name": "Esoteric Explosives",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": true,
+            "id": "pac9-e8c1-745f-3cd4",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "This Culexus operative has been outfitted with various grenades tailored to destroy their assigned targets.\n\nCulexus Assassin models only. Each time this model is targeted with the Explosives Stratagem, 1 mortal wound is inflicted for each D6 roll of 3+ instead of for each 4+."
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "set",
+                "value": false,
+                "field": "hidden",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "e203-73dc-18d9-f390",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ]
+              }
+            ]
           }
         ],
         "selectionEntries": [
@@ -1017,6 +1092,24 @@
             ]
           },
           {
+            "type": "increment",
+            "value": 10,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "e203-73dc-18d9-f390",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "comment": "Extremis ability (Veiled Blade Elimination Force)"
+          },
+          {
             "conditionGroups": [
               {
                 "conditions": [
@@ -1070,18 +1163,7 @@
         "import": true,
         "name": "Culexus Assassin",
         "hidden": false,
-        "id": "5e5e-d6b2-6a1c-aa69",
-        "entryLinks": [
-          {
-            "import": true,
-            "name": "Upgrades",
-            "hidden": false,
-            "id": "pa96-7514-a474-b70a",
-            "type": "selectionEntryGroup",
-            "targetId": "62f4-e6ca-0dac-298c",
-            "sortIndex": 4
-          }
-        ]
+        "id": "5e5e-d6b2-6a1c-aa69"
       },
       {
         "costs": [
@@ -1265,6 +1347,39 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "24ff-2511-1349-6dc8"
+          },
+          {
+            "name": "Intraneural Biotech",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": true,
+            "id": "pa2f-680f-3c4e-a4ab",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "This Eversor agent's neurons have been surgically spliced to enhance awareness and speed of thought.\n\nEversor Assassin model only. You can target this unit with the Heroic Intervention stratagem, regardless of any other uses of that stratagem this phase. If you do:\n- That use is -1 CP.\n- That use does not prevent any uses of that stratagem on other units this phase."
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "set",
+                "value": false,
+                "field": "hidden",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "e203-73dc-18d9-f390",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ]
+              }
+            ]
           }
         ],
         "selectionEntries": [
@@ -1482,6 +1597,24 @@
             ]
           },
           {
+            "type": "increment",
+            "value": 15,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "e203-73dc-18d9-f390",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "comment": "Extremis ability (Veiled Blade Elimination Force)"
+          },
+          {
             "conditionGroups": [
               {
                 "conditions": [
@@ -1535,18 +1668,7 @@
         "import": true,
         "name": "Eversor Assassin",
         "hidden": false,
-        "id": "f201-1f4a-b907-d9d1",
-        "entryLinks": [
-          {
-            "import": true,
-            "name": "Upgrades",
-            "hidden": false,
-            "id": "paba-e4c8-a403-3d64",
-            "type": "selectionEntryGroup",
-            "targetId": "62f4-e6ca-0dac-298c",
-            "sortIndex": 4
-          }
-        ]
+        "id": "f201-1f4a-b907-d9d1"
       },
       {
         "costs": [
@@ -1701,7 +1823,7 @@
             "name": "Reign of Confusion",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
-            "hidden": true,
+            "hidden": false,
             "id": "d262-7a63-4838-828a"
           },
           {
@@ -1717,6 +1839,39 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "812f-ed2e-6abf-35be"
+          },
+          {
+            "name": "Decoy Targets",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": true,
+            "id": "pa5c-cb4b-233e-af91",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "The agents of the Callidus Temple are known to utilise vat-grown doubles to confound their foes.\n\nCallidus Assassin models only. Twice per battle, in your Movement phase, you can select one other friendly Infantry model that is on the battlefield and not within Engagement Range of one or more enemy units. The selected model is destroyed (ignoring any rules that are triggered when a model is destroyed) and this model is removed from the battlefield and set up again as close as possible to where that destroyed model was and not within Engagement Range of one or more enemy units. This ability cannot be used more than once in the same battle round."
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "set",
+                "value": false,
+                "field": "hidden",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "e203-73dc-18d9-f390",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ]
+              }
+            ]
           }
         ],
         "selectionEntries": [
@@ -1920,6 +2075,24 @@
             ]
           },
           {
+            "type": "increment",
+            "value": 15,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "e203-73dc-18d9-f390",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "comment": "Extremis ability (Veiled Blade Elimination Force)"
+          },
+          {
             "conditionGroups": [
               {
                 "conditions": [
@@ -1973,18 +2146,7 @@
         "import": true,
         "name": "Callidus Assassin",
         "hidden": false,
-        "id": "1cfe-be05-5603-133",
-        "entryLinks": [
-          {
-            "import": true,
-            "name": "Upgrades",
-            "hidden": false,
-            "id": "pa80-fec3-8df9-5aba",
-            "type": "selectionEntryGroup",
-            "targetId": "62f4-e6ca-0dac-298c",
-            "sortIndex": 4
-          }
-        ]
+        "id": "1cfe-be05-5603-133"
       },
       {
         "costs": [
@@ -2182,15 +2344,6 @@
                 "type": "selectionEntryGroup",
                 "targetId": "c3c8-4ca0-ec6e-6686",
                 "sortIndex": 2
-              },
-              {
-                "import": true,
-                "name": "Upgrades",
-                "hidden": false,
-                "id": "paff-73e6-336f-a72a",
-                "type": "selectionEntryGroup",
-                "targetId": "62f4-e6ca-0dac-298c",
-                "sortIndex": 4
               }
             ],
             "selectionEntryGroups": [
@@ -7364,6 +7517,88 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Purgation Force (Ordo Hereticus) detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "cfc6-5531-53cb-1964",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Purgation Force (Ordo Hereticus)",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover"
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Ordo Hereticus Purgation Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "181a-1dcb-82d2-b8d4",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Ordo Hereticus Purgation Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover"
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -9076,6 +9311,88 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Purgation Force (Ordo Hereticus) detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "cfc6-5531-53cb-1964",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Purgation Force (Ordo Hereticus)",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover"
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Ordo Hereticus Purgation Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "181a-1dcb-82d2-b8d4",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Ordo Hereticus Purgation Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover"
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -10553,6 +10870,88 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Purgation Force (Ordo Hereticus) detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "cfc6-5531-53cb-1964",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Purgation Force (Ordo Hereticus)",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover"
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Ordo Hereticus Purgation Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "181a-1dcb-82d2-b8d4",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Ordo Hereticus Purgation Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover"
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -11156,6 +11555,90 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Purgation Force (Ordo Hereticus) detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "cfc6-5531-53cb-1964",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Purgation Force (Ordo Hereticus)",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover"
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Ordo Hereticus Purgation Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "181a-1dcb-82d2-b8d4",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Ordo Hereticus Purgation Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover"
               }
             ]
           }
@@ -11795,6 +12278,90 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Purgation Force (Ordo Hereticus) detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "cfc6-5531-53cb-1964",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Purgation Force (Ordo Hereticus)",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover"
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Ordo Hereticus Purgation Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "181a-1dcb-82d2-b8d4",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Ordo Hereticus Purgation Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover"
               }
             ]
           }
@@ -12448,6 +13015,90 @@
               }
             ]
           }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Purgation Force (Ordo Hereticus) detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "cfc6-5531-53cb-1964",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Purgation Force (Ordo Hereticus)",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover"
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Ordo Hereticus Purgation Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "181a-1dcb-82d2-b8d4",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Ordo Hereticus Purgation Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover"
+              }
+            ]
+          }
         ]
       },
       {
@@ -12868,7 +13519,91 @@
         "import": true,
         "name": "Inquisitor Karamazov [Legends]",
         "hidden": false,
-        "id": "4349-390e-e183-f0b"
+        "id": "4349-390e-e183-f0b",
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Purgation Force (Ordo Hereticus) detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "cfc6-5531-53cb-1964",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Purgation Force (Ordo Hereticus)",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover"
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Ordo Hereticus Purgation Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "181a-1dcb-82d2-b8d4",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Ordo Hereticus Purgation Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover"
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -12974,15 +13709,6 @@
             "type": "selectionEntryGroup",
             "targetId": "ab49-9567-bfbd-7b0c",
             "sortIndex": 1
-          },
-          {
-            "import": true,
-            "name": "Upgrades",
-            "hidden": false,
-            "id": "pacd-cce1-8379-8b89",
-            "type": "selectionEntryGroup",
-            "targetId": "62f4-e6ca-0dac-298c",
-            "sortIndex": 4
           }
         ],
         "profiles": [
@@ -14084,6 +14810,88 @@
               }
             ],
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Purgation Force (Ordo Hereticus) detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "cfc6-5531-53cb-1964",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Purgation Force (Ordo Hereticus)",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover"
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Ordo Hereticus Purgation Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "181a-1dcb-82d2-b8d4",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Ordo Hereticus Purgation Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -14853,6 +15661,90 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Purgation Force (Ordo Hereticus) detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "cfc6-5531-53cb-1964",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Purgation Force (Ordo Hereticus)",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover"
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Ordo Hereticus Purgation Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "181a-1dcb-82d2-b8d4",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Ordo Hereticus Purgation Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover"
               }
             ]
           }
@@ -17204,7 +18096,6 @@
                     "id": "498-b420-24a3-2fbb"
                   }
                 ],
-                "entryLinks": [],
                 "selectionEntries": [
                   {
                     "selectionEntries": [
@@ -18588,15 +19479,6 @@
             "type": "selectionEntryGroup",
             "targetId": "ab49-9567-bfbd-7b0c",
             "sortIndex": 1
-          },
-          {
-            "import": true,
-            "name": "Upgrades",
-            "hidden": false,
-            "id": "pa43-2461-9136-d306",
-            "type": "selectionEntryGroup",
-            "targetId": "62f4-e6ca-0dac-298c",
-            "sortIndex": 4
           }
         ],
         "modifiers": [
@@ -19814,6 +20696,88 @@
               }
             ],
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Purgation Force (Ordo Hereticus) detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "cfc6-5531-53cb-1964",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Purgation Force (Ordo Hereticus)",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover"
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Ordo Hereticus Purgation Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "181a-1dcb-82d2-b8d4",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Ordo Hereticus Purgation Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -20824,15 +21788,6 @@
             "type": "selectionEntryGroup",
             "targetId": "ab49-9567-bfbd-7b0c",
             "sortIndex": 1
-          },
-          {
-            "import": true,
-            "name": "Upgrades",
-            "hidden": false,
-            "id": "pa58-a05d-bc3d-eaec",
-            "type": "selectionEntryGroup",
-            "targetId": "62f4-e6ca-0dac-298c",
-            "sortIndex": 4
           }
         ],
         "selectionEntryGroups": [
@@ -21903,15 +22858,6 @@
             "type": "selectionEntryGroup",
             "targetId": "ab49-9567-bfbd-7b0c",
             "sortIndex": 1
-          },
-          {
-            "import": true,
-            "name": "Upgrades",
-            "hidden": false,
-            "id": "pafb-d5b0-99e4-6e5e",
-            "type": "selectionEntryGroup",
-            "targetId": "62f4-e6ca-0dac-298c",
-            "sortIndex": 4
           }
         ],
         "constraints": [
@@ -22120,6 +23066,88 @@
               }
             ],
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Purgation Force (Ordo Hereticus) detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "cfc6-5531-53cb-1964",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Purgation Force (Ordo Hereticus)",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover"
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Ordo Hereticus Purgation Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "181a-1dcb-82d2-b8d4",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Ordo Hereticus Purgation Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -24024,6 +25052,88 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Purgation Force (Ordo Hereticus) detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "cfc6-5531-53cb-1964",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Purgation Force (Ordo Hereticus)",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover"
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Ordo Hereticus Purgation Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "181a-1dcb-82d2-b8d4",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Ordo Hereticus Purgation Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover"
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -29444,6 +30554,88 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Purgation Force (Ordo Hereticus) detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "cfc6-5531-53cb-1964",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Purgation Force (Ordo Hereticus)",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover"
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Ordo Hereticus Purgation Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "181a-1dcb-82d2-b8d4",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Ordo Hereticus Purgation Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover"
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -29597,7 +30789,44 @@
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
             "hidden": false,
-            "id": "45a6-2c98-63c6-9009"
+            "id": "45a6-2c98-63c6-9009",
+            "modifiers": [
+              {
+                "type": "replace",
+                "value": "D6+0",
+                "field": "3bb-c35f-f54-fb08",
+                "arg": "^D6$",
+                "position": 1,
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "root-entry",
+                    "childId": "32e8-f267-c03d-c48e",
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "3bb-c35f-f54-fb08",
+                "position": -1,
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "root-entry",
+                    "childId": "32e8-f267-c03d-c48e",
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
           }
         ],
         "categoryLinks": [
@@ -30708,6 +31937,88 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Purgation Force (Ordo Hereticus) detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "cfc6-5531-53cb-1964",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Purgation Force (Ordo Hereticus)",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover"
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Ordo Hereticus Purgation Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "181a-1dcb-82d2-b8d4",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Ordo Hereticus Purgation Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -31859,15 +33170,6 @@
             "type": "selectionEntryGroup",
             "targetId": "ab49-9567-bfbd-7b0c",
             "sortIndex": 1
-          },
-          {
-            "import": true,
-            "name": "Upgrades",
-            "hidden": false,
-            "id": "pa7d-e0c4-1d5c-6758",
-            "type": "selectionEntryGroup",
-            "targetId": "62f4-e6ca-0dac-298c",
-            "sortIndex": 4
           }
         ],
         "selectionEntryGroups": [
@@ -59829,6 +61131,90 @@
               }
             ]
           }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Purgation Force (Ordo Hereticus) detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "cfc6-5531-53cb-1964",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Purgation Force (Ordo Hereticus)",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover"
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Ordo Hereticus Purgation Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "181a-1dcb-82d2-b8d4",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Ordo Hereticus Purgation Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover"
+              }
+            ]
+          }
         ]
       },
       {
@@ -65253,7 +66639,91 @@
         "import": true,
         "name": "Inquisitor Kroyle",
         "hidden": false,
-        "id": "2a3f-b53b-6ea4-6da9"
+        "id": "2a3f-b53b-6ea4-6da9",
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Purgation Force (Ordo Hereticus) detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "cfc6-5531-53cb-1964",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Purgation Force (Ordo Hereticus)",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover"
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Ordo Hereticus Purgation Force detachment rule",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "181a-1dcb-82d2-b8d4",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Ordo Hereticus Purgation Force",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "arg": "^-$",
+                "position": 1
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover"
+              }
+            ]
+          }
+        ]
       },
       {
         "profiles": [
@@ -69960,7 +71430,59 @@
             "name": "Universal Anathema",
             "hidden": false,
             "id": "5947-a87c-2425-2a48",
-            "sortIndex": 16
+            "sortIndex": 16,
+            "modifierGroups": [
+              {
+                "type": "and",
+                "comment": "enhancement-effect",
+                "modifiers": [
+                  {
+                    "type": "append",
+                    "value": "Universal Anathema",
+                    "field": "annotation",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "join": ", "
+                  },
+                  {
+                    "type": "replace",
+                    "value": "",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "arg": "^-$",
+                    "position": 1
+                  },
+                  {
+                    "type": "append",
+                    "value": "Anti-Infantry 2+",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "join": ", ",
+                    "skipIfPresent": "Anti-Infantry"
+                  },
+                  {
+                    "type": "replace",
+                    "value": "",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "arg": "^-$",
+                    "position": 1
+                  },
+                  {
+                    "type": "append",
+                    "value": "Anti-Monster 4+",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "join": ", ",
+                    "skipIfPresent": "Anti-Monster"
+                  }
+                ]
+              }
+            ]
           },
           {
             "constraints": [
@@ -70689,7 +72211,77 @@
             "name": "Ignis Judicium",
             "hidden": false,
             "id": "b295-d8d6-1339-22a8",
-            "sortIndex": 5
+            "sortIndex": 5,
+            "modifierGroups": [
+              {
+                "type": "and",
+                "comment": "enhancement-effect",
+                "modifiers": [
+                  {
+                    "type": "append",
+                    "value": "Ignis Judicium",
+                    "field": "annotation",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                    "join": ", "
+                  },
+                  {
+                    "type": "replace",
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                    "arg": "^-$",
+                    "position": 1
+                  },
+                  {
+                    "type": "append",
+                    "value": "Devastating Wounds",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                    "join": ", ",
+                    "skipIfPresent": "Devastating Wounds"
+                  },
+                  {
+                    "type": "replace",
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                    "arg": "^-$",
+                    "position": 1
+                  },
+                  {
+                    "type": "append",
+                    "value": "Melta 1",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                    "join": ", ",
+                    "skipIfPresent": "Melta"
+                  },
+                  {
+                    "type": "replace",
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                    "arg": "^-$",
+                    "position": 1
+                  },
+                  {
+                    "type": "append",
+                    "value": "Precision",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                    "join": ", ",
+                    "skipIfPresent": "Precision"
+                  }
+                ]
+              }
+            ]
           },
           {
             "constraints": [
@@ -70953,14 +72545,6 @@
                     "field": "2337-daa1-6682-b110",
                     "scope": "model",
                     "affects": "self.entries.recursive.profiles.Melee Weapons",
-                    "position": -1
-                  },
-                  {
-                    "type": "decrement",
-                    "value": 1,
-                    "field": "2337-daa1-6682-b110",
-                    "scope": "model",
-                    "affects": "self.entries.recursive.84c4-6d1e-e724-bd6e.profiles.Melee Weapons",
                     "position": -1
                   },
                   {
@@ -71965,7 +73549,59 @@
             "import": true,
             "name": "Universal Anathema",
             "hidden": false,
-            "id": "39ee-2a89-e616-d562"
+            "id": "39ee-2a89-e616-d562",
+            "modifierGroups": [
+              {
+                "type": "and",
+                "comment": "enhancement-effect",
+                "modifiers": [
+                  {
+                    "type": "append",
+                    "value": "Universal Anathema",
+                    "field": "annotation",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "join": ", "
+                  },
+                  {
+                    "type": "replace",
+                    "value": "",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "arg": "^-$",
+                    "position": 1
+                  },
+                  {
+                    "type": "append",
+                    "value": "Anti-Infantry 2+",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "join": ", ",
+                    "skipIfPresent": "Anti-Infantry"
+                  },
+                  {
+                    "type": "replace",
+                    "value": "",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "arg": "^-$",
+                    "position": 1
+                  },
+                  {
+                    "type": "append",
+                    "value": "Anti-Monster 4+",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "join": ", ",
+                    "skipIfPresent": "Anti-Monster"
+                  }
+                ]
+              }
+            ]
           },
           {
             "modifiers": [
@@ -72076,7 +73712,77 @@
             "import": true,
             "name": "Ignis Judicium",
             "hidden": false,
-            "id": "7535-2609-d9ef-ebb4"
+            "id": "7535-2609-d9ef-ebb4",
+            "modifierGroups": [
+              {
+                "type": "and",
+                "comment": "enhancement-effect",
+                "modifiers": [
+                  {
+                    "type": "append",
+                    "value": "Ignis Judicium",
+                    "field": "annotation",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                    "join": ", "
+                  },
+                  {
+                    "type": "replace",
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                    "arg": "^-$",
+                    "position": 1
+                  },
+                  {
+                    "type": "append",
+                    "value": "Devastating Wounds",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                    "join": ", ",
+                    "skipIfPresent": "Devastating Wounds"
+                  },
+                  {
+                    "type": "replace",
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                    "arg": "^-$",
+                    "position": 1
+                  },
+                  {
+                    "type": "append",
+                    "value": "Melta 1",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                    "join": ", ",
+                    "skipIfPresent": "Melta"
+                  },
+                  {
+                    "type": "replace",
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                    "arg": "^-$",
+                    "position": 1
+                  },
+                  {
+                    "type": "append",
+                    "value": "Precision",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                    "join": ", ",
+                    "skipIfPresent": "Precision"
+                  }
+                ]
+              }
+            ]
           },
           {
             "modifiers": [
@@ -72504,7 +74210,49 @@
             "import": true,
             "name": "Daemon Slayer",
             "hidden": false,
-            "id": "5634-206b-9773-9d39"
+            "id": "5634-206b-9773-9d39",
+            "modifierGroups": [
+              {
+                "type": "and",
+                "comment": "enhancement-effect",
+                "modifiers": [
+                  {
+                    "type": "append",
+                    "value": "Daemon Slayer",
+                    "field": "annotation",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "join": ", "
+                  },
+                  {
+                    "type": "increment",
+                    "value": 1,
+                    "field": "2337-daa1-6682-b110",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "position": -1
+                  },
+                  {
+                    "type": "replace",
+                    "value": "",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "arg": "^-$",
+                    "position": 1
+                  },
+                  {
+                    "type": "append",
+                    "value": "Anti-Daemon 3+",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "join": ", ",
+                    "skipIfPresent": "Anti-Daemon"
+                  }
+                ]
+              }
+            ]
           },
           {
             "modifiers": [
@@ -72607,7 +74355,37 @@
             "import": true,
             "name": "Formidable Resolve",
             "hidden": false,
-            "id": "cf52-07bb-5edb-7f26"
+            "id": "cf52-07bb-5edb-7f26",
+            "modifierGroups": [
+              {
+                "type": "and",
+                "comment": "enhancement-effect",
+                "modifiers": [
+                  {
+                    "type": "append",
+                    "value": "Formidable Resolve",
+                    "field": "annotation",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Unit",
+                    "join": ", "
+                  },
+                  {
+                    "type": "decrement",
+                    "value": 1,
+                    "field": "58d2-b879-49c7-43bc",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Unit"
+                  },
+                  {
+                    "type": "increment",
+                    "value": 1,
+                    "field": "750a-a2ec-90d3-21fe",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Unit"
+                  }
+                ]
+              }
+            ]
           },
           {
             "modifiers": [
@@ -73831,7 +75609,6 @@
                 "id": "cb79-e758-b644-486b"
               }
             ],
-            "entryLinks": [],
             "selectionEntries": [
               {
                 "profiles": [
@@ -75622,7 +77399,7 @@
                     ],
                     "type": "append",
                     "value": "Devastating Wounds",
-                    "field": "7f1b-8591-2fcf-d01c",
+                    "field": "893f-9000-ccf7-648e",
                     "scope": "model-or-unit",
                     "affects": "self.entries.recursive.profiles.Melee Weapons",
                     "join": ", "
@@ -80970,7 +82747,7 @@
               {
                 "type": "append",
                 "value": "Lethal Hits",
-                "field": "893f-9000-ccf7-648e",
+                "field": "7f1b-8591-2fcf-d01c",
                 "scope": "parent",
                 "affects": "self.entries.recursive.profiles.Ranged Weapons",
                 "join": ", "
@@ -85075,394 +86852,6 @@
         "name": "Weapons",
         "id": "b9ec-397d-5dc2-91d8",
         "hidden": false
-      },
-      {
-        "name": "Upgrades",
-        "id": "62f4-e6ca-0dac-298c",
-        "hidden": false,
-        "collapsible": true,
-        "selectionEntryGroups": [
-          {
-            "name": "Veiled Blade Elimination Force Upgrades",
-            "id": "pad2-21bb-1142-fb4b",
-            "hidden": false,
-            "selectionEntries": [
-              {
-                "type": "upgrade",
-                "import": true,
-                "name": "Decoy Targets",
-                "hidden": false,
-                "id": "pac1-12b8-a155-b853",
-                "profiles": [
-                  {
-                    "name": "Decoy Targets",
-                    "typeId": "9cc3-6d83-4dd3-9b64",
-                    "typeName": "Abilities",
-                    "hidden": false,
-                    "id": "pa5c-cb4b-233e-af91",
-                    "characteristics": [
-                      {
-                        "name": "Description",
-                        "typeId": "9b8f-694b-e5e-b573",
-                        "$text": "The agents of the Callidus Temple are known to utilise vat-grown doubles to confound their foes.\n\nCallidus Assassin models only. Twice per battle, in your Movement phase, you can select one other friendly Infantry model that is on the battlefield and not within Engagement Range of one or more enemy units. The selected model is destroyed (ignoring any rules that are triggered when a model is destroyed) and this model is removed from the battlefield and set up again as close as possible to where that destroyed model was and not within Engagement Range of one or more enemy units. This ability cannot be used more than once in the same battle round."
-                      }
-                    ]
-                  }
-                ],
-                "constraints": [
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "pac8-6210-fa5a-eef8"
-                  },
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "roster",
-                    "shared": true,
-                    "id": "pac1-419d-a3d0-8ce3",
-                    "includeChildSelections": true,
-                    "includeChildForces": true
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "pts",
-                    "typeId": "51b2-306e-1021-d207",
-                    "value": 15
-                  }
-                ],
-                "modifiers": [
-                  {
-                    "type": "set",
-                    "value": true,
-                    "field": "hidden",
-                    "id": "pa6c-7e90-70fa-5c18",
-                    "conditionGroups": [
-                      {
-                        "type": "and",
-                        "conditions": [
-                          {
-                            "type": "notInstanceOf",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "ancestor",
-                            "childId": "9063-fa49-9ba2-9350",
-                            "shared": true,
-                            "includeChildSelections": true,
-                            "includeChildForces": true
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "type": "upgrade",
-                "import": true,
-                "name": "Esoteric Explosives",
-                "hidden": false,
-                "id": "paee-e9c9-54d0-b889",
-                "profiles": [
-                  {
-                    "name": "Esoteric Explosives",
-                    "typeId": "9cc3-6d83-4dd3-9b64",
-                    "typeName": "Abilities",
-                    "hidden": false,
-                    "id": "pac9-e8c1-745f-3cd4",
-                    "characteristics": [
-                      {
-                        "name": "Description",
-                        "typeId": "9b8f-694b-e5e-b573",
-                        "$text": "This Culexus operative has been outfitted with various grenades tailored to destroy their assigned targets.\n\nCulexus Assassin models only. Each time this model is targeted with the Explosives Stratagem, 1 mortal wound is inflicted for each D6 roll of 3+ instead of for each 4+."
-                      }
-                    ]
-                  }
-                ],
-                "constraints": [
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "pa65-f415-409f-52b3"
-                  },
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "roster",
-                    "shared": true,
-                    "id": "pad2-f1f6-60c6-20d0",
-                    "includeChildSelections": true,
-                    "includeChildForces": true
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "pts",
-                    "typeId": "51b2-306e-1021-d207",
-                    "value": 10
-                  }
-                ],
-                "modifiers": [
-                  {
-                    "type": "set",
-                    "value": true,
-                    "field": "hidden",
-                    "id": "pa9b-6d5c-a54c-47e4",
-                    "conditionGroups": [
-                      {
-                        "type": "and",
-                        "conditions": [
-                          {
-                            "type": "notInstanceOf",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "ancestor",
-                            "childId": "1d30-5c67-e36f-9e55",
-                            "shared": true,
-                            "includeChildSelections": true,
-                            "includeChildForces": true
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "type": "upgrade",
-                "import": true,
-                "name": "Intraneural Biotech",
-                "hidden": false,
-                "id": "pac5-5fce-610f-61d4",
-                "profiles": [
-                  {
-                    "name": "Intraneural Biotech",
-                    "typeId": "9cc3-6d83-4dd3-9b64",
-                    "typeName": "Abilities",
-                    "hidden": false,
-                    "id": "pa2f-680f-3c4e-a4ab",
-                    "characteristics": [
-                      {
-                        "name": "Description",
-                        "typeId": "9b8f-694b-e5e-b573",
-                        "$text": "This Eversor agent's neurons have been surgically spliced to enhance awareness and speed of thought.\n\nEversor Assassin model only. You can target this unit with the Heroic Intervention stratagem, regardless of any other uses of that stratagem this phase. If you do:\n- That use is -1 CP.\n- That use does not prevent any uses of that stratagem on other units this phase."
-                      }
-                    ]
-                  }
-                ],
-                "constraints": [
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "pa91-3508-5e31-cab1"
-                  },
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "roster",
-                    "shared": true,
-                    "id": "pa38-980e-52ca-1b23",
-                    "includeChildSelections": true,
-                    "includeChildForces": true
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "pts",
-                    "typeId": "51b2-306e-1021-d207",
-                    "value": 15
-                  }
-                ],
-                "modifiers": [
-                  {
-                    "type": "set",
-                    "value": true,
-                    "field": "hidden",
-                    "id": "pa46-4f16-ec4b-b5de",
-                    "conditionGroups": [
-                      {
-                        "type": "and",
-                        "conditions": [
-                          {
-                            "type": "notInstanceOf",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "ancestor",
-                            "childId": "3494-754d-59d1-1d6c",
-                            "shared": true,
-                            "includeChildSelections": true,
-                            "includeChildForces": true
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "type": "upgrade",
-                "import": true,
-                "name": "Micromelta Rounds",
-                "hidden": false,
-                "id": "pa53-9bc9-d0e2-30ff",
-                "profiles": [
-                  {
-                    "name": "Micromelta Rounds",
-                    "typeId": "9cc3-6d83-4dd3-9b64",
-                    "typeName": "Abilities",
-                    "hidden": false,
-                    "id": "padf-ca00-bfe1-f14f",
-                    "characteristics": [
-                      {
-                        "name": "Description",
-                        "typeId": "9b8f-694b-e5e-b573",
-                        "$text": "These projectiles are tipped with miniaturised melta charges that detonate on impact.\n\nVindicare Assassin models only. This model's exitus rifle has the [ANTI-MONSTER 4+] and [ANTI-VEHICLE 4+] abilities."
-                      }
-                    ]
-                  }
-                ],
-                "constraints": [
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "paa8-9c39-f4ee-fc77"
-                  },
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "roster",
-                    "shared": true,
-                    "id": "pac6-6494-c212-916e",
-                    "includeChildSelections": true,
-                    "includeChildForces": true
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "pts",
-                    "typeId": "51b2-306e-1021-d207",
-                    "value": 20
-                  }
-                ],
-                "modifiers": [
-                  {
-                    "type": "set",
-                    "value": true,
-                    "field": "hidden",
-                    "id": "paa4-64b4-8ad2-340d",
-                    "conditionGroups": [
-                      {
-                        "type": "and",
-                        "conditions": [
-                          {
-                            "type": "notInstanceOf",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "ancestor",
-                            "childId": "bbce-4a66-765f-6f5f",
-                            "shared": true,
-                            "includeChildSelections": true,
-                            "includeChildForces": true
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                ]
-              }
-            ],
-            "modifiers": [
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "conditionGroups": [
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "type": "lessThan",
-                        "value": 1,
-                        "field": "forces",
-                        "scope": "roster",
-                        "childId": "cac3-71d1-ea4b-795d",
-                        "shared": true,
-                        "includeChildSelections": true,
-                        "includeChildForces": true
-                      },
-                      {
-                        "type": "lessThan",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "roster",
-                        "childId": "e203-73dc-18d9-f390",
-                        "shared": true,
-                        "includeChildSelections": true,
-                        "includeChildForces": true
-                      }
-                    ]
-                  }
-                ]
-              }
-            ],
-            "constraints": [
-              {
-                "type": "max",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "id": "pa8a-e3cc-5ce1-3bef"
-              }
-            ]
-          }
-        ],
-        "constraints": [
-          {
-            "type": "max",
-            "value": 1,
-            "field": "selections",
-            "scope": "self",
-            "shared": true,
-            "id": "258a-2d7a-83c3-d355",
-            "includeChildSelections": true
-          }
-        ],
-        "modifiers": [
-          {
-            "type": "set",
-            "value": true,
-            "field": "hidden",
-            "comment": "Upgrades are enhancements: not on Epic Heroes",
-            "conditions": [
-              {
-                "type": "instanceOf",
-                "value": 1,
-                "field": "selections",
-                "scope": "ancestor",
-                "childId": "4f3a-f0f7-6647-348d",
-                "shared": true
-              }
-            ]
-          }
-        ]
       }
     ],
     "selectionEntries": [

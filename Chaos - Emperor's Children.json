@@ -28669,7 +28669,41 @@
             "name": "Slayer of Champions",
             "hidden": false,
             "id": "5524-2326-c5c1-e188",
-            "sortIndex": 31
+            "sortIndex": 31,
+            "modifierGroups": [
+              {
+                "type": "and",
+                "comment": "enhancement-effect",
+                "modifiers": [
+                  {
+                    "type": "append",
+                    "value": "Slayer of Champions",
+                    "field": "annotation",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "join": ", "
+                  },
+                  {
+                    "type": "replace",
+                    "value": "",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "arg": "^-$",
+                    "position": 1
+                  },
+                  {
+                    "type": "append",
+                    "value": "Precision",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "join": ", ",
+                    "skipIfPresent": "Precision"
+                  }
+                ]
+              }
+            ]
           },
           {
             "comment": "Peerless Bladesmen",
@@ -29044,14 +29078,6 @@
                     "field": "2337-daa1-6682-b110",
                     "scope": "model",
                     "affects": "self.entries.recursive.profiles.Melee Weapons",
-                    "position": -1
-                  },
-                  {
-                    "type": "decrement",
-                    "value": 1,
-                    "field": "2337-daa1-6682-b110",
-                    "scope": "model",
-                    "affects": "self.entries.recursive.84c4-6d1e-e724-bd6e.profiles.Melee Weapons",
                     "position": -1
                   },
                   {
@@ -30149,7 +30175,37 @@
             "name": "Pledge of Dark Glory",
             "hidden": false,
             "id": "96ce-821e-570d-4ed4",
-            "sortIndex": 5
+            "sortIndex": 5,
+            "modifierGroups": [
+              {
+                "type": "and",
+                "comment": "enhancement-effect",
+                "modifiers": [
+                  {
+                    "type": "append",
+                    "value": "Pledge of Dark Glory",
+                    "field": "annotation",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.profiles.Unit",
+                    "join": ", "
+                  },
+                  {
+                    "type": "decrement",
+                    "value": 1,
+                    "field": "58d2-b879-49c7-43bc",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.profiles.Unit"
+                  },
+                  {
+                    "type": "increment",
+                    "value": 1,
+                    "field": "bef7-942a-1a23-59f8",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.profiles.Unit"
+                  }
+                ]
+              }
+            ]
           },
           {
             "comment": "Coterie",
@@ -31575,7 +31631,41 @@
                     "targetId": "7cb5-dd6b-dd87-ad3b"
                   }
                 ],
-                "sortIndex": 13
+                "sortIndex": 13,
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Cacophonic Accompaniment",
+                        "field": "annotation",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                        "join": ", "
+                      },
+                      {
+                        "type": "replace",
+                        "value": "",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                        "arg": "^-$",
+                        "position": 1
+                      },
+                      {
+                        "type": "append",
+                        "value": "Ignores Cover",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                        "join": ", ",
+                        "skipIfPresent": "Ignores Cover"
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "modifiers": [
@@ -31734,7 +31824,30 @@
                     "value": 0
                   }
                 ],
-                "sortIndex": 14
+                "sortIndex": 14,
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Euphoric Crown",
+                        "field": "annotation",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Melee Weapons",
+                        "join": ", "
+                      },
+                      {
+                        "type": "increment",
+                        "value": 1,
+                        "field": "ab33-d393-96ce-ccba",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Melee Weapons"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "type": "upgrade",
@@ -31842,7 +31955,30 @@
                     "value": 0
                   }
                 ],
-                "sortIndex": 15
+                "sortIndex": 15,
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Howling Plate",
+                        "field": "annotation",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                        "join": ", "
+                      },
+                      {
+                        "type": "decrement",
+                        "value": 1,
+                        "field": "9ead-8a10-520-de15",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Ranged Weapons"
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "modifiers": [
@@ -32109,7 +32245,30 @@
                 "name": "Exalted Patron",
                 "hidden": false,
                 "id": "f432-1ac7-b753-8f9b",
-                "sortIndex": 9
+                "sortIndex": 9,
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Exalted Patron",
+                        "field": "annotation",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Unit",
+                        "join": ", "
+                      },
+                      {
+                        "type": "increment",
+                        "value": 1,
+                        "field": "e703-ecb6-5ce7-aec1",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Unit"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "profiles": [
@@ -32335,7 +32494,38 @@
                 "name": "Spiritsliver",
                 "hidden": false,
                 "id": "81b8-40c9-607b-379a",
-                "sortIndex": 11
+                "sortIndex": 11,
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Spiritsliver",
+                        "field": "annotation",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Melee Weapons",
+                        "join": ", "
+                      },
+                      {
+                        "type": "increment",
+                        "value": 1,
+                        "field": "ab33-d393-96ce-ccba",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Melee Weapons"
+                      },
+                      {
+                        "type": "increment",
+                        "value": 1,
+                        "field": "2337-daa1-6682-b110",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Melee Weapons",
+                        "position": -1
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "modifiers": [
@@ -41167,6 +41357,27 @@
                             "childName": "Eager Patrons"
                           }
                         ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "comment": "enhancement-effect",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Eager Patrons",
+                        "field": "annotation",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Unit",
+                        "join": ", "
+                      },
+                      {
+                        "type": "increment",
+                        "value": 2,
+                        "field": "e703-ecb6-5ce7-aec1",
+                        "scope": "root-entry",
+                        "affects": "group.entries.recursive.profiles.Unit"
                       }
                     ]
                   }

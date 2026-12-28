@@ -23110,7 +23110,7 @@
                           {
                             "type": "append",
                             "value": "Sustained Hits 2",
-                            "field": "7f1b-8591-2fcf-d01c",
+                            "field": "893f-9000-ccf7-648e",
                             "scope": "root-entry",
                             "affects": "self.entries.recursive.4546-4a0c-b3be-e84c.profiles.Melee Weapons",
                             "join": ", "
